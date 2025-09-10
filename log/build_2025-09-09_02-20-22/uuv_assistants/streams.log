@@ -1,0 +1,22 @@
+[0.051s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[0.293s] [35m[1mConsolidate compiler generated dependencies of target uuv_message_to_tf[0m
+[0.617s] [  0%] Built target ament_cmake_python_copy_tf_quaternion
+[0.664s] [ 50%] [32mBuilding CXX object CMakeFiles/uuv_message_to_tf.dir/src/message_to_tf.cpp.o[0m
+[2.020s] running egg_info
+[2.020s] writing tf_quaternion.egg-info/PKG-INFO
+[2.023s] writing dependency_links to tf_quaternion.egg-info/dependency_links.txt
+[2.027s] writing top-level names to tf_quaternion.egg-info/top_level.txt
+[2.042s] reading manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[2.050s] writing manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[2.332s] [ 50%] Built target ament_cmake_python_build_tf_quaternion_egg
+[7.673s] [01m[K/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/src/message_to_tf.cpp:63:11:[m[K [01;31m[Kerror: [m[K‘[01m[KbtScalar[m[K’ does not name a type; did you mean ‘[01m[Ktf2Scalar[m[K’?
+[7.673s]    63 |   typedef [01;31m[KbtScalar[m[K tfScalar;
+[7.673s]       |           [01;31m[K^~~~~~~~[m[K
+[7.673s]       |           [32m[Ktf2Scalar[m[K
+[7.676s] [01m[K/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/src/message_to_tf.cpp:64:26:[m[K [01;31m[Kerror: [m[K‘[01m[KbtMatrix3x3[m[K’ does not name a type
+[7.676s]    64 |   namespace tf { typedef [01;31m[KbtMatrix3x3[m[K Matrix3x3; }
+[7.676s]       |                          [01;31m[K^~~~~~~~~~~[m[K
+[13.171s] gmake[2]: *** [CMakeFiles/uuv_message_to_tf.dir/build.make:76: CMakeFiles/uuv_message_to_tf.dir/src/message_to_tf.cpp.o] Error 1
+[13.172s] gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/uuv_message_to_tf.dir/all] Error 2
+[13.172s] gmake: *** [Makefile:146: all] Error 2
+[13.175s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '2': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4

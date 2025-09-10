@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from dvl_msgs/msg/DVLBeam.msg
+// generated code does not contain a copyright notice
+
+
+module dvl_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Transducer ID")
+    struct DVLBeam {
+      int64 id;
+
+      @verbatim (language="comment", text=
+        "Velocity reported by transducer")
+      double velocity;
+
+      @verbatim (language="comment", text=
+        "Distance value")
+      double distance;
+
+      @verbatim (language="comment", text=
+        "RSSI")
+      double rssi;
+
+      @verbatim (language="comment", text=
+        "NSD")
+      double nsd;
+
+      @verbatim (language="comment", text=
+        "Report if beam is locked on and providing reliable data")
+      boolean valid;
+    };
+  };
+};

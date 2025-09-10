@@ -1,0 +1,266 @@
+[0.041s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager -- -j4 -l4
+[0.260s] [  0%] Built target ament_cmake_python_copy_uuv_thrusters
+[0.332s] [  1%] Built target uuv_thruster_manager__cpp
+[0.343s] [ 12%] Built target uuv_thruster_manager__rosidl_generator_c
+[0.391s] [ 12%] Built target ament_cmake_python_copy_uuv_thruster_manager
+[0.469s] [ 23%] Built target uuv_thruster_manager__rosidl_typesupport_cpp
+[0.504s] [ 34%] Built target uuv_thruster_manager__rosidl_typesupport_fastrtps_cpp
+[0.588s] [ 34%] Built target ament_cmake_python_copy_uuv_thrusters.models
+[0.646s] [ 45%] Built target uuv_thruster_manager__rosidl_typesupport_introspection_c
+[0.673s] [ 56%] Built target uuv_thruster_manager__rosidl_typesupport_c
+[0.769s] [ 67%] Built target uuv_thruster_manager__rosidl_typesupport_introspection_cpp
+[0.976s] [ 78%] Built target uuv_thruster_manager__rosidl_typesupport_fastrtps_c
+[1.138s] [ 78%] Built target uuv_thruster_manager
+[1.276s] [ 80%] Built target uuv_thruster_manager__py
+[1.422s] [ 89%] Built target uuv_thruster_manager__rosidl_generator_py
+[1.639s] [ 92%] Built target uuv_thruster_manager__rosidl_typesupport_fastrtps_c__pyext
+[1.761s] [ 96%] Built target uuv_thruster_manager__rosidl_typesupport_introspection_c__pyext
+[1.838s] [100%] Built target uuv_thruster_manager__rosidl_typesupport_c__pyext
+[1.948s] running egg_info
+[1.948s] writing uuv_thrusters.egg-info/PKG-INFO
+[1.948s] writing dependency_links to uuv_thrusters.egg-info/dependency_links.txt
+[1.948s] writing top-level names to uuv_thrusters.egg-info/top_level.txt
+[1.960s] reading manifest file 'uuv_thrusters.egg-info/SOURCES.txt'
+[1.960s] writing manifest file 'uuv_thrusters.egg-info/SOURCES.txt'
+[2.039s] [100%] Built target ament_cmake_python_build_uuv_thrusters_egg
+[2.571s] running egg_info
+[2.571s] writing uuv_thruster_manager.egg-info/PKG-INFO
+[2.571s] writing dependency_links to uuv_thruster_manager.egg-info/dependency_links.txt
+[2.572s] writing top-level names to uuv_thruster_manager.egg-info/top_level.txt
+[2.572s] reading manifest file 'uuv_thruster_manager.egg-info/SOURCES.txt'
+[2.579s] writing manifest file 'uuv_thruster_manager.egg-info/SOURCES.txt'
+[2.643s] [100%] Built target ament_cmake_python_build_uuv_thruster_manager_egg
+[2.676s] running egg_info
+[2.708s] writing uuv_thrusters.models.egg-info/PKG-INFO
+[2.709s] writing dependency_links to uuv_thrusters.models.egg-info/dependency_links.txt
+[2.709s] writing top-level names to uuv_thrusters.models.egg-info/top_level.txt
+[2.709s] reading manifest file 'uuv_thrusters.models.egg-info/SOURCES.txt'
+[2.720s] writing manifest file 'uuv_thrusters.models.egg-info/SOURCES.txt'
+[2.806s] [100%] Built target ament_cmake_python_build_uuv_thrusters.models_egg
+[2.826s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager -- -j4 -l4
+[2.832s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager
+[2.841s] -- Install configuration: ""
+[2.842s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/ament_index/resource_index/rosidl_interfaces/uuv_thruster_manager
+[2.842s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager
+[2.843s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv
+[2.843s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail
+[2.843s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__type_support.h
+[2.844s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__type_support.h
+[2.844s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__functions.c
+[2.845s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__functions.c
+[2.846s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__functions.c
+[2.847s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__functions.h
+[2.847s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__functions.h
+[2.848s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__type_support.h
+[2.849s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__struct.h
+[2.849s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__functions.c
+[2.850s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__functions.h
+[2.851s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__type_support.h
+[2.851s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__struct.h
+[2.851s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__struct.h
+[2.852s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__struct.h
+[2.853s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__functions.h
+[2.853s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/get_thruster_manager_config.h
+[2.853s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/set_thruster_manager_config.h
+[2.853s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/get_thruster_curve.h
+[2.853s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/thruster_manager_info.h
+[2.854s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg
+[2.854s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg/rosidl_generator_c__visibility_control.h
+[2.854s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/environment/library_path.sh
+[2.854s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/environment/library_path.dsv
+[2.854s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/libuuv_thruster_manager__rosidl_generator_c.so
+[2.854s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager
+[2.854s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv
+[2.854s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail
+[2.855s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__rosidl_typesupport_fastrtps_c.h
+[2.855s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__rosidl_typesupport_fastrtps_c.h
+[2.855s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__rosidl_typesupport_fastrtps_c.h
+[2.855s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__rosidl_typesupport_fastrtps_c.h
+[2.855s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg
+[2.855s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.855s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/libuuv_thruster_manager__rosidl_typesupport_fastrtps_c.so
+[2.855s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__traits.hpp
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__type_support.hpp
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__type_support.hpp
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__builder.hpp
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__traits.hpp
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__type_support.hpp
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__struct.hpp
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__struct.hpp
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__builder.hpp
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__builder.hpp
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__struct.hpp
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__traits.hpp
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__type_support.hpp
+[2.858s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__traits.hpp
+[2.858s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__builder.hpp
+[2.858s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__struct.hpp
+[2.858s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/get_thruster_curve.hpp
+[2.858s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/get_thruster_manager_config.hpp
+[2.858s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/thruster_manager_info.hpp
+[2.858s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/set_thruster_manager_config.hpp
+[2.858s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg
+[2.859s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.859s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager
+[2.859s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv
+[2.859s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail
+[2.859s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/dds_fastrtps
+[2.859s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__rosidl_typesupport_fastrtps_cpp.hpp
+[2.859s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__rosidl_typesupport_fastrtps_cpp.hpp
+[2.859s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__rosidl_typesupport_fastrtps_cpp.hpp
+[2.860s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__rosidl_typesupport_fastrtps_cpp.hpp
+[2.860s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg
+[2.860s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.860s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/libuuv_thruster_manager__rosidl_typesupport_fastrtps_cpp.so
+[2.860s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager
+[2.860s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv
+[2.860s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail
+[2.860s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__type_support.c
+[2.861s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__rosidl_typesupport_introspection_c.h
+[2.861s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__rosidl_typesupport_introspection_c.h
+[2.861s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__type_support.c
+[2.861s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__rosidl_typesupport_introspection_c.h
+[2.861s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__type_support.c
+[2.861s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__rosidl_typesupport_introspection_c.h
+[2.861s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__type_support.c
+[2.861s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg
+[2.862s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.862s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/libuuv_thruster_manager__rosidl_typesupport_introspection_c.so
+[2.862s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/libuuv_thruster_manager__rosidl_typesupport_c.so
+[2.862s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager
+[2.862s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv
+[2.862s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail
+[2.862s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__rosidl_typesupport_introspection_cpp.hpp
+[2.862s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_manager_config__type_support.cpp
+[2.863s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__rosidl_typesupport_introspection_cpp.hpp
+[2.863s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/thruster_manager_info__type_support.cpp
+[2.863s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__rosidl_typesupport_introspection_cpp.hpp
+[2.863s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__type_support.cpp
+[2.863s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/set_thruster_manager_config__rosidl_typesupport_introspection_cpp.hpp
+[2.863s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/include/uuv_thruster_manager/uuv_thruster_manager/srv/detail/get_thruster_curve__type_support.cpp
+[2.863s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/libuuv_thruster_manager__rosidl_typesupport_introspection_cpp.so
+[2.863s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/libuuv_thruster_manager__rosidl_typesupport_cpp.so
+[2.864s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/environment/pythonpath.sh
+[2.864s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/environment/pythonpath.dsv
+[2.864s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager-0.6.1-py3.10.egg-info
+[2.864s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager-0.6.1-py3.10.egg-info/SOURCES.txt
+[2.864s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager-0.6.1-py3.10.egg-info/dependency_links.txt
+[2.864s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager-0.6.1-py3.10.egg-info/top_level.txt
+[2.864s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager-0.6.1-py3.10.egg-info/PKG-INFO
+[2.864s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager
+[2.865s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/libuuv_thruster_manager__rosidl_generator_py.so
+[2.865s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv
+[2.865s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/_set_thruster_manager_config.py
+[2.865s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/_thruster_manager_info_s.c
+[2.865s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/_set_thruster_manager_config_s.c
+[2.865s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/_thruster_manager_info.py
+[2.865s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/_get_thruster_manager_config_s.c
+[2.865s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/__init__.py
+[2.866s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/_get_thruster_curve_s.c
+[2.866s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/_get_thruster_manager_config.py
+[2.866s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv/_get_thruster_curve.py
+[2.866s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/_uuv_thruster_manager_s.ep.rosidl_typesupport_introspection_c.c
+[2.866s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/__init__.py
+[2.866s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/uuv_thruster_manager_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.866s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/_uuv_thruster_manager_s.ep.rosidl_typesupport_c.c
+[2.866s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/uuv_thruster_manager_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.867s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/_uuv_thruster_manager_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.867s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/uuv_thruster_manager_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.951s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager'...
+[2.952s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/srv'...
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/uuv_thruster_manager_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/uuv_thruster_manager_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thruster_manager/uuv_thruster_manager_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.967s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/libuuv_thruster_manager__rosidl_generator_py.so
+[2.967s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/GetThrusterCurve.idl
+[2.967s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/ThrusterManagerInfo.idl
+[2.968s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/SetThrusterManagerConfig.idl
+[2.968s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/GetThrusterManagerConfig.idl
+[2.969s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/GetThrusterCurve.srv
+[2.969s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/GetThrusterCurve_Request.msg
+[2.972s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/GetThrusterCurve_Response.msg
+[2.972s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/ThrusterManagerInfo.srv
+[2.973s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/ThrusterManagerInfo_Request.msg
+[2.973s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/ThrusterManagerInfo_Response.msg
+[2.973s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/SetThrusterManagerConfig.srv
+[2.973s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/SetThrusterManagerConfig_Request.msg
+[2.973s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/SetThrusterManagerConfig_Response.msg
+[2.973s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/GetThrusterManagerConfig.srv
+[2.973s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/GetThrusterManagerConfig_Request.msg
+[2.974s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/srv/GetThrusterManagerConfig_Response.msg
+[2.974s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters-0.6.1-py3.10.egg-info
+[2.974s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters-0.6.1-py3.10.egg-info/SOURCES.txt
+[2.974s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters-0.6.1-py3.10.egg-info/dependency_links.txt
+[2.974s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters-0.6.1-py3.10.egg-info/top_level.txt
+[2.974s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters-0.6.1-py3.10.egg-info/PKG-INFO
+[2.974s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters
+[2.975s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters/thruster_manager.py
+[2.975s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters/__init__.py
+[2.975s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters/models
+[2.978s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters/models/thruster.py
+[2.978s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters/models/thruster_proportional.py
+[2.978s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters/models/__init__.py
+[2.979s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters/models/thruster_custom.py
+[3.045s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters'...
+[3.045s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters/models'...
+[3.054s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models-0.6.1-py3.10.egg-info
+[3.054s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models-0.6.1-py3.10.egg-info/SOURCES.txt
+[3.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models-0.6.1-py3.10.egg-info/dependency_links.txt
+[3.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models-0.6.1-py3.10.egg-info/top_level.txt
+[3.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models-0.6.1-py3.10.egg-info/PKG-INFO
+[3.055s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models
+[3.056s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models/thruster.py
+[3.056s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models/thruster_proportional.py
+[3.056s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models/__init__.py
+[3.056s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models/thruster_custom.py
+[3.102s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages/uuv_thrusters.models'...
+[3.115s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib/uuv_thruster_manager/thruster_allocator.py
+[3.115s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/launch
+[3.116s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/launch/thruster_manager.launch
+[3.117s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/config
+[3.117s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/config/rexrov
+[3.117s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/config/rexrov/thruster_manager.yaml
+[3.117s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/config/rexrov/TAM.yaml
+[3.117s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/ament_index/resource_index/package_run_dependencies/uuv_thruster_manager
+[3.117s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/ament_index/resource_index/parent_prefix_path/uuv_thruster_manager
+[3.118s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/environment/ament_prefix_path.sh
+[3.118s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/environment/ament_prefix_path.dsv
+[3.119s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/environment/path.sh
+[3.119s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/environment/path.dsv
+[3.119s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/local_setup.bash
+[3.119s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/local_setup.sh
+[3.119s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/local_setup.zsh
+[3.120s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/local_setup.dsv
+[3.121s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/package.dsv
+[3.121s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/ament_index/resource_index/packages/uuv_thruster_manager
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_generator_cExport.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_generator_cExport-noconfig.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_typesupport_fastrtps_cExport.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_generator_cppExport.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_manager__rosidl_typesupport_introspection_cExport.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_manager__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_manager__rosidl_typesupport_cExport.cmake
+[3.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_manager__rosidl_typesupport_cExport-noconfig.cmake
+[3.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_manager__rosidl_typesupport_introspection_cppExport.cmake
+[3.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_manager__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_manager__rosidl_typesupport_cppExport.cmake
+[3.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_manager__rosidl_typesupport_cppExport-noconfig.cmake
+[3.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_generator_pyExport.cmake
+[3.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/export_uuv_thruster_manager__rosidl_generator_pyExport-noconfig.cmake
+[3.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/rosidl_cmake-extras.cmake
+[3.126s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.126s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.126s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/ament_cmake_export_libraries-extras.cmake
+[3.126s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/ament_cmake_export_targets-extras.cmake
+[3.126s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.127s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.127s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_managerConfig.cmake
+[3.127s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/cmake/uuv_thruster_managerConfig-version.cmake
+[3.127s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/share/uuv_thruster_manager/package.xml
+[3.130s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager

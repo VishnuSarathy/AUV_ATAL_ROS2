@@ -1,0 +1,977 @@
+[0.045s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs -- -j4 -l4
+[0.374s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.498s] [  1%] Built target ament_cmake_python_copy_uuv_control_msgs
+[0.498s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.566s] running egg_info
+[1.567s] creating uuv_control_msgs.egg-info
+[1.567s] writing uuv_control_msgs.egg-info/PKG-INFO
+[1.567s] writing dependency_links to uuv_control_msgs.egg-info/dependency_links.txt
+[1.575s] writing top-level names to uuv_control_msgs.egg-info/top_level.txt
+[1.575s] writing manifest file 'uuv_control_msgs.egg-info/SOURCES.txt'
+[1.578s] reading manifest file 'uuv_control_msgs.egg-info/SOURCES.txt'
+[1.579s] writing manifest file 'uuv_control_msgs.egg-info/SOURCES.txt'
+[1.745s] [  1%] Built target ament_cmake_python_build_uuv_control_msgs_egg
+[10.724s] [  1%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/msg/detail/trajectory__functions.c.o[0m
+[10.767s] [  2%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/msg/detail/trajectory_point__functions.c.o[0m
+[10.832s] [  2%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/msg/detail/waypoint__functions.c.o[0m
+[10.878s] [  2%] Built target uuv_control_msgs__cpp
+[10.931s] [  3%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[11.019s] [  4%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/msg/detail/waypoint_set__functions.c.o[0m
+[11.109s] [  4%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/add_waypoint__functions.c.o[0m
+[11.235s] [  5%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[11.367s] [  5%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/clear_waypoints__functions.c.o[0m
+[11.504s] [  6%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[11.893s] [  7%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/init_circular_trajectory__functions.c.o[0m
+[12.326s] [  7%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/init_helical_trajectory__functions.c.o[0m
+[12.565s] [  8%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/init_waypoints_from_file__functions.c.o[0m
+[12.968s] [  8%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/get_waypoints__functions.c.o[0m
+[13.270s] [  9%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/go_to__functions.c.o[0m
+[13.623s] [  9%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/go_to_incremental__functions.c.o[0m
+[14.074s] [  9%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/hold__functions.c.o[0m
+[14.368s] [ 10%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/is_running_trajectory__functions.c.o[0m
+[14.512s] [ 10%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/init_waypoint_set__functions.c.o[0m
+[14.610s] [ 11%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/init_rect_trajectory__functions.c.o[0m
+[14.994s] [ 11%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/start_trajectory__functions.c.o[0m
+[15.241s] [ 12%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/switch_to_automatic__functions.c.o[0m
+[15.590s] [ 12%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/switch_to_manual__functions.c.o[0m
+[15.841s] [ 12%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/set_pid_params__functions.c.o[0m
+[16.247s] [ 13%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/get_pid_params__functions.c.o[0m
+[16.416s] [ 13%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/set_sm_controller_params__functions.c.o[0m
+[16.551s] [ 14%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/get_sm_controller_params__functions.c.o[0m
+[16.999s] [ 14%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/set_mbsm_controller_params__functions.c.o[0m
+[17.498s] [ 15%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/get_mbsm_controller_params__functions.c.o[0m
+[17.884s] [ 15%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_control_msgs/srv/detail/reset_controller__functions.c.o[0m
+[18.436s] [ 15%] [32m[1mLinking C shared library libuuv_control_msgs__rosidl_generator_c.so[0m
+[18.858s] [ 15%] Built target uuv_control_msgs__rosidl_generator_c
+[18.942s] [ 16%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[22.996s] [ 16%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/msg/trajectory__type_support.cpp.o[0m
+[25.344s] [ 16%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/msg/trajectory_point__type_support.cpp.o[0m
+[26.308s] [ 17%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/msg/waypoint__type_support.cpp.o[0m
+[26.511s] [ 17%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/msg/detail/trajectory__type_support.cpp.o[0m
+[27.877s] [ 18%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/msg/detail/trajectory_point__type_support.cpp.o[0m
+[27.882s] [ 18%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/msg/waypoint_set__type_support.cpp.o[0m
+[28.032s] [ 18%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/msg/detail/dds_fastrtps/trajectory__type_support.cpp.o[0m
+[29.432s] [ 19%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/add_waypoint__type_support.cpp.o[0m
+[29.486s] [ 19%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/msg/detail/waypoint__type_support.cpp.o[0m
+[30.368s] [ 20%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/msg/detail/dds_fastrtps/trajectory_point__type_support.cpp.o[0m
+[30.468s] [ 20%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/clear_waypoints__type_support.cpp.o[0m
+[31.275s] [ 21%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/msg/detail/waypoint_set__type_support.cpp.o[0m
+[31.350s] [ 21%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/msg/detail/dds_fastrtps/waypoint__type_support.cpp.o[0m
+[31.574s] [ 22%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/init_circular_trajectory__type_support.cpp.o[0m
+[32.187s] [ 22%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/init_helical_trajectory__type_support.cpp.o[0m
+[32.847s] [ 22%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/msg/detail/dds_fastrtps/waypoint_set__type_support.cpp.o[0m
+[32.958s] [ 22%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/add_waypoint__type_support.cpp.o[0m
+[33.404s] [ 22%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/init_waypoints_from_file__type_support.cpp.o[0m
+[34.193s] [ 22%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/clear_waypoints__type_support.cpp.o[0m
+[34.500s] [ 23%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/get_waypoints__type_support.cpp.o[0m
+[34.549s] [ 24%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/add_waypoint__type_support.cpp.o[0m
+[35.554s] [ 24%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/go_to__type_support.cpp.o[0m
+[36.741s] [ 25%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/go_to_incremental__type_support.cpp.o[0m
+[36.745s] [ 25%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/clear_waypoints__type_support.cpp.o[0m
+[36.756s] [ 26%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/init_circular_trajectory__type_support.cpp.o[0m
+[36.772s] [ 26%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/msg/detail/trajectory__type_support_c.cpp.o[0m
+[37.728s] [ 26%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/hold__type_support.cpp.o[0m
+[38.027s] [ 27%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/msg/detail/trajectory_point__type_support_c.cpp.o[0m
+[38.154s] [ 27%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/init_helical_trajectory__type_support.cpp.o[0m
+[38.391s] [ 28%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/is_running_trajectory__type_support.cpp.o[0m
+[38.401s] [ 29%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/init_circular_trajectory__type_support.cpp.o[0m
+[39.313s] [ 29%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/msg/detail/waypoint__type_support_c.cpp.o[0m
+[39.464s] [ 29%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/init_helical_trajectory__type_support.cpp.o[0m
+[39.616s] [ 29%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/init_waypoint_set__type_support.cpp.o[0m
+[39.836s] [ 30%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/init_waypoints_from_file__type_support.cpp.o[0m
+[40.379s] [ 30%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/msg/detail/waypoint_set__type_support_c.cpp.o[0m
+[40.556s] [ 31%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/init_rect_trajectory__type_support.cpp.o[0m
+[41.185s] [ 31%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/start_trajectory__type_support.cpp.o[0m
+[41.388s] [ 32%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/init_waypoints_from_file__type_support.cpp.o[0m
+[41.455s] [ 33%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/add_waypoint__type_support_c.cpp.o[0m
+[41.710s] [ 33%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/get_waypoints__type_support.cpp.o[0m
+[42.301s] [ 33%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/switch_to_automatic__type_support.cpp.o[0m
+[42.536s] [ 33%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/get_waypoints__type_support.cpp.o[0m
+[42.876s] [ 33%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/clear_waypoints__type_support_c.cpp.o[0m
+[43.154s] [ 34%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/switch_to_manual__type_support.cpp.o[0m
+[43.386s] [ 35%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/go_to__type_support.cpp.o[0m
+[43.885s] [ 36%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/init_circular_trajectory__type_support_c.cpp.o[0m
+[44.138s] [ 36%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/set_pid_params__type_support.cpp.o[0m
+[44.922s] [ 36%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/go_to__type_support.cpp.o[0m
+[45.112s] [ 36%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/go_to_incremental__type_support.cpp.o[0m
+[45.414s] [ 37%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/get_pid_params__type_support.cpp.o[0m
+[46.119s] [ 37%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/init_helical_trajectory__type_support_c.cpp.o[0m
+[46.270s] [ 37%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/hold__type_support.cpp.o[0m
+[46.978s] [ 37%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/set_sm_controller_params__type_support.cpp.o[0m
+[47.109s] [ 38%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/init_waypoints_from_file__type_support_c.cpp.o[0m
+[47.138s] [ 39%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/go_to_incremental__type_support.cpp.o[0m
+[48.110s] [ 40%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/is_running_trajectory__type_support.cpp.o[0m
+[48.141s] [ 41%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/get_sm_controller_params__type_support.cpp.o[0m
+[48.923s] [ 41%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/get_waypoints__type_support_c.cpp.o[0m
+[49.188s] [ 41%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/hold__type_support.cpp.o[0m
+[49.208s] [ 41%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/set_mbsm_controller_params__type_support.cpp.o[0m
+[49.831s] [ 41%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/go_to__type_support_c.cpp.o[0m
+[49.889s] [ 41%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/init_waypoint_set__type_support.cpp.o[0m
+[50.049s] [ 41%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/get_mbsm_controller_params__type_support.cpp.o[0m
+[50.443s] [ 42%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/is_running_trajectory__type_support.cpp.o[0m
+[50.609s] [ 43%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/go_to_incremental__type_support_c.cpp.o[0m
+[50.664s] [ 44%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_control_msgs/srv/reset_controller__type_support.cpp.o[0m
+[51.298s] [ 44%] [32m[1mLinking CXX shared library libuuv_control_msgs__rosidl_typesupport_cpp.so[0m
+[51.348s] [ 45%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/init_rect_trajectory__type_support.cpp.o[0m
+[51.434s] [ 45%] Built target uuv_control_msgs__rosidl_typesupport_cpp
+[51.460s] [ 45%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/init_waypoint_set__type_support.cpp.o[0m
+[51.787s] [ 45%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/hold__type_support_c.cpp.o[0m
+[52.304s] [ 45%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/start_trajectory__type_support.cpp.o[0m
+[52.427s] [ 46%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/init_rect_trajectory__type_support.cpp.o[0m
+[52.498s] [ 47%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/is_running_trajectory__type_support_c.cpp.o[0m
+[53.083s] [ 48%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/switch_to_automatic__type_support.cpp.o[0m
+[53.256s] [ 48%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/init_waypoint_set__type_support_c.cpp.o[0m
+[53.258s] [ 48%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/start_trajectory__type_support.cpp.o[0m
+[53.890s] [ 48%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/switch_to_manual__type_support.cpp.o[0m
+[53.980s] [ 49%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/init_rect_trajectory__type_support_c.cpp.o[0m
+[53.999s] [ 49%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/switch_to_automatic__type_support.cpp.o[0m
+[54.640s] [ 49%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/set_pid_params__type_support.cpp.o[0m
+[54.739s] [ 50%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/switch_to_manual__type_support.cpp.o[0m
+[54.801s] [ 50%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/start_trajectory__type_support_c.cpp.o[0m
+[55.412s] [ 51%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/get_pid_params__type_support.cpp.o[0m
+[55.456s] [ 52%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/switch_to_automatic__type_support_c.cpp.o[0m
+[55.584s] [ 52%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/set_pid_params__type_support.cpp.o[0m
+[56.157s] [ 52%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/switch_to_manual__type_support_c.cpp.o[0m
+[56.295s] [ 52%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/set_sm_controller_params__type_support.cpp.o[0m
+[56.523s] [ 53%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/get_pid_params__type_support.cpp.o[0m
+[56.908s] [ 53%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/set_pid_params__type_support_c.cpp.o[0m
+[57.208s] [ 54%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/get_sm_controller_params__type_support.cpp.o[0m
+[57.504s] [ 54%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/set_sm_controller_params__type_support.cpp.o[0m
+[57.718s] [ 55%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/get_pid_params__type_support_c.cpp.o[0m
+[58.146s] [ 55%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/set_mbsm_controller_params__type_support.cpp.o[0m
+[58.338s] [ 56%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/get_sm_controller_params__type_support.cpp.o[0m
+[58.599s] [ 56%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/set_sm_controller_params__type_support_c.cpp.o[0m
+[58.997s] [ 57%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/get_mbsm_controller_params__type_support.cpp.o[0m
+[59.176s] [ 57%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/set_mbsm_controller_params__type_support.cpp.o[0m
+[59.358s] [ 58%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/get_sm_controller_params__type_support_c.cpp.o[0m
+[59.942s] [ 58%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_control_msgs/srv/detail/reset_controller__type_support.cpp.o[0m
+[60.106s] [ 58%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/set_mbsm_controller_params__type_support_c.cpp.o[0m
+[60.209s] [ 59%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/get_mbsm_controller_params__type_support.cpp.o[0m
+[60.673s] [ 60%] [32m[1mLinking CXX shared library libuuv_control_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[60.859s] [ 61%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/get_mbsm_controller_params__type_support_c.cpp.o[0m
+[60.927s] [ 61%] Built target uuv_control_msgs__rosidl_typesupport_introspection_cpp
+[61.146s] [ 61%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_control_msgs/srv/detail/dds_fastrtps/reset_controller__type_support.cpp.o[0m
+[61.568s] [ 61%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_control_msgs/srv/detail/reset_controller__type_support_c.cpp.o[0m
+[61.863s] [ 61%] [32m[1mLinking CXX shared library libuuv_control_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[62.095s] [ 61%] Built target uuv_control_msgs__rosidl_typesupport_fastrtps_cpp
+[62.268s] [ 61%] [32m[1mLinking CXX shared library libuuv_control_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[62.442s] [ 61%] Built target uuv_control_msgs__rosidl_typesupport_fastrtps_c
+[62.455s] [ 62%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[65.463s] [ 62%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/msg/trajectory__type_support.cpp.o[0m
+[65.504s] [ 63%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/msg/waypoint__type_support.cpp.o[0m
+[65.552s] [ 63%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/msg/waypoint_set__type_support.cpp.o[0m
+[65.584s] [ 64%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/add_waypoint__type_support.cpp.o[0m
+[65.632s] [ 64%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/clear_waypoints__type_support.cpp.o[0m
+[65.685s] [ 65%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/init_circular_trajectory__type_support.cpp.o[0m
+[65.719s] [ 65%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/init_helical_trajectory__type_support.cpp.o[0m
+[65.762s] [ 66%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/init_waypoints_from_file__type_support.cpp.o[0m
+[65.813s] [ 66%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/get_waypoints__type_support.cpp.o[0m
+[65.849s] [ 66%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/go_to__type_support.cpp.o[0m
+[65.894s] [ 67%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/go_to_incremental__type_support.cpp.o[0m
+[65.940s] [ 67%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/hold__type_support.cpp.o[0m
+[65.976s] [ 68%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/is_running_trajectory__type_support.cpp.o[0m
+[66.021s] [ 68%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/init_waypoint_set__type_support.cpp.o[0m
+[66.065s] [ 69%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/init_rect_trajectory__type_support.cpp.o[0m
+[66.104s] [ 69%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/start_trajectory__type_support.cpp.o[0m
+[66.146s] [ 69%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/switch_to_automatic__type_support.cpp.o[0m
+[66.178s] [ 70%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/switch_to_manual__type_support.cpp.o[0m
+[66.216s] [ 70%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/set_pid_params__type_support.cpp.o[0m
+[66.260s] [ 71%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/get_pid_params__type_support.cpp.o[0m
+[66.295s] [ 71%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/set_sm_controller_params__type_support.cpp.o[0m
+[66.334s] [ 72%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/get_sm_controller_params__type_support.cpp.o[0m
+[66.371s] [ 72%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/set_mbsm_controller_params__type_support.cpp.o[0m
+[66.421s] [ 72%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/get_mbsm_controller_params__type_support.cpp.o[0m
+[66.469s] [ 73%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/srv/reset_controller__type_support.cpp.o[0m
+[66.513s] [ 73%] [32mBuilding CXX object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_control_msgs/msg/trajectory_point__type_support.cpp.o[0m
+[66.561s] [ 73%] [32m[1mLinking CXX shared library libuuv_control_msgs__rosidl_typesupport_c.so[0m
+[66.717s] [ 73%] Built target uuv_control_msgs__rosidl_typesupport_c
+[66.733s] [ 74%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[70.627s] [ 74%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/msg/detail/trajectory__type_support.c.o[0m
+[70.671s] [ 75%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/msg/detail/waypoint_set__type_support.c.o[0m
+[70.724s] [ 75%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/add_waypoint__type_support.c.o[0m
+[70.778s] [ 75%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/clear_waypoints__type_support.c.o[0m
+[70.819s] [ 76%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/init_circular_trajectory__type_support.c.o[0m
+[70.873s] [ 76%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/init_helical_trajectory__type_support.c.o[0m
+[70.912s] [ 77%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/init_waypoints_from_file__type_support.c.o[0m
+[70.970s] [ 77%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/get_waypoints__type_support.c.o[0m
+[71.020s] [ 78%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/go_to__type_support.c.o[0m
+[71.060s] [ 78%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/go_to_incremental__type_support.c.o[0m
+[71.106s] [ 78%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/hold__type_support.c.o[0m
+[71.149s] [ 79%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/is_running_trajectory__type_support.c.o[0m
+[71.185s] [ 79%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/init_waypoint_set__type_support.c.o[0m
+[71.244s] [ 80%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/init_rect_trajectory__type_support.c.o[0m
+[71.285s] [ 80%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/start_trajectory__type_support.c.o[0m
+[71.335s] [ 81%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/switch_to_automatic__type_support.c.o[0m
+[71.388s] [ 81%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/switch_to_manual__type_support.c.o[0m
+[71.427s] [ 81%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/set_pid_params__type_support.c.o[0m
+[71.486s] [ 82%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/get_pid_params__type_support.c.o[0m
+[71.537s] [ 82%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/set_sm_controller_params__type_support.c.o[0m
+[71.596s] [ 83%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/get_sm_controller_params__type_support.c.o[0m
+[71.649s] [ 83%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/set_mbsm_controller_params__type_support.c.o[0m
+[71.720s] [ 84%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/get_mbsm_controller_params__type_support.c.o[0m
+[71.790s] [ 84%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/srv/detail/reset_controller__type_support.c.o[0m
+[71.839s] [ 84%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/msg/detail/waypoint__type_support.c.o[0m
+[71.881s] [ 85%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_control_msgs/msg/detail/trajectory_point__type_support.c.o[0m
+[71.940s] [ 86%] [32m[1mLinking C shared library libuuv_control_msgs__rosidl_typesupport_introspection_c.so[0m
+[71.999s] [ 86%] Built target uuv_control_msgs__rosidl_typesupport_introspection_c
+[72.021s] [ 86%] Built target uuv_control_msgs
+[72.046s] [ 86%] [34m[1mGenerating Python code for ROS interfaces[0m
+[79.902s] [ 86%] Built target uuv_control_msgs__py
+[79.926s] [ 87%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/msg/_trajectory_s.c.o[0m
+[80.082s] [ 87%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/msg/_waypoint_set_s.c.o[0m
+[80.212s] [ 88%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_add_waypoint_s.c.o[0m
+[80.352s] [ 88%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_clear_waypoints_s.c.o[0m
+[80.485s] [ 89%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_init_circular_trajectory_s.c.o[0m
+[80.628s] [ 89%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_init_helical_trajectory_s.c.o[0m
+[80.782s] [ 89%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_init_waypoints_from_file_s.c.o[0m
+[80.918s] [ 90%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_get_waypoints_s.c.o[0m
+[81.051s] [ 90%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_go_to_s.c.o[0m
+[81.211s] [ 91%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_go_to_incremental_s.c.o[0m
+[81.339s] [ 91%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_hold_s.c.o[0m
+[81.470s] [ 92%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_is_running_trajectory_s.c.o[0m
+[81.617s] [ 92%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_init_waypoint_set_s.c.o[0m
+[81.761s] [ 92%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_init_rect_trajectory_s.c.o[0m
+[81.903s] [ 93%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_start_trajectory_s.c.o[0m
+[82.035s] [ 93%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_switch_to_automatic_s.c.o[0m
+[82.175s] [ 94%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_switch_to_manual_s.c.o[0m
+[82.309s] [ 94%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_set_pid_params_s.c.o[0m
+[82.484s] [ 95%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_get_pid_params_s.c.o[0m
+[82.638s] [ 95%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_set_sm_controller_params_s.c.o[0m
+[82.786s] [ 95%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_get_sm_controller_params_s.c.o[0m
+[82.940s] [ 96%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_set_mbsm_controller_params_s.c.o[0m
+[83.120s] [ 96%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_get_mbsm_controller_params_s.c.o[0m
+[83.279s] [ 97%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/srv/_reset_controller_s.c.o[0m
+[83.421s] [ 98%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/msg/_waypoint_s.c.o[0m
+[83.562s] [ 98%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_control_msgs/msg/_trajectory_point_s.c.o[0m
+[83.697s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/uuv_control_msgs/libuuv_control_msgs__rosidl_generator_py.so[0m
+[83.759s] [ 98%] Built target uuv_control_msgs__rosidl_generator_py
+[83.790s] [ 99%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/uuv_control_msgs/_uuv_control_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[84.119s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[84.172s] [ 99%] Built target uuv_control_msgs__rosidl_typesupport_fastrtps_c__pyext
+[84.196s] [100%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/uuv_control_msgs/_uuv_control_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[84.505s] [100%] [32m[1mLinking C shared library rosidl_generator_py/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[84.555s] [100%] Built target uuv_control_msgs__rosidl_typesupport_c__pyext
+[84.584s] [100%] [32mBuilding C object CMakeFiles/uuv_control_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/uuv_control_msgs/_uuv_control_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[84.910s] [100%] [32m[1mLinking C shared library rosidl_generator_py/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[84.956s] [100%] Built target uuv_control_msgs__rosidl_typesupport_introspection_c__pyext
+[84.981s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs -- -j4 -l4
+[84.983s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs
+[84.993s] -- Install configuration: ""
+[84.995s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/ament_index/resource_index/rosidl_interfaces/uuv_control_msgs
+[84.995s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs
+[84.997s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv
+[84.998s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail
+[85.002s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__struct.h
+[85.002s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__functions.h
+[85.002s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__type_support.h
+[85.002s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__functions.h
+[85.002s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__struct.h
+[85.003s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__struct.h
+[85.003s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__functions.h
+[85.003s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__functions.c
+[85.003s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__functions.c
+[85.005s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__type_support.h
+[85.005s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__functions.c
+[85.006s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__type_support.h
+[85.006s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__functions.c
+[85.006s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__type_support.h
+[85.006s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__struct.h
+[85.006s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__functions.h
+[85.006s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__functions.h
+[85.006s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__type_support.h
+[85.006s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__functions.c
+[85.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__struct.h
+[85.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__functions.h
+[85.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__struct.h
+[85.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__type_support.h
+[85.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__functions.c
+[85.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__type_support.h
+[85.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__functions.c
+[85.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__functions.h
+[85.008s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__functions.h
+[85.008s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__struct.h
+[85.008s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__type_support.h
+[85.008s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__struct.h
+[85.008s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__struct.h
+[85.008s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__functions.h
+[85.008s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__functions.h
+[85.009s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__functions.h
+[85.009s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__type_support.h
+[85.009s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__type_support.h
+[85.009s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__type_support.h
+[85.009s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__functions.c
+[85.009s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__struct.h
+[85.010s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__functions.c
+[85.010s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__struct.h
+[85.010s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__functions.c
+[85.010s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__functions.c
+[85.010s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__functions.h
+[85.010s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__functions.c
+[85.011s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__type_support.h
+[85.011s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__functions.c
+[85.011s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__struct.h
+[85.011s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__struct.h
+[85.011s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__type_support.h
+[85.011s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__functions.h
+[85.012s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__functions.h
+[85.012s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__functions.c
+[85.012s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__functions.h
+[85.012s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__functions.c
+[85.012s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__functions.c
+[85.013s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__struct.h
+[85.013s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__functions.h
+[85.013s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__type_support.h
+[85.013s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__functions.c
+[85.013s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__type_support.h
+[85.014s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__functions.c
+[85.014s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__struct.h
+[85.014s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__type_support.h
+[85.014s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__functions.c
+[85.014s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__struct.h
+[85.014s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__type_support.h
+[85.015s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__functions.h
+[85.015s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__struct.h
+[85.015s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__functions.c
+[85.015s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__type_support.h
+[85.015s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__struct.h
+[85.015s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__type_support.h
+[85.016s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__struct.h
+[85.016s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__struct.h
+[85.016s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__functions.h
+[85.016s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__struct.h
+[85.016s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__type_support.h
+[85.016s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__functions.h
+[85.017s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__functions.c
+[85.017s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__type_support.h
+[85.017s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__functions.c
+[85.017s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__struct.h
+[85.017s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__functions.h
+[85.018s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__functions.h
+[85.018s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__functions.h
+[85.018s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__type_support.h
+[85.018s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/switch_to_manual.h
+[85.019s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/get_waypoints.h
+[85.019s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_waypoints_from_file.h
+[85.020s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/is_running_trajectory.h
+[85.020s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/switch_to_automatic.h
+[85.020s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/set_sm_controller_params.h
+[85.020s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/go_to.h
+[85.020s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/hold.h
+[85.021s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/start_trajectory.h
+[85.021s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_circular_trajectory.h
+[85.021s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/go_to_incremental.h
+[85.021s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/get_pid_params.h
+[85.021s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/set_pid_params.h
+[85.022s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/get_sm_controller_params.h
+[85.022s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_rect_trajectory.h
+[85.022s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/add_waypoint.h
+[85.022s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_waypoint_set.h
+[85.022s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/clear_waypoints.h
+[85.022s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/get_mbsm_controller_params.h
+[85.022s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/reset_controller.h
+[85.022s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_helical_trajectory.h
+[85.023s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/set_mbsm_controller_params.h
+[85.023s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg
+[85.023s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail
+[85.023s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__struct.h
+[85.023s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__struct.h
+[85.023s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__functions.h
+[85.023s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__type_support.h
+[85.024s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__type_support.h
+[85.024s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__struct.h
+[85.024s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__type_support.h
+[85.024s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__functions.c
+[85.024s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__functions.h
+[85.025s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__functions.h
+[85.025s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__type_support.h
+[85.025s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__functions.c
+[85.025s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__struct.h
+[85.025s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__functions.h
+[85.025s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__functions.c
+[85.025s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__functions.c
+[85.026s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/trajectory.h
+[85.026s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/trajectory_point.h
+[85.026s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/waypoint_set.h
+[85.026s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/rosidl_generator_c__visibility_control.h
+[85.026s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/waypoint.h
+[85.026s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/environment/library_path.sh
+[85.026s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/environment/library_path.dsv
+[85.027s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_generator_c.so
+[85.027s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_generator_c.so" to ""
+[85.028s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs
+[85.028s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv
+[85.028s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail
+[85.028s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__rosidl_typesupport_fastrtps_c.h
+[85.028s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__rosidl_typesupport_fastrtps_c.h
+[85.029s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__rosidl_typesupport_fastrtps_c.h
+[85.029s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__rosidl_typesupport_fastrtps_c.h
+[85.029s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__rosidl_typesupport_fastrtps_c.h
+[85.029s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__rosidl_typesupport_fastrtps_c.h
+[85.029s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__rosidl_typesupport_fastrtps_c.h
+[85.029s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__rosidl_typesupport_fastrtps_c.h
+[85.030s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__rosidl_typesupport_fastrtps_c.h
+[85.030s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__rosidl_typesupport_fastrtps_c.h
+[85.030s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__rosidl_typesupport_fastrtps_c.h
+[85.030s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__rosidl_typesupport_fastrtps_c.h
+[85.030s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__rosidl_typesupport_fastrtps_c.h
+[85.031s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__rosidl_typesupport_fastrtps_c.h
+[85.031s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__rosidl_typesupport_fastrtps_c.h
+[85.031s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__rosidl_typesupport_fastrtps_c.h
+[85.031s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__rosidl_typesupport_fastrtps_c.h
+[85.031s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__rosidl_typesupport_fastrtps_c.h
+[85.032s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__rosidl_typesupport_fastrtps_c.h
+[85.032s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__rosidl_typesupport_fastrtps_c.h
+[85.032s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__rosidl_typesupport_fastrtps_c.h
+[85.032s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__rosidl_typesupport_fastrtps_c.h
+[85.032s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg
+[85.032s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail
+[85.033s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__rosidl_typesupport_fastrtps_c.h
+[85.033s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__rosidl_typesupport_fastrtps_c.h
+[85.033s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__rosidl_typesupport_fastrtps_c.h
+[85.033s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__rosidl_typesupport_fastrtps_c.h
+[85.033s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[85.034s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_fastrtps_c.so
+[85.034s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[85.035s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs
+[85.035s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv
+[85.035s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail
+[85.035s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__type_support.hpp
+[85.036s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__traits.hpp
+[85.036s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__struct.hpp
+[85.036s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__struct.hpp
+[85.036s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__builder.hpp
+[85.036s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__traits.hpp
+[85.037s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__traits.hpp
+[85.037s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__struct.hpp
+[85.037s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__traits.hpp
+[85.037s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__traits.hpp
+[85.037s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__struct.hpp
+[85.038s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__type_support.hpp
+[85.038s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__type_support.hpp
+[85.038s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__type_support.hpp
+[85.038s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__type_support.hpp
+[85.038s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__type_support.hpp
+[85.039s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__struct.hpp
+[85.039s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__struct.hpp
+[85.039s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__struct.hpp
+[85.039s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__builder.hpp
+[85.039s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__struct.hpp
+[85.039s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__struct.hpp
+[85.040s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__traits.hpp
+[85.040s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__traits.hpp
+[85.040s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__builder.hpp
+[85.040s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__builder.hpp
+[85.040s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__type_support.hpp
+[85.041s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__traits.hpp
+[85.041s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__builder.hpp
+[85.041s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__traits.hpp
+[85.041s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__struct.hpp
+[85.041s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__struct.hpp
+[85.042s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__builder.hpp
+[85.042s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__traits.hpp
+[85.042s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__struct.hpp
+[85.042s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__builder.hpp
+[85.042s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__type_support.hpp
+[85.043s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__struct.hpp
+[85.043s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__builder.hpp
+[85.043s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__struct.hpp
+[85.043s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__type_support.hpp
+[85.043s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__builder.hpp
+[85.044s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__traits.hpp
+[85.044s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__type_support.hpp
+[85.044s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__builder.hpp
+[85.044s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__traits.hpp
+[85.044s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__type_support.hpp
+[85.045s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__type_support.hpp
+[85.045s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__type_support.hpp
+[85.045s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__type_support.hpp
+[85.045s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__builder.hpp
+[85.045s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__traits.hpp
+[85.046s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__struct.hpp
+[85.046s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__type_support.hpp
+[85.046s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__builder.hpp
+[85.046s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__traits.hpp
+[85.046s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__builder.hpp
+[85.046s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__type_support.hpp
+[85.047s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__traits.hpp
+[85.047s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__builder.hpp
+[85.047s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__type_support.hpp
+[85.048s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__builder.hpp
+[85.048s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__struct.hpp
+[85.048s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__struct.hpp
+[85.048s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__struct.hpp
+[85.048s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__struct.hpp
+[85.048s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__struct.hpp
+[85.049s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__type_support.hpp
+[85.049s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__struct.hpp
+[85.049s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__builder.hpp
+[85.049s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__traits.hpp
+[85.049s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__builder.hpp
+[85.050s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__traits.hpp
+[85.050s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__traits.hpp
+[85.050s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__traits.hpp
+[85.050s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__type_support.hpp
+[85.050s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__builder.hpp
+[85.051s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__builder.hpp
+[85.051s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__traits.hpp
+[85.051s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__traits.hpp
+[85.051s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__builder.hpp
+[85.051s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__traits.hpp
+[85.051s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__builder.hpp
+[85.052s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__type_support.hpp
+[85.052s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__type_support.hpp
+[85.052s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__builder.hpp
+[85.052s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__struct.hpp
+[85.052s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__type_support.hpp
+[85.053s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/reset_controller.hpp
+[85.053s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/start_trajectory.hpp
+[85.053s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/get_mbsm_controller_params.hpp
+[85.053s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/get_waypoints.hpp
+[85.054s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/is_running_trajectory.hpp
+[85.054s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/set_sm_controller_params.hpp
+[85.054s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_waypoint_set.hpp
+[85.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/get_sm_controller_params.hpp
+[85.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/switch_to_manual.hpp
+[85.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/hold.hpp
+[85.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_circular_trajectory.hpp
+[85.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/set_mbsm_controller_params.hpp
+[85.055s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_rect_trajectory.hpp
+[85.056s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/add_waypoint.hpp
+[85.056s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/clear_waypoints.hpp
+[85.056s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/go_to.hpp
+[85.057s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/get_pid_params.hpp
+[85.058s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/go_to_incremental.hpp
+[85.058s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/switch_to_automatic.hpp
+[85.058s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_waypoints_from_file.hpp
+[85.059s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/set_pid_params.hpp
+[85.059s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/init_helical_trajectory.hpp
+[85.059s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg
+[85.059s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail
+[85.059s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__type_support.hpp
+[85.059s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__traits.hpp
+[85.060s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__traits.hpp
+[85.060s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__builder.hpp
+[85.060s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__builder.hpp
+[85.060s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__struct.hpp
+[85.060s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__struct.hpp
+[85.061s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__traits.hpp
+[85.061s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__type_support.hpp
+[85.061s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__struct.hpp
+[85.061s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__type_support.hpp
+[85.061s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__builder.hpp
+[85.061s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__type_support.hpp
+[85.061s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__traits.hpp
+[85.062s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__struct.hpp
+[85.062s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__builder.hpp
+[85.062s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/waypoint.hpp
+[85.062s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/trajectory.hpp
+[85.062s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/waypoint_set.hpp
+[85.062s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/trajectory_point.hpp
+[85.062s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[85.062s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs
+[85.062s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv
+[85.063s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail
+[85.063s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/dds_fastrtps
+[85.063s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__rosidl_typesupport_fastrtps_cpp.hpp
+[85.063s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__rosidl_typesupport_fastrtps_cpp.hpp
+[85.064s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__rosidl_typesupport_fastrtps_cpp.hpp
+[85.064s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__rosidl_typesupport_fastrtps_cpp.hpp
+[85.064s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__rosidl_typesupport_fastrtps_cpp.hpp
+[85.064s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__rosidl_typesupport_fastrtps_cpp.hpp
+[85.064s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[85.065s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__rosidl_typesupport_fastrtps_cpp.hpp
+[85.065s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__rosidl_typesupport_fastrtps_cpp.hpp
+[85.065s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__rosidl_typesupport_fastrtps_cpp.hpp
+[85.065s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__rosidl_typesupport_fastrtps_cpp.hpp
+[85.065s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[85.065s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__rosidl_typesupport_fastrtps_cpp.hpp
+[85.066s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__rosidl_typesupport_fastrtps_cpp.hpp
+[85.066s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[85.066s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__rosidl_typesupport_fastrtps_cpp.hpp
+[85.066s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__rosidl_typesupport_fastrtps_cpp.hpp
+[85.066s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__rosidl_typesupport_fastrtps_cpp.hpp
+[85.067s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__rosidl_typesupport_fastrtps_cpp.hpp
+[85.067s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[85.067s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__rosidl_typesupport_fastrtps_cpp.hpp
+[85.067s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[85.067s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg
+[85.068s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail
+[85.068s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/dds_fastrtps
+[85.068s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__rosidl_typesupport_fastrtps_cpp.hpp
+[85.069s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[85.069s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__rosidl_typesupport_fastrtps_cpp.hpp
+[85.069s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__rosidl_typesupport_fastrtps_cpp.hpp
+[85.069s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[85.069s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_fastrtps_cpp.so
+[85.070s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[85.070s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs
+[85.071s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv
+[85.071s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail
+[85.071s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__type_support.c
+[85.071s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__rosidl_typesupport_introspection_c.h
+[85.072s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__rosidl_typesupport_introspection_c.h
+[85.072s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__rosidl_typesupport_introspection_c.h
+[85.072s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__type_support.c
+[85.072s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__rosidl_typesupport_introspection_c.h
+[85.072s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__rosidl_typesupport_introspection_c.h
+[85.073s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__rosidl_typesupport_introspection_c.h
+[85.075s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__rosidl_typesupport_introspection_c.h
+[85.076s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__type_support.c
+[85.076s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__type_support.c
+[85.077s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__type_support.c
+[85.077s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__type_support.c
+[85.077s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__rosidl_typesupport_introspection_c.h
+[85.077s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__rosidl_typesupport_introspection_c.h
+[85.077s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__type_support.c
+[85.078s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__type_support.c
+[85.078s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__rosidl_typesupport_introspection_c.h
+[85.078s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__type_support.c
+[85.078s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__type_support.c
+[85.078s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__type_support.c
+[85.078s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__type_support.c
+[85.079s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__rosidl_typesupport_introspection_c.h
+[85.079s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__rosidl_typesupport_introspection_c.h
+[85.079s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__type_support.c
+[85.079s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__type_support.c
+[85.080s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__rosidl_typesupport_introspection_c.h
+[85.080s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__rosidl_typesupport_introspection_c.h
+[85.080s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__rosidl_typesupport_introspection_c.h
+[85.080s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__rosidl_typesupport_introspection_c.h
+[85.080s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__rosidl_typesupport_introspection_c.h
+[85.081s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__rosidl_typesupport_introspection_c.h
+[85.081s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__type_support.c
+[85.081s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__type_support.c
+[85.081s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__type_support.c
+[85.084s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__type_support.c
+[85.084s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__rosidl_typesupport_introspection_c.h
+[85.084s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__type_support.c
+[85.086s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__type_support.c
+[85.086s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__rosidl_typesupport_introspection_c.h
+[85.086s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__rosidl_typesupport_introspection_c.h
+[85.086s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__rosidl_typesupport_introspection_c.h
+[85.086s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__type_support.c
+[85.087s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__type_support.c
+[85.087s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg
+[85.087s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail
+[85.087s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__type_support.c
+[85.087s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__rosidl_typesupport_introspection_c.h
+[85.087s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__rosidl_typesupport_introspection_c.h
+[85.087s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__type_support.c
+[85.087s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__rosidl_typesupport_introspection_c.h
+[85.087s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__type_support.c
+[85.088s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__rosidl_typesupport_introspection_c.h
+[85.088s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__type_support.c
+[85.088s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[85.088s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_introspection_c.so
+[85.088s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_introspection_c.so" to ""
+[85.088s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_c.so
+[85.089s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_c.so" to ""
+[85.089s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs
+[85.089s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv
+[85.089s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail
+[85.089s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__type_support.cpp
+[85.090s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__rosidl_typesupport_introspection_cpp.hpp
+[85.090s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[85.090s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__type_support.cpp
+[85.090s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__rosidl_typesupport_introspection_cpp.hpp
+[85.090s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__type_support.cpp
+[85.090s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__rosidl_typesupport_introspection_cpp.hpp
+[85.090s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[85.091s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__type_support.cpp
+[85.091s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__type_support.cpp
+[85.091s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_sm_controller_params__type_support.cpp
+[85.092s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/add_waypoint__type_support.cpp
+[85.092s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__rosidl_typesupport_introspection_cpp.hpp
+[85.093s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_sm_controller_params__rosidl_typesupport_introspection_cpp.hpp
+[85.093s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__type_support.cpp
+[85.093s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_mbsm_controller_params__rosidl_typesupport_introspection_cpp.hpp
+[85.093s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_waypoints__type_support.cpp
+[85.093s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__type_support.cpp
+[85.094s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__rosidl_typesupport_introspection_cpp.hpp
+[85.094s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__type_support.cpp
+[85.094s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_circular_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[85.094s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__rosidl_typesupport_introspection_cpp.hpp
+[85.095s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[85.095s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__type_support.cpp
+[85.095s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_pid_params__rosidl_typesupport_introspection_cpp.hpp
+[85.096s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__rosidl_typesupport_introspection_cpp.hpp
+[85.096s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/start_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[85.096s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to__type_support.cpp
+[85.096s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/hold__type_support.cpp
+[85.096s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__rosidl_typesupport_introspection_cpp.hpp
+[85.097s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__type_support.cpp
+[85.097s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_helical_trajectory__type_support.cpp
+[85.097s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoint_set__rosidl_typesupport_introspection_cpp.hpp
+[85.097s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/set_mbsm_controller_params__type_support.cpp
+[85.097s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_rect_trajectory__type_support.cpp
+[85.098s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__rosidl_typesupport_introspection_cpp.hpp
+[85.098s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_manual__type_support.cpp
+[85.098s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/init_waypoints_from_file__rosidl_typesupport_introspection_cpp.hpp
+[85.098s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/clear_waypoints__rosidl_typesupport_introspection_cpp.hpp
+[85.099s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/go_to_incremental__rosidl_typesupport_introspection_cpp.hpp
+[85.099s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/get_pid_params__rosidl_typesupport_introspection_cpp.hpp
+[85.100s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/reset_controller__type_support.cpp
+[85.100s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/is_running_trajectory__type_support.cpp
+[85.100s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/srv/detail/switch_to_automatic__type_support.cpp
+[85.100s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg
+[85.100s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail
+[85.101s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__type_support.cpp
+[85.102s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__rosidl_typesupport_introspection_cpp.hpp
+[85.102s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__type_support.cpp
+[85.102s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__rosidl_typesupport_introspection_cpp.hpp
+[85.103s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory_point__type_support.cpp
+[85.103s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint__type_support.cpp
+[85.103s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/waypoint_set__rosidl_typesupport_introspection_cpp.hpp
+[85.103s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/include/uuv_control_msgs/uuv_control_msgs/msg/detail/trajectory__rosidl_typesupport_introspection_cpp.hpp
+[85.103s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_introspection_cpp.so
+[85.104s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[85.104s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_cpp.so
+[85.106s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_typesupport_cpp.so" to ""
+[85.106s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/environment/pythonpath.sh
+[85.106s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/environment/pythonpath.dsv
+[85.106s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs-0.6.1-py3.10.egg-info
+[85.106s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs-0.6.1-py3.10.egg-info/SOURCES.txt
+[85.108s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs-0.6.1-py3.10.egg-info/dependency_links.txt
+[85.108s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs-0.6.1-py3.10.egg-info/top_level.txt
+[85.108s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs-0.6.1-py3.10.egg-info/PKG-INFO
+[85.111s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs
+[85.111s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv
+[85.112s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_mbsm_controller_params_s.c
+[85.112s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_mbsm_controller_params.py
+[85.112s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_go_to_incremental_s.c
+[85.113s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_waypoints_from_file.py
+[85.113s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_circular_trajectory.py
+[85.113s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_start_trajectory.py
+[85.113s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_switch_to_automatic_s.c
+[85.113s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_hold_s.c
+[85.115s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_sm_controller_params_s.c
+[85.116s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_pid_params.py
+[85.116s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_sm_controller_params_s.c
+[85.116s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_switch_to_manual_s.c
+[85.116s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_mbsm_controller_params_s.c
+[85.116s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_helical_trajectory_s.c
+[85.117s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_start_trajectory_s.c
+[85.117s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_add_waypoint.py
+[85.117s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_clear_waypoints.py
+[85.117s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_waypoint_set_s.c
+[85.117s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_go_to_s.c
+[85.117s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_go_to.py
+[85.117s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_switch_to_automatic.py
+[85.117s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_pid_params.py
+[85.118s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_waypoints.py
+[85.118s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_sm_controller_params.py
+[85.118s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/__init__.py
+[85.118s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_reset_controller_s.c
+[85.118s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_switch_to_manual.py
+[85.118s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_helical_trajectory.py
+[85.118s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_pid_params_s.c
+[85.119s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_go_to_incremental.py
+[85.119s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_sm_controller_params.py
+[85.119s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_clear_waypoints_s.c
+[85.119s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_rect_trajectory.py
+[85.119s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_waypoints_s.c
+[85.119s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_add_waypoint_s.c
+[85.121s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_reset_controller.py
+[85.122s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_pid_params_s.c
+[85.122s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_is_running_trajectory_s.c
+[85.122s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_is_running_trajectory.py
+[85.122s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_waypoints_from_file_s.c
+[85.122s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_hold.py
+[85.122s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_waypoint_set.py
+[85.123s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_circular_trajectory_s.c
+[85.123s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_rect_trajectory_s.c
+[85.123s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_mbsm_controller_params.py
+[85.123s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/_uuv_control_msgs_s.ep.rosidl_typesupport_c.c
+[85.123s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/_uuv_control_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[85.123s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg
+[85.124s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_trajectory_point.py
+[85.124s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_trajectory_point_s.c
+[85.124s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_waypoint.py
+[85.124s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/__init__.py
+[85.124s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_trajectory_s.c
+[85.124s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_waypoint_s.c
+[85.126s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_waypoint_set.py
+[85.127s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_trajectory.py
+[85.127s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_waypoint_set_s.c
+[85.127s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/_uuv_control_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[85.127s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/__init__.py
+[85.127s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[85.127s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[85.127s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[85.127s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/libuuv_control_msgs__rosidl_generator_py.so
+[85.269s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs'...
+[85.270s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/__init__.py'...
+[85.270s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg'...
+[85.270s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/__init__.py'...
+[85.270s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_trajectory.py'...
+[85.270s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_trajectory_point.py'...
+[85.270s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_waypoint.py'...
+[85.270s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/msg/_waypoint_set.py'...
+[85.270s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/__init__.py'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_add_waypoint.py'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_clear_waypoints.py'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_mbsm_controller_params.py'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_pid_params.py'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_sm_controller_params.py'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_get_waypoints.py'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_go_to.py'...
+[85.271s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_go_to_incremental.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_hold.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_circular_trajectory.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_helical_trajectory.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_rect_trajectory.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_waypoint_set.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_init_waypoints_from_file.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_is_running_trajectory.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_reset_controller.py'...
+[85.272s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_mbsm_controller_params.py'...
+[85.273s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_pid_params.py'...
+[85.273s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_set_sm_controller_params.py'...
+[85.273s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_start_trajectory.py'...
+[85.273s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_switch_to_automatic.py'...
+[85.273s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/srv/_switch_to_manual.py'...
+[85.280s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[85.284s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[85.284s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[85.284s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[85.284s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[85.285s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages/uuv_control_msgs/uuv_control_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[85.285s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_generator_py.so
+[85.287s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/libuuv_control_msgs__rosidl_generator_py.so" to ""
+[85.287s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/msg/Trajectory.idl
+[85.287s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/msg/TrajectoryPoint.idl
+[85.287s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/msg/Waypoint.idl
+[85.288s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/msg/WaypointSet.idl
+[85.288s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/AddWaypoint.idl
+[85.289s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/ClearWaypoints.idl
+[85.289s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitCircularTrajectory.idl
+[85.289s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitHelicalTrajectory.idl
+[85.290s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitWaypointsFromFile.idl
+[85.292s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetWaypoints.idl
+[85.292s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GoTo.idl
+[85.292s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GoToIncremental.idl
+[85.292s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/Hold.idl
+[85.292s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/IsRunningTrajectory.idl
+[85.292s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitWaypointSet.idl
+[85.292s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitRectTrajectory.idl
+[85.293s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/StartTrajectory.idl
+[85.294s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SwitchToAutomatic.idl
+[85.294s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SwitchToManual.idl
+[85.294s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetPIDParams.idl
+[85.294s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetPIDParams.idl
+[85.295s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetSMControllerParams.idl
+[85.296s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetSMControllerParams.idl
+[85.296s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetMBSMControllerParams.idl
+[85.296s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetMBSMControllerParams.idl
+[85.297s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/ResetController.idl
+[85.297s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/msg/Trajectory.msg
+[85.297s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/msg/TrajectoryPoint.msg
+[85.297s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/msg/Waypoint.msg
+[85.298s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/msg/WaypointSet.msg
+[85.299s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/AddWaypoint.srv
+[85.299s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/AddWaypoint_Request.msg
+[85.299s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/AddWaypoint_Response.msg
+[85.300s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/ClearWaypoints.srv
+[85.300s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/ClearWaypoints_Request.msg
+[85.301s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/ClearWaypoints_Response.msg
+[85.302s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitCircularTrajectory.srv
+[85.302s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitCircularTrajectory_Request.msg
+[85.303s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitCircularTrajectory_Response.msg
+[85.303s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitHelicalTrajectory.srv
+[85.304s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitHelicalTrajectory_Request.msg
+[85.304s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitHelicalTrajectory_Response.msg
+[85.304s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitWaypointsFromFile.srv
+[85.305s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitWaypointsFromFile_Request.msg
+[85.305s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitWaypointsFromFile_Response.msg
+[85.306s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetWaypoints.srv
+[85.306s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetWaypoints_Request.msg
+[85.307s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetWaypoints_Response.msg
+[85.307s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GoTo.srv
+[85.307s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GoTo_Request.msg
+[85.308s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GoTo_Response.msg
+[85.308s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GoToIncremental.srv
+[85.309s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GoToIncremental_Request.msg
+[85.309s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GoToIncremental_Response.msg
+[85.310s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/Hold.srv
+[85.311s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/Hold_Request.msg
+[85.311s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/Hold_Response.msg
+[85.311s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/IsRunningTrajectory.srv
+[85.311s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/IsRunningTrajectory_Request.msg
+[85.312s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/IsRunningTrajectory_Response.msg
+[85.312s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitWaypointSet.srv
+[85.313s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitWaypointSet_Request.msg
+[85.314s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitWaypointSet_Response.msg
+[85.314s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitRectTrajectory.srv
+[85.315s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitRectTrajectory_Request.msg
+[85.315s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/InitRectTrajectory_Response.msg
+[85.316s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/StartTrajectory.srv
+[85.316s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/StartTrajectory_Request.msg
+[85.317s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/StartTrajectory_Response.msg
+[85.318s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SwitchToAutomatic.srv
+[85.318s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SwitchToAutomatic_Request.msg
+[85.319s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SwitchToAutomatic_Response.msg
+[85.319s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SwitchToManual.srv
+[85.319s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SwitchToManual_Request.msg
+[85.320s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SwitchToManual_Response.msg
+[85.320s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetPIDParams.srv
+[85.321s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetPIDParams_Request.msg
+[85.321s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetPIDParams_Response.msg
+[85.322s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetPIDParams.srv
+[85.322s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetPIDParams_Request.msg
+[85.322s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetPIDParams_Response.msg
+[85.323s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetSMControllerParams.srv
+[85.323s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetSMControllerParams_Request.msg
+[85.323s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetSMControllerParams_Response.msg
+[85.324s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetSMControllerParams.srv
+[85.324s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetSMControllerParams_Request.msg
+[85.325s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetSMControllerParams_Response.msg
+[85.325s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetMBSMControllerParams.srv
+[85.325s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetMBSMControllerParams_Request.msg
+[85.326s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/SetMBSMControllerParams_Response.msg
+[85.326s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetMBSMControllerParams.srv
+[85.326s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetMBSMControllerParams_Request.msg
+[85.327s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/GetMBSMControllerParams_Response.msg
+[85.328s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/ResetController.srv
+[85.328s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/ResetController_Request.msg
+[85.329s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/srv/ResetController_Response.msg
+[85.330s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/ament_index/resource_index/package_run_dependencies/uuv_control_msgs
+[85.331s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/ament_index/resource_index/parent_prefix_path/uuv_control_msgs
+[85.331s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/environment/ament_prefix_path.sh
+[85.331s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/environment/ament_prefix_path.dsv
+[85.331s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/environment/path.sh
+[85.332s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/environment/path.dsv
+[85.332s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/local_setup.bash
+[85.332s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/local_setup.sh
+[85.332s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/local_setup.zsh
+[85.333s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/local_setup.dsv
+[85.333s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.dsv
+[85.334s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/ament_index/resource_index/packages/uuv_control_msgs
+[85.334s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_generator_cExport.cmake
+[85.334s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_generator_cExport-noconfig.cmake
+[85.335s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[85.335s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[85.336s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_generator_cppExport.cmake
+[85.337s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[85.338s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[85.338s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgs__rosidl_typesupport_introspection_cExport.cmake
+[85.338s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[85.338s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgs__rosidl_typesupport_cExport.cmake
+[85.338s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[85.339s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[85.339s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[85.339s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgs__rosidl_typesupport_cppExport.cmake
+[85.339s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[85.340s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_generator_pyExport.cmake
+[85.340s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/export_uuv_control_msgs__rosidl_generator_pyExport-noconfig.cmake
+[85.340s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/rosidl_cmake-extras.cmake
+[85.341s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[85.341s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[85.342s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[85.342s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[85.342s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[85.343s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[85.343s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgsConfig.cmake
+[85.343s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/cmake/uuv_control_msgsConfig-version.cmake
+[85.343s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.xml
+[85.348s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs

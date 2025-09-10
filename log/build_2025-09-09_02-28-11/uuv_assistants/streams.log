@@ -1,0 +1,36 @@
+[0.004s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[0.233s] [35m[1mConsolidate compiler generated dependencies of target uuv_message_to_tf[0m
+[0.333s] [  0%] Built target ament_cmake_python_copy_tf_quaternion
+[0.333s] [ 50%] [32mBuilding CXX object CMakeFiles/uuv_message_to_tf.dir/src/message_to_tf.cpp.o[0m
+[2.485s] running egg_info
+[2.489s] writing tf_quaternion.egg-info/PKG-INFO
+[2.489s] writing dependency_links to tf_quaternion.egg-info/dependency_links.txt
+[2.489s] writing top-level names to tf_quaternion.egg-info/top_level.txt
+[2.501s] reading manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[2.505s] writing manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[2.662s] [ 50%] Built target ament_cmake_python_build_tf_quaternion_egg
+[20.669s] [100%] [32m[1mLinking CXX executable uuv_message_to_tf[0m
+[21.917s] [100%] Built target uuv_message_to_tf
+[21.928s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[21.930s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_assistants
+[21.938s] -- Install configuration: ""
+[21.938s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/environment/pythonpath.sh
+[21.938s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/environment/pythonpath.dsv
+[21.938s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info
+[21.939s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info/SOURCES.txt
+[21.939s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info/dependency_links.txt
+[21.939s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info/top_level.txt
+[21.939s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info/PKG-INFO
+[21.940s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion
+[21.940s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion/transformations.py
+[21.940s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion/__init__.py
+[21.982s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion'...
+[21.982s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion/__init__.py'...
+[21.983s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion/transformations.py'...
+[21.990s] [31mCMake Error at cmake_install.cmake:70 (file):
+[21.990s]   file INSTALL cannot find
+[21.990s]   "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/launch":
+[21.990s]   No such file or directory.
+[21.990s] 
+[21.991s] [0m
+[21.992s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '1': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_assistants

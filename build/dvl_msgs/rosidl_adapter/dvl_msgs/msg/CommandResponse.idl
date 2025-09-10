@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from dvl_msgs/msg/CommandResponse.msg
+// generated code does not contain a copyright notice
+
+
+module dvl_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Response from configuration of parameters")
+    struct CommandResponse {
+      string response_to;
+
+      boolean success;
+
+      string error_message;
+
+      int32 result;
+
+      string format;
+
+      string type;
+    };
+  };
+};

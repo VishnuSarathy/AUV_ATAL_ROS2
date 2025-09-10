@@ -1,0 +1,31 @@
+{
+  "package_name": "uuv_control_msgs",
+  "non_idl_tuples": [
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:msg/Trajectory.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:msg/TrajectoryPoint.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:msg/Waypoint.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:msg/WaypointSet.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/AddWaypoint.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/ClearWaypoints.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/InitCircularTrajectory.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/InitHelicalTrajectory.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/InitWaypointsFromFile.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/GetWaypoints.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/GoTo.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/GoToIncremental.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/Hold.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/IsRunningTrajectory.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/InitWaypointSet.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/InitRectTrajectory.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/StartTrajectory.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/SwitchToAutomatic.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/SwitchToManual.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/SetPIDParams.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/GetPIDParams.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/SetSMControllerParams.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/GetSMControllerParams.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/SetMBSMControllerParams.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/GetMBSMControllerParams.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs:srv/ResetController.srv"
+  ]
+}

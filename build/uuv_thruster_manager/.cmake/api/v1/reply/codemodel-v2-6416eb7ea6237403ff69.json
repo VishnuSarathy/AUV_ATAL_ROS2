@@ -1,0 +1,269 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-f4760b6feb18ddd7a128.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21
+					]
+				},
+				{
+					"build" : "uuv_thruster_manager__py",
+					"jsonFile" : "directory-uuv_thruster_manager__py-f3b43933e4ada296d55b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager/uuv_thruster_manager__py",
+					"targetIndexes" : 
+					[
+						9
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "uuv_thruster_manager",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_uuv_thruster_manager_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_uuv_thruster_manager_egg-c4eb7bbfca31eedf9dd3.json",
+					"name" : "ament_cmake_python_build_uuv_thruster_manager_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_uuv_thrusters.models_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_uuv_thrusters.models_egg-822f1666c4a90198ac5c.json",
+					"name" : "ament_cmake_python_build_uuv_thrusters.models_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_uuv_thrusters_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_uuv_thrusters_egg-6f54223329cfd5075444.json",
+					"name" : "ament_cmake_python_build_uuv_thrusters_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_uuv_thruster_manager::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_uuv_thruster_manager-2acd4b0d88bc18192b4c.json",
+					"name" : "ament_cmake_python_copy_uuv_thruster_manager",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_uuv_thrusters::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_uuv_thrusters-ebb04e3ae5ffca212f22.json",
+					"name" : "ament_cmake_python_copy_uuv_thrusters",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_uuv_thrusters.models::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_uuv_thrusters.models-0c4d124dfa152084730b.json",
+					"name" : "ament_cmake_python_copy_uuv_thrusters.models",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-731fdc2a114640c09b82.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager-393de78ad8529bdc0291.json",
+					"name" : "uuv_thruster_manager",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__cpp-29a2b73220daa786354f.json",
+					"name" : "uuv_thruster_manager__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "uuv_thruster_manager__py::@a05ac16341c317654e04",
+					"jsonFile" : "target-uuv_thruster_manager__py-483c8d3d143f7f42062b.json",
+					"name" : "uuv_thruster_manager__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_generator_c-c6461d923da81f38a9c6.json",
+					"name" : "uuv_thruster_manager__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_generator_py-98ef1c7db3abce1769f5.json",
+					"name" : "uuv_thruster_manager__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_c-d3853813767f9b1c1248.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_c__pyext-1047fda295f0746795d1.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_cpp-e41df098b5e85b6f9684.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_fastrtps_c-4ee2b4bb3ab1c20c1377.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_fastrtps_c__pyext-45e455bcba4769e20e63.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_fastrtps_cpp-7546b32ba670fd515c6b.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_introspection_c-d23e3697b4e67d255a86.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_introspection_c__pyext-b2ae0de31dc942a0ec36.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager__rosidl_typesupport_introspection_cpp-52356bfcd68df6876c7c.json",
+					"name" : "uuv_thruster_manager__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_thruster_manager_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_thruster_manager_uninstall-9628d35b6e622354e480.json",
+					"name" : "uuv_thruster_manager_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager",
+		"source" : "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

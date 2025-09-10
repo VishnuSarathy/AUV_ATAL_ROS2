@@ -1,0 +1,48 @@
+[0.073s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_teleop:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_a50 -- -j4 -l4
+[0.371s] [  0%] Built target ament_cmake_python_copy_scripts
+[0.377s] [ 50%] Built target dvl_a50_component
+[0.419s] [100%] Built target dvl_a50_sensor
+[1.182s] running egg_info
+[1.182s] writing scripts.egg-info/PKG-INFO
+[1.182s] writing dependency_links to scripts.egg-info/dependency_links.txt
+[1.182s] writing top-level names to scripts.egg-info/top_level.txt
+[1.217s] reading manifest file 'scripts.egg-info/SOURCES.txt'
+[1.218s] writing manifest file 'scripts.egg-info/SOURCES.txt'
+[1.357s] [100%] Built target ament_cmake_python_build_scripts_egg
+[1.488s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50' returned '0': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_teleop:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_a50 -- -j4 -l4
+[1.537s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_teleop:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_a50
+[1.579s] -- Install configuration: ""
+[1.579s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/pythonpath.sh
+[1.585s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/pythonpath.dsv
+[1.585s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info
+[1.585s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.585s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.585s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/top_level.txt
+[1.585s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/PKG-INFO
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/__init__.py
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/dvl_a50.py
+[1.920s] Listing '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts'...
+[1.993s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/libdvl_a50_component.so
+[1.995s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50_sensor
+[1.996s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50.py
+[1.996s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch
+[1.996s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch/dvl_composition.launch.py
+[1.996s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch/dvl_a50.launch.py
+[2.006s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/package_run_dependencies/dvl_a50
+[2.006s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/parent_prefix_path/dvl_a50
+[2.006s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/ament_prefix_path.sh
+[2.006s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/ament_prefix_path.dsv
+[2.007s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/path.sh
+[2.007s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/path.dsv
+[2.007s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.bash
+[2.007s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.sh
+[2.007s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.zsh
+[2.007s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.dsv
+[2.007s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.dsv
+[2.007s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/packages/dvl_a50
+[2.007s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/rclcpp_components/dvl_a50
+[2.008s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/cmake/dvl_a50Config.cmake
+[2.008s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/cmake/dvl_a50Config-version.cmake
+[2.008s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.xml
+[2.034s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50' returned '0': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_teleop:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_a50

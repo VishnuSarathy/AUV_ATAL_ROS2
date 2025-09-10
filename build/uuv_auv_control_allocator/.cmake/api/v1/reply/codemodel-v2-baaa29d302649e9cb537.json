@@ -1,0 +1,251 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-e00793fa945ad42db086.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "uuv_auv_control_allocator__py",
+					"jsonFile" : "directory-uuv_auv_control_allocator__py-c32d77b4c5e8b401845f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator/uuv_auv_control_allocator__py",
+					"targetIndexes" : 
+					[
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "uuv_auv_control_allocator",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_uuv_auv_actuator_interface_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_uuv_auv_actuator_interface_egg-6de38ac375593d1951e9.json",
+					"name" : "ament_cmake_python_build_uuv_auv_actuator_interface_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_uuv_auv_control_allocator_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_uuv_auv_control_allocator_egg-50be73d6ca261d4886e7.json",
+					"name" : "ament_cmake_python_build_uuv_auv_control_allocator_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_uuv_auv_actuator_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_uuv_auv_actuator_interface-c035bade3390b0c14e84.json",
+					"name" : "ament_cmake_python_copy_uuv_auv_actuator_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_uuv_auv_control_allocator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_uuv_auv_control_allocator-751e4b1d07e9b76372a4.json",
+					"name" : "ament_cmake_python_copy_uuv_auv_control_allocator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-368e620d342570082d10.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator-4ede37b6be7416b60a61.json",
+					"name" : "uuv_auv_control_allocator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__cpp-f235bb02fb34382b7a6a.json",
+					"name" : "uuv_auv_control_allocator__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "uuv_auv_control_allocator__py::@4bea6a7d1fbd9aca8b2a",
+					"jsonFile" : "target-uuv_auv_control_allocator__py-2e31a018b89a89cd8135.json",
+					"name" : "uuv_auv_control_allocator__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_generator_c-7b1c7622cddd1c792d52.json",
+					"name" : "uuv_auv_control_allocator__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_generator_py-ba53d4679796d438318e.json",
+					"name" : "uuv_auv_control_allocator__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_c-abb8b24fedff8d8d6b00.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_c__pyext-f61b55d1cff6380a5c50.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_cpp-044f0c31df3dbd0fe6a0.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c-4f7f84190801d57db0c4.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c__pyext-c9eff2224fac166c4a87.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cpp-1fe3da5839c88ba79790.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_introspection_c-79f743988d16df4bf97e.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_introspection_c__pyext-a216b5a595780f477633.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator__rosidl_typesupport_introspection_cpp-8f740187b527aa0a57f1.json",
+					"name" : "uuv_auv_control_allocator__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_auv_control_allocator_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_auv_control_allocator_uninstall-770761a2498465d88d0a.json",
+					"name" : "uuv_auv_control_allocator_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator",
+		"source" : "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

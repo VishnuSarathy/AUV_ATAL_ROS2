@@ -1,0 +1,32 @@
+[0.939s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/ntrip': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/ntrip -- -j4 -l4
+[1.063s] [ 60%] Built target ntrip_lib
+[1.145s] [100%] Built target ntrip
+[1.175s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/ntrip' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/ntrip -- -j4 -l4
+[1.206s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/ntrip': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/ntrip
+[1.209s] -- Install configuration: ""
+[1.209s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/lib/libntrip_lib.a
+[1.209s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/lib/ntrip/ntrip
+[1.209s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/config
+[1.209s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/config/ntrip-param.yaml
+[1.209s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/launch
+[1.210s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/launch/ntrip_launch.py
+[1.210s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/include/
+[1.210s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client
+[1.210s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client/ntrip_client.h
+[1.210s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client/rtcm_parser.h
+[1.210s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/package_run_dependencies/ntrip
+[1.210s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/parent_prefix_path/ntrip
+[1.211s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/ament_prefix_path.sh
+[1.211s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/ament_prefix_path.dsv
+[1.211s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/path.sh
+[1.211s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/path.dsv
+[1.211s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.bash
+[1.211s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.sh
+[1.217s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.zsh
+[1.217s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.dsv
+[1.217s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.dsv
+[1.218s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/packages/ntrip
+[1.218s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/cmake/ntripConfig.cmake
+[1.218s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/cmake/ntripConfig-version.cmake
+[1.218s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.xml
+[1.221s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/ntrip' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/ntrip

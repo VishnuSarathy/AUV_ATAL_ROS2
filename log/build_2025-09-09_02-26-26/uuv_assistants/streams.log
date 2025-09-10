@@ -1,0 +1,40 @@
+[0.056s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[0.195s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.734s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.748s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.787s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.853s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.903s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.962s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.046s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.058s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.556s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.014s] -- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[2.027s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.031s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.041s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.118s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.366s] -- Configuring done
+[3.460s] -- Generating done
+[3.490s] -- Build files have been written to: /home/auvnuc/Desktop/ros_ws/build/uuv_assistants
+[3.550s] [35m[1mConsolidate compiler generated dependencies of target uuv_message_to_tf[0m
+[3.597s] [ 50%] [32mBuilding CXX object CMakeFiles/uuv_message_to_tf.dir/src/message_to_tf.cpp.o[0m
+[3.633s] [ 50%] Built target ament_cmake_python_copy_tf_quaternion
+[4.563s] running egg_info
+[4.566s] writing tf_quaternion.egg-info/PKG-INFO
+[4.566s] writing dependency_links to tf_quaternion.egg-info/dependency_links.txt
+[4.567s] writing top-level names to tf_quaternion.egg-info/top_level.txt
+[4.574s] reading manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[5.712s] writing manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[5.791s] [ 50%] Built target ament_cmake_python_build_tf_quaternion_egg
+[8.099s] [01m[K/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/src/message_to_tf.cpp:63:11:[m[K [01;31m[Kerror: [m[K‘[01m[KbtScalar[m[K’ does not name a type; did you mean ‘[01m[Ktf2Scalar[m[K’?
+[8.099s]    63 |   typedef [01;31m[KbtScalar[m[K tfScalar;
+[8.099s]       |           [01;31m[K^~~~~~~~[m[K
+[8.099s]       |           [32m[Ktf2Scalar[m[K
+[8.101s] [01m[K/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/src/message_to_tf.cpp:64:26:[m[K [01;31m[Kerror: [m[K‘[01m[KbtMatrix3x3[m[K’ does not name a type
+[8.101s]    64 |   namespace tf { typedef [01;31m[KbtMatrix3x3[m[K Matrix3x3; }
+[8.101s]       |                          [01;31m[K^~~~~~~~~~~[m[K
+[13.570s] gmake[2]: *** [CMakeFiles/uuv_message_to_tf.dir/build.make:76: CMakeFiles/uuv_message_to_tf.dir/src/message_to_tf.cpp.o] Error 1
+[13.570s] gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/uuv_message_to_tf.dir/all] Error 2
+[13.570s] gmake: *** [Makefile:146: all] Error 2
+[13.572s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '2': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4

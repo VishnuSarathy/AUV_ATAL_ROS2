@@ -1,0 +1,62 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from dvl_msgs/msg/DVL.msg
+// generated code does not contain a copyright notice
+
+#include "dvl_msgs/msg/DVLBeam.idl"
+#include "geometry_msgs/msg/Vector3.idl"
+#include "std_msgs/msg/Header.idl"
+
+module dvl_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Header")
+    struct DVL {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "Milliseconds since last velocity report (ms)")
+      double time;
+
+      @verbatim (language="comment", text=
+        "Measured velocity")
+      @unit (value="m/s")
+      geometry_msgs::msg::Vector3 velocity;
+
+      @verbatim (language="comment", text=
+        "Figure of Merit")
+      double fom;
+
+      @verbatim (language="comment", text=
+        "Covariance matrix, for the velocities. The figure of merit is calculated from this (entries in (m/s)^2)")
+      sequence<double> covariance;
+
+      @verbatim (language="comment", text=
+        "Altitude of the sensor")
+      double altitude;
+
+      @verbatim (language="comment", text=
+        "Beams/Transducers")
+      sequence<dvl_msgs::msg::DVLBeam> beams;
+
+      @verbatim (language="comment", text=
+        "Validity of velocity")
+      boolean velocity_valid;
+
+      @verbatim (language="comment", text=
+        "Status message")
+      int64 status;
+
+      @verbatim (language="comment", text=
+        "Timestamp of the surface reflection, aka 'center of ping' (Unix timestamp in microseconds)")
+      int64 time_of_validity;
+
+      @verbatim (language="comment", text=
+        "Timestamp from immediately before sending of the report over TCP (Unix timestamp in microseconds)")
+      int64 time_of_transmission;
+
+      @verbatim (language="comment", text=
+        "Formatting of json")
+      string form;
+    };
+  };
+};

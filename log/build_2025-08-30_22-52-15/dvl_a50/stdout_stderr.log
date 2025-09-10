@@ -1,0 +1,44 @@
+[ 50%] Built target dvl_a50_sensor
+[ 50%] Built target ament_cmake_python_copy_scripts
+[100%] Built target dvl_a50_component
+running egg_info
+writing scripts.egg-info/PKG-INFO
+writing dependency_links to scripts.egg-info/dependency_links.txt
+writing top-level names to scripts.egg-info/top_level.txt
+reading manifest file 'scripts.egg-info/SOURCES.txt'
+writing manifest file 'scripts.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_scripts_egg
+-- Install configuration: ""
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/pythonpath.sh
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/pythonpath.dsv
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info
+-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/PKG-INFO
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/__init__.py
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/dvl_a50.py
+Listing '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts'...
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/libdvl_a50_component.so
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50_sensor
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50.py
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch/dvl_composition.launch.py
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch/dvl_a50.launch.py
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/package_run_dependencies/dvl_a50
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/parent_prefix_path/dvl_a50
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/ament_prefix_path.sh
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/path.sh
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/path.dsv
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.bash
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.sh
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.zsh
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.dsv
+-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.dsv
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/packages/dvl_a50
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/rclcpp_components/dvl_a50
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/cmake/dvl_a50Config.cmake
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/cmake/dvl_a50Config-version.cmake
+-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.xml

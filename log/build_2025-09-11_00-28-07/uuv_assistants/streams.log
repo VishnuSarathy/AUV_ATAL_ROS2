@@ -1,0 +1,84 @@
+[0.132s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_teleop:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[0.662s] [100%] Built target uuv_message_to_tf
+[0.666s] [100%] Built target ament_cmake_python_copy_tf_quaternion
+[1.770s] running egg_info
+[1.771s] writing tf_quaternion.egg-info/PKG-INFO
+[1.771s] writing dependency_links to tf_quaternion.egg-info/dependency_links.txt
+[1.775s] writing top-level names to tf_quaternion.egg-info/top_level.txt
+[1.836s] reading manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[1.850s] writing manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[2.063s] [100%] Built target ament_cmake_python_build_tf_quaternion_egg
+[2.084s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '0': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_teleop:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[2.088s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_teleop:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_assistants
+[2.103s] -- Install configuration: ""
+[2.103s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/environment/pythonpath.sh
+[2.104s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/environment/pythonpath.dsv
+[2.104s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info
+[2.105s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info/SOURCES.txt
+[2.107s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info/dependency_links.txt
+[2.110s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info/top_level.txt
+[2.113s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion-0.6.1-py3.10.egg-info/PKG-INFO
+[2.114s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion
+[2.114s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion/transformations.py
+[2.116s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion/__init__.py
+[2.267s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/local/lib/python3.10/dist-packages/tf_quaternion'...
+[2.286s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/launch
+[2.287s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/launch/publish_world_ned_frame.launch
+[2.287s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/launch/unpause_simulation.launch
+[2.287s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/launch/message_to_tf.launch
+[2.287s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/launch/set_simulation_timer.launch
+[2.287s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/launch/publish_vehicle_footprint.launch
+[2.287s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/launch/publish_body_sname.launch
+[2.287s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/launch/publish_footprints.launch
+[2.299s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates
+[2.300s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model
+[2.300s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/urdf
+[2.300s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/urdf/gazebo.xacro.template
+[2.300s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/urdf/base.xacro.template
+[2.318s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/urdf/sensors.xacro.template
+[2.319s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/urdf/actuators.xacro.template
+[2.319s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/urdf/snippets.xacro.template
+[2.319s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/robots
+[2.319s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/robots/default.xacro.template
+[2.319s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/launch
+[2.319s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/launch/upload.launch.template
+[2.320s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/meshes
+[2.320s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/robot_model/meshes/README.md
+[2.320s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/thruster_manager_config
+[2.320s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/thruster_manager_config/launch
+[2.327s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/thruster_manager_config/launch/start_thruster_manager.launch.template
+[2.327s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/thruster_manager_config/config
+[2.329s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/thruster_manager_config/config/thruster_manager.yaml.template
+[2.355s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/control
+[2.356s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/control/thruster_manager.yaml
+[2.357s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/control/inertial.yaml
+[2.357s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/control/vel_pid_control.yaml
+[2.357s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/control/position_hold_launch.xml
+[2.357s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/control/thruster_manager_launch.xml
+[2.357s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/control/TAM.yaml
+[2.357s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/templates/control/pos_pid_control.yaml
+[2.357s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/uuv_message_to_tf
+[2.357s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/publish_footprints.py
+[2.358s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/set_simulation_timer.py
+[2.358s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/publish_world_models.py
+[2.358s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/publish_vehicle_footprint.py
+[2.358s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/unpause_simulation.py
+[2.358s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/create_new_robot_model
+[2.358s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/create_thruster_manager_configuration
+[2.358s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/uuv_assistants/create_control_package
+[2.358s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/ament_index/resource_index/package_run_dependencies/uuv_assistants
+[2.359s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/ament_index/resource_index/parent_prefix_path/uuv_assistants
+[2.359s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/environment/ament_prefix_path.sh
+[2.359s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/environment/ament_prefix_path.dsv
+[2.359s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/environment/path.sh
+[2.402s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/environment/path.dsv
+[2.402s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/local_setup.bash
+[2.402s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/local_setup.sh
+[2.402s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/local_setup.zsh
+[2.403s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/local_setup.dsv
+[2.403s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/package.dsv
+[2.403s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/ament_index/resource_index/packages/uuv_assistants
+[2.403s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/cmake/uuv_assistantsConfig.cmake
+[2.403s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/cmake/uuv_assistantsConfig-version.cmake
+[2.403s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/package.xml
+[2.404s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '0': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_teleop:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_assistants

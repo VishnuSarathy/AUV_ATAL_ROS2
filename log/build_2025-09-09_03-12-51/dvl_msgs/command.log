@@ -1,0 +1,1 @@
+Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_msgs -- -j4 -l4

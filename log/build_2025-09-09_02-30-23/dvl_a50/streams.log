@@ -1,0 +1,11 @@
+[0.057s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_a50 -- -j4 -l4
+[0.501s] [ 50%] Built target dvl_a50_sensor
+[0.559s] [100%] Built target dvl_a50_component
+[0.588s] [100%] Built target ament_cmake_python_copy_scripts
+[2.473s] running egg_info
+[2.474s] writing scripts.egg-info/PKG-INFO
+[2.474s] writing dependency_links to scripts.egg-info/dependency_links.txt
+[2.474s] writing top-level names to scripts.egg-info/top_level.txt
+[2.479s] reading manifest file 'scripts.egg-info/SOURCES.txt'
+[2.479s] writing manifest file 'scripts.egg-info/SOURCES.txt'
+[2.544s] [100%] Built target ament_cmake_python_build_scripts_egg

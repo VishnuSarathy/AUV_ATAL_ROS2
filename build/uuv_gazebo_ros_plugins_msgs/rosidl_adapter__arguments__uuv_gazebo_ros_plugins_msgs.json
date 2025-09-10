@@ -1,0 +1,18 @@
+{
+  "package_name": "uuv_gazebo_ros_plugins_msgs",
+  "non_idl_tuples": [
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:msg/FloatStamped.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:msg/UnderwaterObjectModel.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:msg/ThrusterConversionFcn.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/SetThrusterEfficiency.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/SetThrusterState.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/GetThrusterEfficiency.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/GetThrusterState.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/SetUseGlobalCurrentVel.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/GetModelProperties.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/SetFloat.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/GetFloat.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/GetListParam.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs:srv/GetThrusterConversionFcn.srv"
+  ]
+}

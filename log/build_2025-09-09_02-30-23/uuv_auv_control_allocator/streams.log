@@ -1,0 +1,31 @@
+[0.153s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator -- -j4 -l4
+[0.594s] [  0%] Built target ament_cmake_python_copy_uuv_auv_actuator_interface
+[0.594s] [  0%] Built target ament_cmake_python_copy_uuv_auv_control_allocator
+[0.599s] [  3%] Built target uuv_auv_control_allocator__cpp
+[0.665s] [ 12%] Built target uuv_auv_control_allocator__rosidl_generator_c
+[0.771s] [ 22%] Built target uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cpp
+[0.803s] [ 32%] Built target uuv_auv_control_allocator__rosidl_typesupport_cpp
+[0.951s] [ 41%] Built target uuv_auv_control_allocator__rosidl_typesupport_c
+[0.961s] [ 51%] Built target uuv_auv_control_allocator__rosidl_typesupport_introspection_c
+[1.105s] [ 61%] Built target uuv_auv_control_allocator__rosidl_typesupport_introspection_cpp
+[1.261s] [ 70%] Built target uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c
+[1.412s] [ 70%] Built target uuv_auv_control_allocator
+[1.604s] [ 74%] Built target uuv_auv_control_allocator__py
+[1.814s] [ 80%] Built target uuv_auv_control_allocator__rosidl_generator_py
+[1.950s] [ 87%] Built target uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c__pyext
+[1.983s] [ 93%] Built target uuv_auv_control_allocator__rosidl_typesupport_introspection_c__pyext
+[2.179s] [100%] Built target uuv_auv_control_allocator__rosidl_typesupport_c__pyext
+[2.318s] running egg_info
+[2.318s] writing uuv_auv_actuator_interface.egg-info/PKG-INFO
+[2.319s] writing dependency_links to uuv_auv_actuator_interface.egg-info/dependency_links.txt
+[2.319s] writing top-level names to uuv_auv_actuator_interface.egg-info/top_level.txt
+[2.327s] reading manifest file 'uuv_auv_actuator_interface.egg-info/SOURCES.txt'
+[2.336s] writing manifest file 'uuv_auv_actuator_interface.egg-info/SOURCES.txt'
+[2.486s] [100%] Built target ament_cmake_python_build_uuv_auv_actuator_interface_egg
+[2.502s] running egg_info
+[2.503s] writing uuv_auv_control_allocator.egg-info/PKG-INFO
+[2.506s] writing dependency_links to uuv_auv_control_allocator.egg-info/dependency_links.txt
+[2.510s] writing top-level names to uuv_auv_control_allocator.egg-info/top_level.txt
+[2.518s] reading manifest file 'uuv_auv_control_allocator.egg-info/SOURCES.txt'
+[2.520s] writing manifest file 'uuv_auv_control_allocator.egg-info/SOURCES.txt'
+[2.595s] [100%] Built target ament_cmake_python_build_uuv_auv_control_allocator_egg

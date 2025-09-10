@@ -1,0 +1,4 @@
+/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager/rosidl_adapter/uuv_thruster_manager:srv/GetThrusterCurve.idl
+/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager/rosidl_adapter/uuv_thruster_manager:srv/ThrusterManagerInfo.idl
+/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager/rosidl_adapter/uuv_thruster_manager:srv/SetThrusterManagerConfig.idl
+/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager/rosidl_adapter/uuv_thruster_manager:srv/GetThrusterManagerConfig.idl

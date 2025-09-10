@@ -1,0 +1,64 @@
+[0.034s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants -DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/uuv_assistants
+[0.428s] -- The C compiler identification is GNU 11.4.0
+[0.461s] -- The CXX compiler identification is GNU 11.4.0
+[0.461s] -- Detecting C compiler ABI info
+[0.706s] -- Detecting C compiler ABI info - done
+[0.751s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.751s] -- Detecting C compile features
+[0.751s] -- Detecting C compile features - done
+[0.800s] -- Detecting CXX compiler ABI info
+[1.117s] -- Detecting CXX compiler ABI info - done
+[1.184s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.188s] -- Detecting CXX compile features
+[1.191s] -- Detecting CXX compile features - done
+[1.204s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.856s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.208s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.226s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.251s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.278s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.302s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.365s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[2.468s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.473s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.576s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.603s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.650s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.663s] -- Looking for pthread.h
+[2.753s] -- Looking for pthread.h - found
+[2.753s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.831s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.834s] -- Found Threads: TRUE  
+[3.003s] -- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[3.025s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[3.028s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.028s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.034s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.070s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.304s] -- Configuring done
+[3.320s] -- Generating done
+[3.326s] -- Build files have been written to: /home/auvnuc/Desktop/ros_ws/build/uuv_assistants
+[3.346s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants -DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/uuv_assistants
+[3.348s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[3.414s] [ 50%] [32mBuilding CXX object CMakeFiles/uuv_message_to_tf.dir/src/message_to_tf.cpp.o[0m
+[3.430s] [ 50%] Built target ament_cmake_python_copy_tf_quaternion
+[3.865s] running egg_info
+[3.866s] creating tf_quaternion.egg-info
+[3.866s] writing tf_quaternion.egg-info/PKG-INFO
+[3.866s] writing dependency_links to tf_quaternion.egg-info/dependency_links.txt
+[3.867s] writing top-level names to tf_quaternion.egg-info/top_level.txt
+[3.867s] writing manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[3.871s] reading manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[3.873s] writing manifest file 'tf_quaternion.egg-info/SOURCES.txt'
+[3.930s] [ 50%] Built target ament_cmake_python_build_tf_quaternion_egg
+[6.469s] [01m[K/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/src/message_to_tf.cpp:63:11:[m[K [01;31m[Kerror: [m[K‘[01m[KbtScalar[m[K’ does not name a type; did you mean ‘[01m[Ktf2Scalar[m[K’?
+[6.470s]    63 |   typedef [01;31m[KbtScalar[m[K tfScalar;
+[6.470s]       |           [01;31m[K^~~~~~~~[m[K
+[6.470s]       |           [32m[Ktf2Scalar[m[K
+[6.472s] [01m[K/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/src/message_to_tf.cpp:64:26:[m[K [01;31m[Kerror: [m[K‘[01m[KbtMatrix3x3[m[K’ does not name a type
+[6.472s]    64 |   namespace tf { typedef [01;31m[KbtMatrix3x3[m[K Matrix3x3; }
+[6.472s]       |                          [01;31m[K^~~~~~~~~~~[m[K
+[11.892s] gmake[2]: *** [CMakeFiles/uuv_message_to_tf.dir/build.make:76: CMakeFiles/uuv_message_to_tf.dir/src/message_to_tf.cpp.o] Error 1
+[11.892s] gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/uuv_message_to_tf.dir/all] Error 2
+[11.892s] gmake: *** [Makefile:146: all] Error 2
+[11.895s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4

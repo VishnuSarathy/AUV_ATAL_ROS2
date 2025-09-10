@@ -1,0 +1,4 @@
+[0.030s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs -- -j4 -l4
+[0.093s] [0mCMake Error: The source directory "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs" does not exist.
+[0.093s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.095s] gmake: *** [Makefile:6147: cmake_check_build_system] Error 1

@@ -1,0 +1,161 @@
+[0.038s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver -- -j4 -l4
+[0.290s] [ 17%] Built target xspublic
+[0.313s] [ 19%] Built target xsens_mti_ros2_driver__cpp
+[0.369s] [ 26%] Built target xsens_mti_ros2_driver__rosidl_generator_c
+[0.419s] [ 26%] Built target ament_cmake_python_copy_xsens_mti_ros2_driver
+[0.457s] [ 32%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp
+[0.464s] [ 39%] Built target xsens_mti_ros2_driver__rosidl_typesupport_cpp
+[0.577s] [ 45%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp
+[0.664s] [ 52%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c
+[0.664s] [ 58%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_c
+[0.664s] [ 65%] Built target xsens_mti_ros2_driver__rosidl_typesupport_c
+[0.823s] [ 65%] Built target xsens_mti_ros2_driver
+[0.947s] [ 67%] Built target xsens_mti_ros2_driver__py
+[1.141s] [ 82%] Built target xsens_mti_node
+[1.168s] [ 86%] Built target xsens_mti_ros2_driver__rosidl_generator_py
+[1.358s] [ 91%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c__pyext
+[1.370s] [ 95%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_c__pyext
+[1.421s] [100%] Built target xsens_mti_ros2_driver__rosidl_typesupport_c__pyext
+[2.516s] running egg_info
+[2.528s] writing xsens_mti_ros2_driver.egg-info/PKG-INFO
+[2.528s] writing dependency_links to xsens_mti_ros2_driver.egg-info/dependency_links.txt
+[2.529s] writing top-level names to xsens_mti_ros2_driver.egg-info/top_level.txt
+[2.533s] reading manifest file 'xsens_mti_ros2_driver.egg-info/SOURCES.txt'
+[2.534s] writing manifest file 'xsens_mti_ros2_driver.egg-info/SOURCES.txt'
+[2.647s] [100%] Built target ament_cmake_python_build_xsens_mti_ros2_driver_egg
+[2.692s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver -- -j4 -l4
+[2.698s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver
+[2.727s] -- Install configuration: ""
+[2.728s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/rosidl_interfaces/xsens_mti_ros2_driver
+[2.731s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver
+[2.731s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg
+[2.731s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail
+[2.732s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.h
+[2.732s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__functions.c
+[2.733s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__struct.h
+[2.733s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__functions.h
+[2.733s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/xs_status_word.h
+[2.733s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_generator_c__visibility_control.h
+[2.735s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/library_path.sh
+[2.738s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/library_path.dsv
+[2.738s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_generator_c.so
+[2.738s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver
+[2.738s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg
+[2.738s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail
+[2.739s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_fastrtps_c.h
+[2.739s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.739s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c.so
+[2.739s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver
+[2.739s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg
+[2.739s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail
+[2.740s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.hpp
+[2.740s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__builder.hpp
+[2.740s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__struct.hpp
+[2.740s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__traits.hpp
+[2.740s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/xs_status_word.hpp
+[2.740s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.740s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver
+[2.741s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg
+[2.741s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail
+[2.741s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/dds_fastrtps
+[2.741s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_fastrtps_cpp.hpp
+[2.741s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.742s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp.so
+[2.742s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver
+[2.746s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg
+[2.746s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail
+[2.746s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.c
+[2.746s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_introspection_c.h
+[2.746s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.746s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_introspection_c.so
+[2.748s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_c.so
+[2.748s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver
+[2.750s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg
+[2.751s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail
+[2.751s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_introspection_cpp.hpp
+[2.751s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.cpp
+[2.751s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp.so
+[2.751s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_cpp.so
+[2.752s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/pythonpath.sh
+[2.753s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/pythonpath.dsv
+[2.753s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info
+[2.753s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/SOURCES.txt
+[2.753s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/dependency_links.txt
+[2.754s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/top_level.txt
+[2.754s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/PKG-INFO
+[2.755s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver
+[2.755s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/libxsens_mti_ros2_driver__rosidl_generator_py.so
+[2.755s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.755s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg
+[2.755s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/_xs_status_word_s.c
+[2.756s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/_xs_status_word.py
+[2.756s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/__init__.py
+[2.756s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.756s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.756s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/__init__.py
+[2.756s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_introspection_c.c
+[2.756s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_c.c
+[2.756s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.873s] Listing '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver'...
+[2.874s] Listing '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg'...
+[2.898s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.898s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.901s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.901s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_generator_py.so
+[2.904s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/msg/XsStatusWord.idl
+[2.905s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/msg/XsStatusWord.msg
+[2.906s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/xsens_mti_ros2_driver/xsens_mti_node
+[2.906s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch
+[2.907s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch/display.launch.py
+[2.907s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch/xsens_mti_node.launch.py
+[2.908s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/param
+[2.909s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/param/xsens_mti_node.yaml
+[2.910s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/rviz
+[2.910s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/rviz/display.rviz
+[2.910s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf
+[2.912s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_10.urdf
+[2.913s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_6xx.urdf
+[2.913s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_10.stl
+[2.913s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_1.urdf
+[2.913s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_6xx.stl
+[2.913s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_1.stl
+[2.914s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/package_run_dependencies/xsens_mti_ros2_driver
+[2.919s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/parent_prefix_path/xsens_mti_ros2_driver
+[2.919s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/ament_prefix_path.sh
+[2.919s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/ament_prefix_path.dsv
+[2.920s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/path.sh
+[2.920s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/path.dsv
+[2.920s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.bash
+[2.920s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.sh
+[2.920s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.zsh
+[2.923s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.dsv
+[2.923s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.dsv
+[2.923s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/packages/xsens_mti_ros2_driver
+[2.923s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cExport.cmake
+[2.923s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cExport-noconfig.cmake
+[2.923s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cExport.cmake
+[2.923s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.923s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cppExport.cmake
+[2.924s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.924s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.924s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cExport.cmake
+[2.924s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.924s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cExport.cmake
+[2.924s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cExport-noconfig.cmake
+[2.932s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cppExport.cmake
+[2.932s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.932s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cppExport.cmake
+[2.932s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cppExport-noconfig.cmake
+[2.932s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_pyExport.cmake
+[2.932s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_pyExport-noconfig.cmake
+[2.932s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake-extras.cmake
+[2.933s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.933s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.933s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[2.933s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_targets-extras.cmake
+[2.933s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.933s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.935s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driverConfig.cmake
+[2.938s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driverConfig-version.cmake
+[2.938s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.xml
+[2.979s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver

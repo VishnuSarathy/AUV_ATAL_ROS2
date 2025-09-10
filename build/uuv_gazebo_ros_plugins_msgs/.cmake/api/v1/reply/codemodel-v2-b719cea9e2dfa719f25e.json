@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-a7677699328acc330271.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "uuv_gazebo_ros_plugins_msgs__py",
+					"jsonFile" : "directory-uuv_gazebo_ros_plugins_msgs__py-3d5fc0c1c43ef6275ea0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs__py",
+					"targetIndexes" : 
+					[
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "uuv_gazebo_ros_plugins_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_uuv_gazebo_ros_plugins_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_uuv_gazebo_ros_plugins_msgs_egg-b6dfec583b3f10416bf5.json",
+					"name" : "ament_cmake_python_build_uuv_gazebo_ros_plugins_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_uuv_gazebo_ros_plugins_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_uuv_gazebo_ros_plugins_msgs-a47ab717856c9d1feb03.json",
+					"name" : "ament_cmake_python_copy_uuv_gazebo_ros_plugins_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-b31efaa0511faa35015f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs-cb3ee2b58e73fa5b7e7d.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__cpp-80b112f3634f615897a0.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "uuv_gazebo_ros_plugins_msgs__py::@ceecece9fc655ad7e6fb",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__py-ace009f38f2c9e854df6.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_generator_c-c0c991618703b9631cf5.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_generator_py-67c53abc8d35b1401a5c.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c-532a9fd64909b8b61087.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c__pyext-ccbb5815e6227709a3c1.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp-0b87a593d432ca1579c4.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c-f47fb8147125b19c5e6a.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c__pyext-759d36fe91442b57346e.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp-a717d2be4602ca17137e.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c-d9102a93033dd66164f5.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c__pyext-8c0685ddc9a0f729a3b3.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp-7a4f9325ee9f9c86aa58.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uuv_gazebo_ros_plugins_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uuv_gazebo_ros_plugins_msgs_uninstall-adb3a867505215604c40.json",
+					"name" : "uuv_gazebo_ros_plugins_msgs_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs",
+		"source" : "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

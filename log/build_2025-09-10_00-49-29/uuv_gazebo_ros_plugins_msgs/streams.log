@@ -1,0 +1,611 @@
+[0.034s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs -DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs
+[0.486s] -- The C compiler identification is GNU 11.4.0
+[0.981s] -- The CXX compiler identification is GNU 11.4.0
+[1.084s] -- Detecting C compiler ABI info
+[1.635s] -- Detecting C compiler ABI info - done
+[1.687s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.691s] -- Detecting C compile features
+[1.694s] -- Detecting C compile features - done
+[1.738s] -- Detecting CXX compiler ABI info
+[2.010s] -- Detecting CXX compiler ABI info - done
+[2.028s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.029s] -- Detecting CXX compile features
+[2.030s] -- Detecting CXX compile features - done
+[2.054s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.066s] -- Found ament_cmake_core: 1.3.12 (/opt/ros/humble/share/ament_cmake_core/cmake)
+[2.509s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.786s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.912s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.463s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.770s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[4.011s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[7.251s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[8.951s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[9.905s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.961s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[9.966s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[10.032s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[10.032s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[10.033s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[10.033s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[10.087s] -- Found PythonExtra: .so  
+[10.293s] -- Configuring done
+[10.428s] -- Generating done
+[10.462s] -- Build files have been written to: /home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs
+[10.481s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_gazebo_plugins/uuv_gazebo_ros_plugins_msgs -DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs
+[10.481s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs -- -j4 -l4
+[10.603s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[10.685s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[10.716s] [  1%] Built target ament_cmake_python_copy_uuv_gazebo_ros_plugins_msgs
+[11.698s] running egg_info
+[11.699s] creating uuv_gazebo_ros_plugins_msgs.egg-info
+[11.700s] writing uuv_gazebo_ros_plugins_msgs.egg-info/PKG-INFO
+[11.700s] writing dependency_links to uuv_gazebo_ros_plugins_msgs.egg-info/dependency_links.txt
+[11.700s] writing top-level names to uuv_gazebo_ros_plugins_msgs.egg-info/top_level.txt
+[11.701s] writing manifest file 'uuv_gazebo_ros_plugins_msgs.egg-info/SOURCES.txt'
+[11.705s] reading manifest file 'uuv_gazebo_ros_plugins_msgs.egg-info/SOURCES.txt'
+[11.709s] writing manifest file 'uuv_gazebo_ros_plugins_msgs.egg-info/SOURCES.txt'
+[11.788s] [  1%] Built target ament_cmake_python_build_uuv_gazebo_ros_plugins_msgs_egg
+[15.838s] [  2%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__functions.c.o[0m
+[15.841s] [  3%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__functions.c.o[0m
+[15.849s] [  3%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__functions.c.o[0m
+[15.956s] [  3%] Built target uuv_gazebo_ros_plugins_msgs__cpp
+[15.977s] [  4%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__functions.c.o[0m
+[16.108s] [  5%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__functions.c.o[0m
+[16.136s] [  6%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[16.139s] [  7%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__functions.c.o[0m
+[16.201s] [  8%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[16.397s] [  8%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__functions.c.o[0m
+[16.421s] [  8%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[16.643s] [  9%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__functions.c.o[0m
+[16.987s] [ 10%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__functions.c.o[0m
+[17.196s] [ 11%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__functions.c.o[0m
+[17.375s] [ 12%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__functions.c.o[0m
+[17.575s] [ 12%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__functions.c.o[0m
+[17.812s] [ 13%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_c.dir/rosidl_generator_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__functions.c.o[0m
+[18.115s] [ 14%] [32m[1mLinking C shared library libuuv_gazebo_ros_plugins_msgs__rosidl_generator_c.so[0m
+[18.294s] [ 14%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_generator_c
+[18.332s] [ 15%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[20.471s] [ 16%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/msg/float_stamped__type_support.cpp.o[0m
+[21.614s] [ 17%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/msg/underwater_object_model__type_support.cpp.o[0m
+[21.986s] [ 18%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__type_support.cpp.o[0m
+[22.145s] [ 19%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/msg/detail/dds_fastrtps/float_stamped__type_support.cpp.o[0m
+[22.531s] [ 19%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/msg/thruster_conversion_fcn__type_support.cpp.o[0m
+[23.146s] [ 20%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/msg/detail/dds_fastrtps/underwater_object_model__type_support.cpp.o[0m
+[23.173s] [ 21%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__type_support.cpp.o[0m
+[23.751s] [ 22%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/set_thruster_efficiency__type_support.cpp.o[0m
+[24.268s] [ 23%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__type_support_c.cpp.o[0m
+[24.516s] [ 24%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/msg/detail/dds_fastrtps/thruster_conversion_fcn__type_support.cpp.o[0m
+[24.597s] [ 25%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__type_support.cpp.o[0m
+[24.692s] [ 26%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/set_thruster_state__type_support.cpp.o[0m
+[25.177s] [ 26%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__type_support_c.cpp.o[0m
+[25.323s] [ 27%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_efficiency__type_support.cpp.o[0m
+[25.627s] [ 27%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/set_thruster_efficiency__type_support.cpp.o[0m
+[25.747s] [ 28%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__type_support.cpp.o[0m
+[25.936s] [ 29%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_state__type_support.cpp.o[0m
+[26.016s] [ 30%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__type_support_c.cpp.o[0m
+[26.464s] [ 31%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/set_thruster_state__type_support.cpp.o[0m
+[26.501s] [ 31%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/set_use_global_current_vel__type_support.cpp.o[0m
+[26.643s] [ 31%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__type_support.cpp.o[0m
+[26.778s] [ 32%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__type_support_c.cpp.o[0m
+[27.084s] [ 33%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/get_model_properties__type_support.cpp.o[0m
+[27.413s] [ 34%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/get_thruster_efficiency__type_support.cpp.o[0m
+[27.549s] [ 36%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__type_support_c.cpp.o[0m
+[27.549s] [ 36%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__type_support.cpp.o[0m
+[27.687s] [ 37%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/set_float__type_support.cpp.o[0m
+[28.268s] [ 38%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__type_support_c.cpp.o[0m
+[28.288s] [ 39%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/get_thruster_state__type_support.cpp.o[0m
+[28.328s] [ 40%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/get_float__type_support.cpp.o[0m
+[28.375s] [ 41%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__type_support.cpp.o[0m
+[28.865s] [ 42%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/get_list_param__type_support.cpp.o[0m
+[29.049s] [ 42%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__type_support_c.cpp.o[0m
+[29.164s] [ 43%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/set_use_global_current_vel__type_support.cpp.o[0m
+[29.180s] [ 44%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__type_support.cpp.o[0m
+[29.504s] [ 44%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_conversion_fcn__type_support.cpp.o[0m
+[29.719s] [ 45%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__type_support_c.cpp.o[0m
+[29.979s] [ 46%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__type_support.cpp.o[0m
+[30.067s] [ 46%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/get_model_properties__type_support.cpp.o[0m
+[30.181s] [ 47%] [32m[1mLinking CXX shared library libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.so[0m
+[30.344s] [ 47%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp
+[30.375s] [ 48%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__type_support_c.cpp.o[0m
+[30.568s] [ 49%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/set_float__type_support.cpp.o[0m
+[31.186s] [ 50%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__type_support_c.cpp.o[0m
+[31.202s] [ 50%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__type_support.cpp.o[0m
+[31.281s] [ 51%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__type_support.cpp.o[0m
+[31.546s] [ 52%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/get_float__type_support.cpp.o[0m
+[31.992s] [ 53%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__type_support_c.cpp.o[0m
+[32.060s] [ 54%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/get_list_param__type_support.cpp.o[0m
+[32.108s] [ 55%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__type_support.cpp.o[0m
+[32.429s] [ 56%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[32.758s] [ 56%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__type_support_c.cpp.o[0m
+[33.190s] [ 57%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__type_support.cpp.o[0m
+[33.225s] [ 58%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps/get_thruster_conversion_fcn__type_support.cpp.o[0m
+[33.608s] [ 59%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__type_support_c.cpp.o[0m
+[34.121s] [ 59%] [32m[1mLinking CXX shared library libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[34.265s] [ 60%] [32m[1mLinking CXX shared library libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[34.393s] [ 60%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp
+[34.417s] [ 61%] [32m[1mLinking CXX shared library libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[34.436s] [ 62%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[34.493s] [ 62%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp
+[34.678s] [ 62%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c
+[35.436s] [ 63%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__type_support.c.o[0m
+[35.448s] [ 64%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__type_support.c.o[0m
+[35.449s] [ 64%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__type_support.c.o[0m
+[35.544s] [ 65%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__type_support.c.o[0m
+[35.550s] [ 66%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__type_support.c.o[0m
+[35.562s] [ 67%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__type_support.c.o[0m
+[35.620s] [ 68%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__type_support.c.o[0m
+[35.628s] [ 68%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__type_support.c.o[0m
+[35.642s] [ 69%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__type_support.c.o[0m
+[35.722s] [ 70%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__type_support.c.o[0m
+[35.733s] [ 71%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__type_support.c.o[0m
+[35.746s] [ 72%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__type_support.c.o[0m
+[35.814s] [ 72%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__type_support.c.o[0m
+[35.872s] [ 73%] [32m[1mLinking C shared library libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.so[0m
+[35.923s] [ 73%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c
+[36.228s] [ 74%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/msg/underwater_object_model__type_support.cpp.o[0m
+[36.229s] [ 75%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/msg/thruster_conversion_fcn__type_support.cpp.o[0m
+[36.231s] [ 75%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/msg/float_stamped__type_support.cpp.o[0m
+[36.233s] [ 76%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/set_thruster_efficiency__type_support.cpp.o[0m
+[36.285s] [ 77%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_state__type_support.cpp.o[0m
+[36.287s] [ 77%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_efficiency__type_support.cpp.o[0m
+[36.291s] [ 78%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/set_thruster_state__type_support.cpp.o[0m
+[36.306s] [ 79%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/set_use_global_current_vel__type_support.cpp.o[0m
+[36.362s] [ 80%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/get_model_properties__type_support.cpp.o[0m
+[36.374s] [ 81%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/set_float__type_support.cpp.o[0m
+[36.378s] [ 81%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/get_float__type_support.cpp.o[0m
+[36.385s] [ 82%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/get_list_param__type_support.cpp.o[0m
+[36.440s] [ 83%] [32mBuilding CXX object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_conversion_fcn__type_support.cpp.o[0m
+[36.481s] [ 84%] [32m[1mLinking CXX shared library libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.so[0m
+[36.546s] [ 84%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c
+[36.568s] [ 84%] Built target uuv_gazebo_ros_plugins_msgs
+[36.592s] [ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[39.905s] [ 85%] Built target uuv_gazebo_ros_plugins_msgs__py
+[39.941s] [ 86%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/msg/_underwater_object_model_s.c.o[0m
+[39.942s] [ 87%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/msg/_thruster_conversion_fcn_s.c.o[0m
+[39.942s] [ 86%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/msg/_float_stamped_s.c.o[0m
+[39.942s] [ 88%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_set_thruster_efficiency_s.c.o[0m
+[41.466s] [ 89%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_set_thruster_state_s.c.o[0m
+[41.466s] [ 90%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_efficiency_s.c.o[0m
+[41.503s] [ 90%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_state_s.c.o[0m
+[41.557s] [ 91%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_set_use_global_current_vel_s.c.o[0m
+[41.686s] [ 92%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_get_model_properties_s.c.o[0m
+[41.774s] [ 93%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_get_float_s.c.o[0m
+[41.775s] [ 94%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_set_float_s.c.o[0m
+[41.809s] [ 94%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_get_list_param_s.c.o[0m
+[41.942s] [ 95%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_generator_py.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_conversion_fcn_s.c.o[0m
+[42.105s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/libuuv_gazebo_ros_plugins_msgs__rosidl_generator_py.so[0m
+[42.163s] [ 96%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_generator_py
+[42.202s] [ 97%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/_uuv_gazebo_ros_plugins_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[42.203s] [ 98%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/_uuv_gazebo_ros_plugins_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[42.206s] [ 99%] [32mBuilding C object CMakeFiles/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/_uuv_gazebo_ros_plugins_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[42.484s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[42.521s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[42.546s] [ 99%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c__pyext
+[42.557s] [100%] [32m[1mLinking C shared library rosidl_generator_py/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[42.586s] [100%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c__pyext
+[42.606s] [100%] Built target uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c__pyext
+[42.620s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs -- -j4 -l4
+[42.621s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs
+[42.632s] -- Install configuration: ""
+[42.634s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/ament_index/resource_index/rosidl_interfaces/uuv_gazebo_ros_plugins_msgs
+[42.634s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs
+[42.635s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv
+[42.635s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_model_properties.h
+[42.635s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/set_float.h
+[42.635s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail
+[42.635s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__functions.c
+[42.635s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__functions.h
+[42.636s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__struct.h
+[42.636s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__functions.c
+[42.636s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__functions.h
+[42.636s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__functions.h
+[42.636s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__functions.h
+[42.636s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__functions.h
+[42.636s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__type_support.h
+[42.637s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__functions.h
+[42.637s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__type_support.h
+[42.637s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__struct.h
+[42.637s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__functions.c
+[42.637s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__struct.h
+[42.637s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__functions.c
+[42.638s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__struct.h
+[42.638s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__functions.c
+[42.638s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__type_support.h
+[42.638s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__functions.c
+[42.640s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__struct.h
+[42.640s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__functions.c
+[42.641s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__type_support.h
+[42.641s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__struct.h
+[42.641s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__functions.h
+[42.641s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__type_support.h
+[42.641s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__functions.h
+[42.641s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__struct.h
+[42.642s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__type_support.h
+[42.648s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__type_support.h
+[42.648s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__functions.h
+[42.648s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__struct.h
+[42.648s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__functions.c
+[42.648s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__struct.h
+[42.648s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__functions.c
+[42.648s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__functions.h
+[42.649s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__type_support.h
+[42.649s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__functions.c
+[42.649s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__type_support.h
+[42.649s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__type_support.h
+[42.649s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__struct.h
+[42.649s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_efficiency.h
+[42.649s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_conversion_fcn.h
+[42.649s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_state.h
+[42.650s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_float.h
+[42.650s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/set_use_global_current_vel.h
+[42.650s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_list_param.h
+[42.650s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/set_thruster_state.h
+[42.650s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/set_thruster_efficiency.h
+[42.650s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg
+[42.650s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail
+[42.651s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__functions.h
+[42.651s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__type_support.h
+[42.651s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__functions.h
+[42.651s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__struct.h
+[42.651s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__type_support.h
+[42.651s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__functions.c
+[42.651s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__functions.h
+[42.651s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__functions.c
+[42.652s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__type_support.h
+[42.652s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__struct.h
+[42.652s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__struct.h
+[42.652s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__functions.c
+[42.652s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/thruster_conversion_fcn.h
+[42.652s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/float_stamped.h
+[42.652s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/underwater_object_model.h
+[42.653s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/rosidl_generator_c__visibility_control.h
+[42.653s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/environment/library_path.sh
+[42.653s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/environment/library_path.dsv
+[42.653s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_generator_c.so
+[42.654s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_generator_c.so" to ""
+[42.654s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs
+[42.654s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv
+[42.654s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail
+[42.654s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__rosidl_typesupport_fastrtps_c.h
+[42.654s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__rosidl_typesupport_fastrtps_c.h
+[42.654s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__rosidl_typesupport_fastrtps_c.h
+[42.655s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__rosidl_typesupport_fastrtps_c.h
+[42.655s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__rosidl_typesupport_fastrtps_c.h
+[42.655s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__rosidl_typesupport_fastrtps_c.h
+[42.655s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__rosidl_typesupport_fastrtps_c.h
+[42.656s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__rosidl_typesupport_fastrtps_c.h
+[42.656s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__rosidl_typesupport_fastrtps_c.h
+[42.656s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__rosidl_typesupport_fastrtps_c.h
+[42.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg
+[42.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail
+[42.656s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__rosidl_typesupport_fastrtps_c.h
+[42.656s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__rosidl_typesupport_fastrtps_c.h
+[42.656s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__rosidl_typesupport_fastrtps_c.h
+[42.657s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[42.657s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.so
+[42.657s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[42.657s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs
+[42.657s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv
+[42.657s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail
+[42.657s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__rosidl_typesupport_introspection_c.h
+[42.657s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__type_support.c
+[42.657s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__type_support.c
+[42.658s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__type_support.c
+[42.658s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__rosidl_typesupport_introspection_c.h
+[42.660s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__rosidl_typesupport_introspection_c.h
+[42.660s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__type_support.c
+[42.661s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__rosidl_typesupport_introspection_c.h
+[42.661s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__rosidl_typesupport_introspection_c.h
+[42.661s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__type_support.c
+[42.661s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__type_support.c
+[42.662s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__type_support.c
+[42.662s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__type_support.c
+[42.662s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__type_support.c
+[42.662s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__rosidl_typesupport_introspection_c.h
+[42.662s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__rosidl_typesupport_introspection_c.h
+[42.662s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__type_support.c
+[42.662s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__rosidl_typesupport_introspection_c.h
+[42.663s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__rosidl_typesupport_introspection_c.h
+[42.663s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__rosidl_typesupport_introspection_c.h
+[42.663s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg
+[42.663s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail
+[42.663s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__rosidl_typesupport_introspection_c.h
+[42.663s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__type_support.c
+[42.663s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__rosidl_typesupport_introspection_c.h
+[42.663s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__type_support.c
+[42.664s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__type_support.c
+[42.664s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__rosidl_typesupport_introspection_c.h
+[42.665s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[42.665s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.so
+[42.665s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_c.so" to ""
+[42.665s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.so
+[42.665s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_c.so" to ""
+[42.665s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs
+[42.665s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv
+[42.665s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/set_float.hpp
+[42.666s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail
+[42.666s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__struct.hpp
+[42.666s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__type_support.hpp
+[42.666s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__type_support.hpp
+[42.666s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__traits.hpp
+[42.666s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__type_support.hpp
+[42.666s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__traits.hpp
+[42.666s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__builder.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__type_support.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__type_support.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__traits.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__traits.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__traits.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__traits.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__struct.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__type_support.hpp
+[42.667s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__builder.hpp
+[42.668s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__builder.hpp
+[42.668s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__builder.hpp
+[42.668s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__traits.hpp
+[42.668s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__traits.hpp
+[42.668s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__builder.hpp
+[42.668s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__struct.hpp
+[42.668s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__struct.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__type_support.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__type_support.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__traits.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__struct.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__builder.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__struct.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__builder.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__builder.hpp
+[42.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__struct.hpp
+[42.670s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__type_support.hpp
+[42.670s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__builder.hpp
+[42.670s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__struct.hpp
+[42.670s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__traits.hpp
+[42.670s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__struct.hpp
+[42.670s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__builder.hpp
+[42.670s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__type_support.hpp
+[42.671s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__struct.hpp
+[42.671s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/set_use_global_current_vel.hpp
+[42.671s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/set_thruster_efficiency.hpp
+[42.671s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_efficiency.hpp
+[42.671s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_model_properties.hpp
+[42.671s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/set_thruster_state.hpp
+[42.671s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_list_param.hpp
+[42.672s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_state.hpp
+[42.672s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_thruster_conversion_fcn.hpp
+[42.672s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/get_float.hpp
+[42.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg
+[42.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail
+[42.672s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__struct.hpp
+[42.672s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__traits.hpp
+[42.672s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__builder.hpp
+[42.673s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__traits.hpp
+[42.673s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__struct.hpp
+[42.673s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__traits.hpp
+[42.673s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__struct.hpp
+[42.673s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__builder.hpp
+[42.674s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__type_support.hpp
+[42.674s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__type_support.hpp
+[42.674s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__type_support.hpp
+[42.676s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__builder.hpp
+[42.677s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/underwater_object_model.hpp
+[42.677s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/thruster_conversion_fcn.hpp
+[42.677s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/float_stamped.hpp
+[42.677s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[42.677s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs
+[42.678s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv
+[42.678s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail
+[42.678s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/dds_fastrtps
+[42.678s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__rosidl_typesupport_fastrtps_cpp.hpp
+[42.681s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__rosidl_typesupport_fastrtps_cpp.hpp
+[42.681s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__rosidl_typesupport_fastrtps_cpp.hpp
+[42.681s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__rosidl_typesupport_fastrtps_cpp.hpp
+[42.681s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__rosidl_typesupport_fastrtps_cpp.hpp
+[42.681s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__rosidl_typesupport_fastrtps_cpp.hpp
+[42.682s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__rosidl_typesupport_fastrtps_cpp.hpp
+[42.682s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__rosidl_typesupport_fastrtps_cpp.hpp
+[42.682s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__rosidl_typesupport_fastrtps_cpp.hpp
+[42.682s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__rosidl_typesupport_fastrtps_cpp.hpp
+[42.683s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg
+[42.683s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail
+[42.684s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/dds_fastrtps
+[42.684s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[42.685s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__rosidl_typesupport_fastrtps_cpp.hpp
+[42.686s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__rosidl_typesupport_fastrtps_cpp.hpp
+[42.686s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[42.686s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.so
+[42.686s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[42.687s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs
+[42.687s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv
+[42.687s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail
+[42.687s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__rosidl_typesupport_introspection_cpp.hpp
+[42.687s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__type_support.cpp
+[42.687s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__rosidl_typesupport_introspection_cpp.hpp
+[42.688s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__type_support.cpp
+[42.689s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__rosidl_typesupport_introspection_cpp.hpp
+[42.689s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__rosidl_typesupport_introspection_cpp.hpp
+[42.689s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__type_support.cpp
+[42.689s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_model_properties__type_support.cpp
+[42.689s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__type_support.cpp
+[42.689s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_float__rosidl_typesupport_introspection_cpp.hpp
+[42.690s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__type_support.cpp
+[42.690s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_use_global_current_vel__rosidl_typesupport_introspection_cpp.hpp
+[42.690s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__type_support.cpp
+[42.690s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_efficiency__rosidl_typesupport_introspection_cpp.hpp
+[42.690s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_list_param__type_support.cpp
+[42.690s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_state__rosidl_typesupport_introspection_cpp.hpp
+[42.691s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/set_thruster_efficiency__rosidl_typesupport_introspection_cpp.hpp
+[42.691s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_float__type_support.cpp
+[42.691s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_state__type_support.cpp
+[42.691s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/srv/detail/get_thruster_conversion_fcn__rosidl_typesupport_introspection_cpp.hpp
+[42.691s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg
+[42.691s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail
+[42.691s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__type_support.cpp
+[42.691s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/float_stamped__rosidl_typesupport_introspection_cpp.hpp
+[42.691s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__type_support.cpp
+[42.692s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__rosidl_typesupport_introspection_cpp.hpp
+[42.692s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/thruster_conversion_fcn__rosidl_typesupport_introspection_cpp.hpp
+[42.692s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/include/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs/msg/detail/underwater_object_model__type_support.cpp
+[42.692s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.so
+[42.692s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[42.692s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.so
+[42.692s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cpp.so" to ""
+[42.692s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/environment/pythonpath.sh
+[42.692s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/environment/pythonpath.dsv
+[42.693s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs-0.6.1-py3.10.egg-info
+[42.693s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs-0.6.1-py3.10.egg-info/SOURCES.txt
+[42.693s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs-0.6.1-py3.10.egg-info/dependency_links.txt
+[42.693s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs-0.6.1-py3.10.egg-info/top_level.txt
+[42.693s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs-0.6.1-py3.10.egg-info/PKG-INFO
+[42.693s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs
+[42.693s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_float.py
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_state.py
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_thruster_state.py
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_state_s.c
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_efficiency_s.c
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_use_global_current_vel.py
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_list_param.py
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/__init__.py
+[42.694s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_thruster_efficiency.py
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_thruster_state_s.c
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_conversion_fcn_s.c
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_float_s.c
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_efficiency.py
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_float.py
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_use_global_current_vel_s.c
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_list_param_s.c
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_float_s.c
+[42.695s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_model_properties_s.c
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_conversion_fcn.py
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_thruster_efficiency_s.c
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_model_properties.py
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_float_stamped.py
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_underwater_object_model_s.c
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_float_stamped_s.c
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/__init__.py
+[42.696s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_underwater_object_model.py
+[42.697s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_thruster_conversion_fcn.py
+[42.697s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_thruster_conversion_fcn_s.c
+[42.697s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/_uuv_gazebo_ros_plugins_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[42.697s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/_uuv_gazebo_ros_plugins_msgs_s.ep.rosidl_typesupport_c.c
+[42.697s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/_uuv_gazebo_ros_plugins_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[42.697s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/__init__.py
+[42.697s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[42.697s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/libuuv_gazebo_ros_plugins_msgs__rosidl_generator_py.so
+[42.698s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[42.698s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[42.803s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs'...
+[42.803s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/__init__.py'...
+[42.803s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg'...
+[42.803s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/__init__.py'...
+[42.804s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_float_stamped.py'...
+[42.804s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_thruster_conversion_fcn.py'...
+[42.804s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/msg/_underwater_object_model.py'...
+[42.804s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv'...
+[42.804s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/__init__.py'...
+[42.804s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_float.py'...
+[42.804s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_list_param.py'...
+[42.805s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_model_properties.py'...
+[42.805s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_conversion_fcn.py'...
+[42.805s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_efficiency.py'...
+[42.805s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_get_thruster_state.py'...
+[42.805s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_float.py'...
+[42.805s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_thruster_efficiency.py'...
+[42.805s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_thruster_state.py'...
+[42.806s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/srv/_set_use_global_current_vel.py'...
+[42.811s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[42.812s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[42.813s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[42.813s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[42.814s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[42.814s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages/uuv_gazebo_ros_plugins_msgs/uuv_gazebo_ros_plugins_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[42.815s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_generator_py.so
+[42.816s] -- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/lib/libuuv_gazebo_ros_plugins_msgs__rosidl_generator_py.so" to ""
+[42.816s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/msg/FloatStamped.idl
+[42.816s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/msg/UnderwaterObjectModel.idl
+[42.816s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/msg/ThrusterConversionFcn.idl
+[42.817s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetThrusterEfficiency.idl
+[42.817s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetThrusterState.idl
+[42.817s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterEfficiency.idl
+[42.817s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterState.idl
+[42.818s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetUseGlobalCurrentVel.idl
+[42.818s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetModelProperties.idl
+[42.818s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetFloat.idl
+[42.818s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetFloat.idl
+[42.818s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetListParam.idl
+[42.819s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterConversionFcn.idl
+[42.819s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/msg/FloatStamped.msg
+[42.819s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/msg/UnderwaterObjectModel.msg
+[42.819s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/msg/ThrusterConversionFcn.msg
+[42.819s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetThrusterEfficiency.srv
+[42.820s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetThrusterEfficiency_Request.msg
+[42.820s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetThrusterEfficiency_Response.msg
+[42.822s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetThrusterState.srv
+[42.822s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetThrusterState_Request.msg
+[42.822s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetThrusterState_Response.msg
+[42.823s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterEfficiency.srv
+[42.823s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterEfficiency_Request.msg
+[42.823s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterEfficiency_Response.msg
+[42.823s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterState.srv
+[42.823s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterState_Request.msg
+[42.823s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterState_Response.msg
+[42.824s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetUseGlobalCurrentVel.srv
+[42.824s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetUseGlobalCurrentVel_Request.msg
+[42.824s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetUseGlobalCurrentVel_Response.msg
+[42.824s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetModelProperties.srv
+[42.824s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetModelProperties_Request.msg
+[42.824s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetModelProperties_Response.msg
+[42.825s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetFloat.srv
+[42.825s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetFloat_Request.msg
+[42.825s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/SetFloat_Response.msg
+[42.825s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetFloat.srv
+[42.826s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetFloat_Request.msg
+[42.826s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetFloat_Response.msg
+[42.826s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetListParam.srv
+[42.826s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetListParam_Request.msg
+[42.826s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetListParam_Response.msg
+[42.826s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterConversionFcn.srv
+[42.827s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterConversionFcn_Request.msg
+[42.827s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/srv/GetThrusterConversionFcn_Response.msg
+[42.827s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/ament_index/resource_index/package_run_dependencies/uuv_gazebo_ros_plugins_msgs
+[42.827s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/ament_index/resource_index/parent_prefix_path/uuv_gazebo_ros_plugins_msgs
+[42.827s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/environment/ament_prefix_path.sh
+[42.828s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/environment/ament_prefix_path.dsv
+[42.828s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/environment/path.sh
+[42.828s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/environment/path.dsv
+[42.828s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/local_setup.bash
+[42.829s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/local_setup.sh
+[42.829s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/local_setup.zsh
+[42.829s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/local_setup.dsv
+[42.829s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/package.dsv
+[42.830s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/ament_index/resource_index/packages/uuv_gazebo_ros_plugins_msgs
+[42.830s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_generator_cExport.cmake
+[42.831s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_generator_cExport-noconfig.cmake
+[42.831s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[42.831s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[42.831s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cExport.cmake
+[42.832s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[42.832s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cExport.cmake
+[42.832s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[42.832s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_generator_cppExport.cmake
+[42.833s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[42.833s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[42.833s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[42.833s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[42.834s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cppExport.cmake
+[42.834s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[42.835s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_generator_pyExport.cmake
+[42.835s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/export_uuv_gazebo_ros_plugins_msgs__rosidl_generator_pyExport-noconfig.cmake
+[42.835s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/rosidl_cmake-extras.cmake
+[42.836s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[42.836s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[42.836s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[42.836s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[42.836s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[42.837s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[42.837s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgsConfig.cmake
+[42.837s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/cmake/uuv_gazebo_ros_plugins_msgsConfig-version.cmake
+[42.845s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_gazebo_ros_plugins_msgs/share/uuv_gazebo_ros_plugins_msgs/package.xml
+[42.845s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_gazebo_ros_plugins_msgs

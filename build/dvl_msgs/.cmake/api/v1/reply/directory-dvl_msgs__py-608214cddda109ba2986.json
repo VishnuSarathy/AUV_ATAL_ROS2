@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "dvl_msgs__py",
+		"source" : "/home/auvnuc/Desktop/ros_ws/build/dvl_msgs/dvl_msgs__py"
+	}
+}

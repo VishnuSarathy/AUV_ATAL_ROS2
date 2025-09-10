@@ -1,0 +1,244 @@
+[0.024s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_msgs -- -j4 -l4
+[0.217s] [  1%] Built target dvl_msgs__cpp
+[0.268s] [  1%] Built target ament_cmake_python_copy_dvl_msgs
+[0.312s] [ 12%] Built target dvl_msgs__rosidl_generator_c
+[0.322s] [ 23%] Built target dvl_msgs__rosidl_typesupport_fastrtps_cpp
+[0.334s] [ 35%] Built target dvl_msgs__rosidl_typesupport_cpp
+[0.390s] [ 46%] Built target dvl_msgs__rosidl_typesupport_introspection_cpp
+[0.486s] [ 57%] Built target dvl_msgs__rosidl_typesupport_fastrtps_c
+[0.489s] [ 69%] Built target dvl_msgs__rosidl_typesupport_introspection_c
+[0.536s] [ 80%] Built target dvl_msgs__rosidl_typesupport_c
+[0.602s] [ 80%] Built target dvl_msgs
+[0.686s] [ 81%] Built target dvl_msgs__py
+[0.780s] [ 91%] Built target dvl_msgs__rosidl_generator_py
+[0.877s] [ 94%] Built target dvl_msgs__rosidl_typesupport_introspection_c__pyext
+[0.912s] [ 97%] Built target dvl_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.919s] [100%] Built target dvl_msgs__rosidl_typesupport_c__pyext
+[1.080s] running egg_info
+[1.080s] writing dvl_msgs.egg-info/PKG-INFO
+[1.086s] writing dependency_links to dvl_msgs.egg-info/dependency_links.txt
+[1.086s] writing top-level names to dvl_msgs.egg-info/top_level.txt
+[1.102s] reading manifest file 'dvl_msgs.egg-info/SOURCES.txt'
+[1.108s] writing manifest file 'dvl_msgs.egg-info/SOURCES.txt'
+[1.291s] [100%] Built target ament_cmake_python_build_dvl_msgs_egg
+[1.354s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_msgs -- -j4 -l4
+[1.362s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_msgs
+[1.387s] -- Install configuration: ""
+[1.390s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/ament_index/resource_index/rosidl_interfaces/dvl_msgs
+[1.390s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs
+[1.391s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg
+[1.391s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail
+[1.391s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__functions.h
+[1.391s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__type_support.h
+[1.391s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__functions.c
+[1.391s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__functions.h
+[1.391s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__struct.h
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__type_support.h
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__functions.c
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__struct.h
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__functions.h
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__functions.h
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__functions.h
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__functions.c
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__struct.h
+[1.392s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__type_support.h
+[1.396s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__struct.h
+[1.396s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__type_support.h
+[1.396s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__functions.h
+[1.397s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__type_support.h
+[1.397s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__struct.h
+[1.397s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__functions.c
+[1.397s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__functions.c
+[1.397s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__functions.c
+[1.397s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__type_support.h
+[1.397s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__struct.h
+[1.398s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/command_response.h
+[1.398s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/config_status.h
+[1.398s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvl.h
+[1.398s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvldr.h
+[1.398s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.398s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/config_command.h
+[1.398s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvl_beam.h
+[1.398s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/library_path.sh
+[1.399s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/library_path.dsv
+[1.403s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_generator_c.so
+[1.406s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs
+[1.406s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg
+[1.406s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail
+[1.407s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__rosidl_typesupport_fastrtps_c.h
+[1.408s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__rosidl_typesupport_fastrtps_c.h
+[1.408s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__rosidl_typesupport_fastrtps_c.h
+[1.408s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__rosidl_typesupport_fastrtps_c.h
+[1.409s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__rosidl_typesupport_fastrtps_c.h
+[1.410s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__rosidl_typesupport_fastrtps_c.h
+[1.410s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.410s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_fastrtps_c.so
+[1.410s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs
+[1.411s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg
+[1.411s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvl_beam.hpp
+[1.411s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail
+[1.411s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__traits.hpp
+[1.411s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__struct.hpp
+[1.411s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__builder.hpp
+[1.411s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__builder.hpp
+[1.411s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__type_support.hpp
+[1.412s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__builder.hpp
+[1.412s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__builder.hpp
+[1.412s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__struct.hpp
+[1.412s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__type_support.hpp
+[1.412s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__builder.hpp
+[1.412s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__type_support.hpp
+[1.412s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__type_support.hpp
+[1.412s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__traits.hpp
+[1.413s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__struct.hpp
+[1.413s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__struct.hpp
+[1.414s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__traits.hpp
+[1.414s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__traits.hpp
+[1.414s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__struct.hpp
+[1.414s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__traits.hpp
+[1.414s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__type_support.hpp
+[1.414s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__type_support.hpp
+[1.414s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__struct.hpp
+[1.414s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__builder.hpp
+[1.415s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__traits.hpp
+[1.415s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvl.hpp
+[1.415s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/command_response.hpp
+[1.415s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/config_command.hpp
+[1.415s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvldr.hpp
+[1.415s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/config_status.hpp
+[1.415s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.415s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs
+[1.416s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg
+[1.416s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail
+[1.416s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dds_fastrtps
+[1.417s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__rosidl_typesupport_fastrtps_cpp.hpp
+[1.417s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__rosidl_typesupport_fastrtps_cpp.hpp
+[1.420s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__rosidl_typesupport_fastrtps_cpp.hpp
+[1.420s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__rosidl_typesupport_fastrtps_cpp.hpp
+[1.420s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__rosidl_typesupport_fastrtps_cpp.hpp
+[1.420s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__rosidl_typesupport_fastrtps_cpp.hpp
+[1.421s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.422s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.422s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs
+[1.422s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg
+[1.422s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__rosidl_typesupport_introspection_c.h
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__type_support.c
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__rosidl_typesupport_introspection_c.h
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__rosidl_typesupport_introspection_c.h
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__type_support.c
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__rosidl_typesupport_introspection_c.h
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__type_support.c
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__type_support.c
+[1.423s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__type_support.c
+[1.424s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__type_support.c
+[1.424s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__rosidl_typesupport_introspection_c.h
+[1.424s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__rosidl_typesupport_introspection_c.h
+[1.424s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.424s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_introspection_c.so
+[1.424s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_c.so
+[1.424s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs
+[1.424s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg
+[1.425s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail
+[1.429s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__type_support.cpp
+[1.429s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__rosidl_typesupport_introspection_cpp.hpp
+[1.429s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__type_support.cpp
+[1.429s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__type_support.cpp
+[1.429s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__type_support.cpp
+[1.430s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__type_support.cpp
+[1.430s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__rosidl_typesupport_introspection_cpp.hpp
+[1.430s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__rosidl_typesupport_introspection_cpp.hpp
+[1.430s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__rosidl_typesupport_introspection_cpp.hpp
+[1.430s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__rosidl_typesupport_introspection_cpp.hpp
+[1.430s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__type_support.cpp
+[1.430s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__rosidl_typesupport_introspection_cpp.hpp
+[1.430s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_introspection_cpp.so
+[1.431s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_cpp.so
+[1.431s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/pythonpath.sh
+[1.431s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/pythonpath.dsv
+[1.431s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info
+[1.431s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info/SOURCES.txt
+[1.431s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info/dependency_links.txt
+[1.431s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info/top_level.txt
+[1.436s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info/PKG-INFO
+[1.437s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs
+[1.437s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_c.c
+[1.437s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg
+[1.437s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_command_response_s.c
+[1.437s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvldr_s.c
+[1.437s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl_s.c
+[1.437s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/__init__.py
+[1.438s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl_beam.py
+[1.438s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl_beam_s.c
+[1.438s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_command.py
+[1.438s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl.py
+[1.438s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvldr.py
+[1.438s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_status.py
+[1.438s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_command_response.py
+[1.438s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_status_s.c
+[1.439s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_command_s.c
+[1.444s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/libdvl_msgs__rosidl_generator_py.so
+[1.444s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.444s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.444s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.444s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.445s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/__init__.py
+[1.445s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.516s] Listing '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs'...
+[1.516s] Listing '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg'...
+[1.573s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.587s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.593s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.593s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_generator_py.so
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVL.idl
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVLBeam.idl
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVLDR.idl
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/CommandResponse.idl
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/ConfigCommand.idl
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/ConfigStatus.idl
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVL.msg
+[1.594s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVLBeam.msg
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVLDR.msg
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/CommandResponse.msg
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/ConfigCommand.msg
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/ConfigStatus.msg
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/ament_index/resource_index/package_run_dependencies/dvl_msgs
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/ament_index/resource_index/parent_prefix_path/dvl_msgs
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/ament_prefix_path.sh
+[1.595s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/ament_prefix_path.dsv
+[1.596s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/path.sh
+[1.596s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/path.dsv
+[1.596s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/local_setup.bash
+[1.596s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/local_setup.sh
+[1.619s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/local_setup.zsh
+[1.619s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/local_setup.dsv
+[1.624s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.dsv
+[1.624s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/ament_index/resource_index/packages/dvl_msgs
+[1.624s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_cExport.cmake
+[1.624s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.625s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.625s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.628s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_cppExport.cmake
+[1.630s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.630s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.642s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.643s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.643s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_cExport.cmake
+[1.643s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.654s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.655s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.655s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_cppExport.cmake
+[1.655s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.655s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_pyExport.cmake
+[1.655s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.655s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/rosidl_cmake-extras.cmake
+[1.655s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.655s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgsConfig.cmake
+[1.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgsConfig-version.cmake
+[1.656s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.xml
+[1.657s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_msgs

@@ -1,0 +1,171 @@
+[0.038s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator -- -j4 -l4
+[0.274s] [  3%] Built target uuv_auv_control_allocator__cpp
+[0.300s] [  3%] Built target ament_cmake_python_copy_uuv_auv_control_allocator
+[0.324s] [ 12%] Built target uuv_auv_control_allocator__rosidl_generator_c
+[0.388s] [ 12%] Built target ament_cmake_python_copy_uuv_auv_actuator_interface
+[0.485s] [ 22%] Built target uuv_auv_control_allocator__rosidl_typesupport_cpp
+[0.486s] [ 32%] Built target uuv_auv_control_allocator__rosidl_typesupport_introspection_cpp
+[0.514s] [ 41%] Built target uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cpp
+[0.687s] [ 51%] Built target uuv_auv_control_allocator__rosidl_typesupport_introspection_c
+[0.689s] [ 61%] Built target uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c
+[0.847s] [ 70%] Built target uuv_auv_control_allocator__rosidl_typesupport_c
+[1.020s] [ 70%] Built target uuv_auv_control_allocator
+[1.184s] [ 74%] Built target uuv_auv_control_allocator__py
+[1.334s] [ 80%] Built target uuv_auv_control_allocator__rosidl_generator_py
+[1.505s] [ 87%] Built target uuv_auv_control_allocator__rosidl_typesupport_fastrtps_c__pyext
+[1.563s] [ 93%] Built target uuv_auv_control_allocator__rosidl_typesupport_introspection_c__pyext
+[1.745s] [100%] Built target uuv_auv_control_allocator__rosidl_typesupport_c__pyext
+[1.796s] running egg_info
+[1.796s] writing uuv_auv_actuator_interface.egg-info/PKG-INFO
+[1.796s] writing dependency_links to uuv_auv_actuator_interface.egg-info/dependency_links.txt
+[1.796s] writing top-level names to uuv_auv_actuator_interface.egg-info/top_level.txt
+[1.797s] reading manifest file 'uuv_auv_actuator_interface.egg-info/SOURCES.txt'
+[1.797s] writing manifest file 'uuv_auv_actuator_interface.egg-info/SOURCES.txt'
+[2.026s] [100%] Built target ament_cmake_python_build_uuv_auv_actuator_interface_egg
+[2.346s] running egg_info
+[2.350s] writing uuv_auv_control_allocator.egg-info/PKG-INFO
+[2.353s] writing dependency_links to uuv_auv_control_allocator.egg-info/dependency_links.txt
+[2.354s] writing top-level names to uuv_auv_control_allocator.egg-info/top_level.txt
+[2.385s] reading manifest file 'uuv_auv_control_allocator.egg-info/SOURCES.txt'
+[2.388s] writing manifest file 'uuv_auv_control_allocator.egg-info/SOURCES.txt'
+[2.570s] [100%] Built target ament_cmake_python_build_uuv_auv_control_allocator_egg
+[2.645s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator -- -j4 -l4
+[2.645s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator
+[2.670s] -- Install configuration: ""
+[2.671s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/ament_index/resource_index/rosidl_interfaces/uuv_auv_control_allocator
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__type_support.h
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__functions.c
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__functions.h
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__struct.h
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/rosidl_generator_c__visibility_control.h
+[2.672s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/auv_command.h
+[2.673s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/environment/library_path.sh
+[2.673s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/environment/library_path.dsv
+[2.674s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/libuuv_auv_control_allocator__rosidl_generator_c.so
+[2.674s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator
+[2.674s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg
+[2.674s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail
+[2.674s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__rosidl_typesupport_fastrtps_c.h
+[2.675s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.675s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/libuuv_auv_control_allocator__rosidl_typesupport_fastrtps_c.so
+[2.680s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator
+[2.680s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg
+[2.680s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail
+[2.680s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__struct.hpp
+[2.680s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__type_support.hpp
+[2.681s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__traits.hpp
+[2.681s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__builder.hpp
+[2.681s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/auv_command.hpp
+[2.681s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.683s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator
+[2.683s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg
+[2.683s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail
+[2.683s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/dds_fastrtps
+[2.685s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__rosidl_typesupport_fastrtps_cpp.hpp
+[2.690s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.691s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/libuuv_auv_control_allocator__rosidl_typesupport_fastrtps_cpp.so
+[2.691s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator
+[2.691s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg
+[2.691s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail
+[2.692s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__type_support.c
+[2.692s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__rosidl_typesupport_introspection_c.h
+[2.692s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.692s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/libuuv_auv_control_allocator__rosidl_typesupport_introspection_c.so
+[2.692s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/libuuv_auv_control_allocator__rosidl_typesupport_c.so
+[2.692s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator
+[2.692s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg
+[2.693s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail
+[2.693s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__type_support.cpp
+[2.694s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/include/uuv_auv_control_allocator/uuv_auv_control_allocator/msg/detail/auv_command__rosidl_typesupport_introspection_cpp.hpp
+[2.695s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/libuuv_auv_control_allocator__rosidl_typesupport_introspection_cpp.so
+[2.695s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/libuuv_auv_control_allocator__rosidl_typesupport_cpp.so
+[2.695s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/environment/pythonpath.sh
+[2.695s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/environment/pythonpath.dsv
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator-0.6.1-py3.10.egg-info
+[2.725s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator-0.6.1-py3.10.egg-info/SOURCES.txt
+[2.725s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator-0.6.1-py3.10.egg-info/dependency_links.txt
+[2.726s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator-0.6.1-py3.10.egg-info/top_level.txt
+[2.726s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator-0.6.1-py3.10.egg-info/PKG-INFO
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/uuv_auv_control_allocator_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/_uuv_auv_control_allocator_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/msg
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/msg/_auv_command.py
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/msg/__init__.py
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/msg/_auv_command_s.c
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/__init__.py
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/uuv_auv_control_allocator_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/libuuv_auv_control_allocator__rosidl_generator_py.so
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/_uuv_auv_control_allocator_s.ep.rosidl_typesupport_c.c
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/uuv_auv_control_allocator_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/_uuv_auv_control_allocator_s.ep.rosidl_typesupport_introspection_c.c
+[2.836s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator'...
+[2.836s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/msg'...
+[2.851s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/uuv_auv_control_allocator_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.851s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/uuv_auv_control_allocator_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.851s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_control_allocator/uuv_auv_control_allocator_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.851s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/libuuv_auv_control_allocator__rosidl_generator_py.so
+[2.852s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/msg/AUVCommand.idl
+[2.852s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/msg/AUVCommand.msg
+[2.852s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface-0.6.1-py3.10.egg-info
+[2.852s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface-0.6.1-py3.10.egg-info/SOURCES.txt
+[2.852s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface-0.6.1-py3.10.egg-info/dependency_links.txt
+[2.852s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface-0.6.1-py3.10.egg-info/top_level.txt
+[2.852s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface-0.6.1-py3.10.egg-info/PKG-INFO
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface
+[2.856s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface/fin_model.py
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface/actuator_manager.py
+[2.857s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface/__init__.py
+[2.936s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface'...
+[2.936s] Compiling '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface/actuator_manager.py'...
+[2.936s] ***   File "/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages/uuv_auv_actuator_interface/actuator_manager.py", line 237
+[2.937s]     def build_topic_name(self, namespace, topic_prefix, id, topic_prefix):
+[2.937s]                                                             ^^^^^^^^^^^^
+[2.937s] SyntaxError: duplicate argument 'topic_prefix' in function definition
+[2.937s] 
+[2.956s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/launch
+[2.956s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/launch/start_control_allocator.launch
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/uuv_auv_control_allocator/control_allocator
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/ament_index/resource_index/package_run_dependencies/uuv_auv_control_allocator
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/ament_index/resource_index/parent_prefix_path/uuv_auv_control_allocator
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/environment/ament_prefix_path.sh
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/environment/ament_prefix_path.dsv
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/environment/path.sh
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/environment/path.dsv
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/local_setup.bash
+[2.957s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/local_setup.sh
+[2.958s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/local_setup.zsh
+[2.958s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/local_setup.dsv
+[2.958s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.dsv
+[2.958s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/ament_index/resource_index/packages/uuv_auv_control_allocator
+[2.958s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_generator_cExport.cmake
+[2.959s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_generator_cExport-noconfig.cmake
+[2.960s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cExport.cmake
+[2.961s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.962s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_generator_cppExport.cmake
+[2.963s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.963s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.963s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocator__rosidl_typesupport_introspection_cExport.cmake
+[2.964s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocator__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.964s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocator__rosidl_typesupport_cExport.cmake
+[2.964s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocator__rosidl_typesupport_cExport-noconfig.cmake
+[2.964s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocator__rosidl_typesupport_introspection_cppExport.cmake
+[2.964s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocator__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.964s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocator__rosidl_typesupport_cppExport.cmake
+[2.964s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocator__rosidl_typesupport_cppExport-noconfig.cmake
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_generator_pyExport.cmake
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/export_uuv_auv_control_allocator__rosidl_generator_pyExport-noconfig.cmake
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/rosidl_cmake-extras.cmake
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.965s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/ament_cmake_export_libraries-extras.cmake
+[2.966s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/ament_cmake_export_targets-extras.cmake
+[2.966s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.966s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.966s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocatorConfig.cmake
+[2.966s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/cmake/uuv_auv_control_allocatorConfig-version.cmake
+[2.966s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.xml
+[2.967s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator

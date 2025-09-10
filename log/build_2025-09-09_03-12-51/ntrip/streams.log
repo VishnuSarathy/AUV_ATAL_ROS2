@@ -1,0 +1,3 @@
+[0.036s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/ntrip': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/ntrip -- -j4 -l4
+[0.176s] [ 60%] Built target ntrip_lib
+[0.292s] [100%] Built target ntrip

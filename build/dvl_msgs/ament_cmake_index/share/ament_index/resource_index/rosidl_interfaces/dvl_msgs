@@ -1,0 +1,12 @@
+msg/CommandResponse.idl
+msg/CommandResponse.msg
+msg/ConfigCommand.idl
+msg/ConfigCommand.msg
+msg/ConfigStatus.idl
+msg/ConfigStatus.msg
+msg/DVL.idl
+msg/DVL.msg
+msg/DVLBeam.idl
+msg/DVLBeam.msg
+msg/DVLDR.idl
+msg/DVLDR.msg

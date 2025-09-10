@@ -1,0 +1,6 @@
+{
+  "package_name": "uuv_auv_control_allocator",
+  "non_idl_tuples": [
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator:msg/AUVCommand.msg"
+  ]
+}

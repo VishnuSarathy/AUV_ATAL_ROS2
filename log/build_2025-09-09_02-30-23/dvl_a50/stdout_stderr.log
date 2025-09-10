@@ -1,0 +1,10 @@
+[ 50%] Built target dvl_a50_sensor
+[100%] Built target dvl_a50_component
+[100%] Built target ament_cmake_python_copy_scripts
+running egg_info
+writing scripts.egg-info/PKG-INFO
+writing dependency_links to scripts.egg-info/dependency_links.txt
+writing top-level names to scripts.egg-info/top_level.txt
+reading manifest file 'scripts.egg-info/SOURCES.txt'
+writing manifest file 'scripts.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_scripts_egg

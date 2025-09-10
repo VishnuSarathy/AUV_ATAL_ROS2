@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from dvl_msgs/msg/ConfigCommand.msg
+// generated code does not contain a copyright notice
+
+
+module dvl_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Message for sensor configuration")
+    struct ConfigCommand {
+      @verbatim (language="comment", text=
+        "DVL available commands" "\n"
+        "reset_dead_reckoning" "\n"
+        "calibrate_gyro" "\n"
+        "get_config" "\n"
+        "set_config" "\n"
+        "DVL available parameters for set_config command" "\n"
+        "speed_of_sound: int" "\n"
+        "acoustic_enabled: bool" "\n"
+        "dark_mode_enabled: bool" "\n"
+        "mounting_rotation_offset: double" "\n"
+        "range_mode: string")
+      string command;
+
+      string parameter_name;
+
+      string parameter_value;
+    };
+  };
+};

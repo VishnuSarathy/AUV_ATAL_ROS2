@@ -1,0 +1,48 @@
+[0.097s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_a50 -- -j4 -l4
+[0.423s] [ 50%] Built target dvl_a50_component
+[0.423s] [100%] Built target dvl_a50_sensor
+[0.450s] [100%] Built target ament_cmake_python_copy_scripts
+[3.256s] running egg_info
+[3.256s] writing scripts.egg-info/PKG-INFO
+[3.265s] writing dependency_links to scripts.egg-info/dependency_links.txt
+[3.265s] writing top-level names to scripts.egg-info/top_level.txt
+[3.273s] reading manifest file 'scripts.egg-info/SOURCES.txt'
+[3.273s] writing manifest file 'scripts.egg-info/SOURCES.txt'
+[3.527s] [100%] Built target ament_cmake_python_build_scripts_egg
+[3.601s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_a50 -- -j4 -l4
+[3.603s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_a50
+[3.664s] -- Install configuration: ""
+[3.668s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/pythonpath.sh
+[3.669s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/pythonpath.dsv
+[3.669s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info
+[3.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.669s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.675s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/top_level.txt
+[3.675s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/PKG-INFO
+[3.675s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts
+[3.675s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/__init__.py
+[3.676s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/dvl_a50.py
+[3.799s] Listing '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts'...
+[3.836s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/libdvl_a50_component.so
+[3.836s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50_sensor
+[3.837s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50.py
+[3.837s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch
+[3.837s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch/dvl_composition.launch.py
+[3.837s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch/dvl_a50.launch.py
+[3.838s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/package_run_dependencies/dvl_a50
+[3.838s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/parent_prefix_path/dvl_a50
+[3.838s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/ament_prefix_path.sh
+[3.838s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/ament_prefix_path.dsv
+[3.838s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/path.sh
+[3.838s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/path.dsv
+[3.838s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.bash
+[3.839s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.sh
+[3.839s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.zsh
+[3.840s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.dsv
+[3.840s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.dsv
+[3.846s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/packages/dvl_a50
+[3.846s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/rclcpp_components/dvl_a50
+[3.846s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/cmake/dvl_a50Config.cmake
+[3.846s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/cmake/dvl_a50Config-version.cmake
+[3.846s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.xml
+[3.864s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_a50

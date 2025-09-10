@@ -1,0 +1,2 @@
+Invoking command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/plankton_utils -- -j4 -l4
+Invoked command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/plankton_utils -- -j4 -l4

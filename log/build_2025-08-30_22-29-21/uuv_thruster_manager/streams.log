@@ -1,0 +1,51 @@
+[0.018s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager -DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager
+[0.211s] -- The C compiler identification is GNU 11.4.0
+[0.340s] -- The CXX compiler identification is GNU 11.4.0
+[0.354s] -- Detecting C compiler ABI info
+[0.503s] -- Detecting C compiler ABI info - done
+[0.518s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.520s] -- Detecting C compile features
+[0.520s] -- Detecting C compile features - done
+[0.527s] -- Detecting CXX compiler ABI info
+[0.683s] -- Detecting CXX compiler ABI info - done
+[0.701s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.701s] -- Detecting CXX compile features
+[0.701s] -- Detecting CXX compile features - done
+[0.706s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[1.044s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.347s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.357s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.376s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.409s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.450s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.513s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.483s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.684s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.045s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.119s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[4.121s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[4.176s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[4.176s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.176s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[4.176s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[4.255s] -- Found PythonExtra: .so  
+[4.426s] [31mCMake Error at CMakeLists.txt:52 (find_package):
+[4.427s]   By not providing "Findxacro.cmake" in CMAKE_MODULE_PATH this project has
+[4.427s]   asked CMake to find a package configuration file provided by "xacro", but
+[4.427s]   CMake did not find one.
+[4.427s] 
+[4.427s]   Could not find a package configuration file provided by "xacro" with any of
+[4.427s]   the following names:
+[4.431s] 
+[4.431s]     xacroConfig.cmake
+[4.431s]     xacro-config.cmake
+[4.431s] 
+[4.431s]   Add the installation prefix of "xacro" to CMAKE_PREFIX_PATH or set
+[4.431s]   "xacro_DIR" to a directory containing one of the above files.  If "xacro"
+[4.431s]   provides a separate development package or SDK, be sure it has been
+[4.431s]   installed.
+[4.432s] 
+[4.432s] [0m
+[4.432s] -- Configuring incomplete, errors occurred!
+[4.432s] See also "/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager/CMakeFiles/CMakeOutput.log".
+[4.447s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager -DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager

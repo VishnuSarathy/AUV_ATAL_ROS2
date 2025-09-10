@@ -1,0 +1,4 @@
+Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator -- -j4 -l4
+Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator -- -j4 -l4
+Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator
+Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator

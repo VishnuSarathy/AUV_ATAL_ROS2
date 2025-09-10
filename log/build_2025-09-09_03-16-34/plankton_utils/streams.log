@@ -1,0 +1,42 @@
+[0.027s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/plankton_utils -- -j4 -l4
+[0.151s] [  0%] Built target ament_cmake_python_copy_plankton_utils
+[0.258s] [100%] Built target plankton_global_sim_time
+[1.726s] running egg_info
+[1.736s] writing plankton_utils.egg-info/PKG-INFO
+[1.737s] writing dependency_links to plankton_utils.egg-info/dependency_links.txt
+[1.737s] writing top-level names to plankton_utils.egg-info/top_level.txt
+[1.764s] reading manifest file 'plankton_utils.egg-info/SOURCES.txt'
+[1.764s] writing manifest file 'plankton_utils.egg-info/SOURCES.txt'
+[2.010s] [100%] Built target ament_cmake_python_build_plankton_utils_egg
+[2.095s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/plankton_utils -- -j4 -l4
+[2.113s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/plankton_utils
+[2.162s] -- Install configuration: ""
+[2.163s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/lib/plankton_utils/plankton_global_sim_time
+[2.163s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/environment/pythonpath.sh
+[2.163s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/environment/pythonpath.dsv
+[2.163s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils-0.6.1-py3.10.egg-info
+[2.173s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils-0.6.1-py3.10.egg-info/SOURCES.txt
+[2.174s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils-0.6.1-py3.10.egg-info/dependency_links.txt
+[2.174s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils-0.6.1-py3.10.egg-info/top_level.txt
+[2.174s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils-0.6.1-py3.10.egg-info/PKG-INFO
+[2.174s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils
+[2.174s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils/time.py
+[2.174s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils/__init__.py
+[2.174s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils/param_helper.py
+[2.555s] Listing '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages/plankton_utils'...
+[2.660s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/ament_index/resource_index/package_run_dependencies/plankton_utils
+[2.660s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/ament_index/resource_index/parent_prefix_path/plankton_utils
+[2.661s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/environment/ament_prefix_path.sh
+[2.661s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/environment/ament_prefix_path.dsv
+[2.662s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/environment/path.sh
+[2.662s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/environment/path.dsv
+[2.662s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/local_setup.bash
+[2.662s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/local_setup.sh
+[2.663s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/local_setup.zsh
+[2.665s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/local_setup.dsv
+[2.666s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.dsv
+[2.666s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/ament_index/resource_index/packages/plankton_utils
+[2.666s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/cmake/plankton_utilsConfig.cmake
+[2.666s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/cmake/plankton_utilsConfig-version.cmake
+[2.666s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.xml
+[2.703s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/plankton_utils

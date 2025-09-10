@@ -1,0 +1,11 @@
+{
+  "package_name": "dvl_msgs",
+  "non_idl_tuples": [
+    "/home/auvnuc/Desktop/ros_ws/src/dvl_msgs:msg/DVL.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/dvl_msgs:msg/DVLBeam.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/dvl_msgs:msg/DVLDR.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/dvl_msgs:msg/CommandResponse.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/dvl_msgs:msg/ConfigCommand.msg",
+    "/home/auvnuc/Desktop/ros_ws/src/dvl_msgs:msg/ConfigStatus.msg"
+  ]
+}

@@ -1,0 +1,36 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from dvl_msgs/msg/ConfigStatus.msg
+// generated code does not contain a copyright notice
+
+
+module dvl_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Current configuration parameters")
+    struct ConfigStatus {
+      string response_to;
+
+      boolean success;
+
+      string error_message;
+
+      @verbatim (language="comment", text=
+        "Result")
+      int32 speed_of_sound;
+
+      boolean acoustic_enabled;
+
+      boolean dark_mode_enabled;
+
+      int32 mounting_rotation_offset;
+
+      string range_mode;
+
+      @verbatim (language="comment", text=
+        "Message type")
+      string format;
+
+      string type;
+    };
+  };
+};

@@ -1,0 +1,10 @@
+[01m[K/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/src/message_to_tf.cpp:63:11:[m[K [01;31m[Kerror: [m[K‘[01m[KbtScalar[m[K’ does not name a type; did you mean ‘[01m[Ktf2Scalar[m[K’?
+   63 |   typedef [01;31m[KbtScalar[m[K tfScalar;
+      |           [01;31m[K^~~~~~~~[m[K
+      |           [32m[Ktf2Scalar[m[K
+[01m[K/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants/src/message_to_tf.cpp:64:26:[m[K [01;31m[Kerror: [m[K‘[01m[KbtMatrix3x3[m[K’ does not name a type
+   64 |   namespace tf { typedef [01;31m[KbtMatrix3x3[m[K Matrix3x3; }
+      |                          [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/uuv_message_to_tf.dir/build.make:76: CMakeFiles/uuv_message_to_tf.dir/src/message_to_tf.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/uuv_message_to_tf.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

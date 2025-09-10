@@ -1,0 +1,23 @@
+[0.029s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_msgs -- -j4 -l4
+[0.153s] [  1%] Built target dvl_msgs__cpp
+[0.195s] [ 12%] Built target dvl_msgs__rosidl_generator_c
+[0.210s] [ 12%] Built target ament_cmake_python_copy_dvl_msgs
+[0.216s] [ 23%] Built target dvl_msgs__rosidl_typesupport_cpp
+[0.230s] [ 35%] Built target dvl_msgs__rosidl_typesupport_fastrtps_cpp
+[0.263s] [ 46%] Built target dvl_msgs__rosidl_typesupport_introspection_cpp
+[0.284s] [ 57%] Built target dvl_msgs__rosidl_typesupport_introspection_c
+[0.300s] [ 70%] Built target dvl_msgs__rosidl_typesupport_c
+[0.305s] [ 80%] Built target dvl_msgs__rosidl_typesupport_fastrtps_c
+[0.343s] [ 80%] Built target dvl_msgs
+[0.380s] [ 81%] Built target dvl_msgs__py
+[0.427s] [ 91%] Built target dvl_msgs__rosidl_generator_py
+[0.488s] [ 94%] Built target dvl_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.489s] [ 97%] Built target dvl_msgs__rosidl_typesupport_introspection_c__pyext
+[0.495s] [100%] Built target dvl_msgs__rosidl_typesupport_c__pyext
+[0.722s] running egg_info
+[0.724s] writing dvl_msgs.egg-info/PKG-INFO
+[0.724s] writing dependency_links to dvl_msgs.egg-info/dependency_links.txt
+[0.724s] writing top-level names to dvl_msgs.egg-info/top_level.txt
+[0.727s] reading manifest file 'dvl_msgs.egg-info/SOURCES.txt'
+[0.728s] writing manifest file 'dvl_msgs.egg-info/SOURCES.txt'
+[0.761s] [100%] Built target ament_cmake_python_build_dvl_msgs_egg

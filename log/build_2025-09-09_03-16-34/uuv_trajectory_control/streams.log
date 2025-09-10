@@ -1,0 +1,171 @@
+[0.040s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control -- -j4 -l4
+[0.310s] Built target ament_cmake_python_copy_uuv_control_interfaces
+[0.376s] Built target ament_cmake_python_copy_uuv_trajectory_generator
+[0.399s] Built target ament_cmake_python_copy_uuv_trajectory_generator.path_generator
+[0.402s] Built target ament_cmake_python_copy_uuv_waypoints
+[0.528s] Built target ament_cmake_python_copy_utils
+[2.260s] running egg_info
+[2.267s] writing uuv_trajectory_generator.path_generator.egg-info/PKG-INFO
+[2.284s] writing dependency_links to uuv_trajectory_generator.path_generator.egg-info/dependency_links.txt
+[2.284s] writing top-level names to uuv_trajectory_generator.path_generator.egg-info/top_level.txt
+[2.284s] reading manifest file 'uuv_trajectory_generator.path_generator.egg-info/SOURCES.txt'
+[2.298s] writing manifest file 'uuv_trajectory_generator.path_generator.egg-info/SOURCES.txt'
+[2.406s] running egg_info
+[2.422s] writing uuv_control_interfaces.egg-info/PKG-INFO
+[2.423s] writing dependency_links to uuv_control_interfaces.egg-info/dependency_links.txt
+[2.423s] writing top-level names to uuv_control_interfaces.egg-info/top_level.txt
+[2.423s] reading manifest file 'uuv_control_interfaces.egg-info/SOURCES.txt'
+[2.435s] writing manifest file 'uuv_control_interfaces.egg-info/SOURCES.txt'
+[2.556s] Built target ament_cmake_python_build_uuv_trajectory_generator.path_generator_egg
+[2.556s] running egg_info
+[2.556s] writing uuv_trajectory_generator.egg-info/PKG-INFO
+[2.556s] writing dependency_links to uuv_trajectory_generator.egg-info/dependency_links.txt
+[2.557s] writing top-level names to uuv_trajectory_generator.egg-info/top_level.txt
+[2.577s] reading manifest file 'uuv_trajectory_generator.egg-info/SOURCES.txt'
+[2.578s] writing manifest file 'uuv_trajectory_generator.egg-info/SOURCES.txt'
+[2.654s] Built target ament_cmake_python_build_uuv_control_interfaces_egg
+[2.737s] Built target ament_cmake_python_build_uuv_trajectory_generator_egg
+[2.798s] running egg_info
+[2.798s] writing uuv_waypoints.egg-info/PKG-INFO
+[2.798s] writing dependency_links to uuv_waypoints.egg-info/dependency_links.txt
+[2.798s] writing top-level names to uuv_waypoints.egg-info/top_level.txt
+[2.802s] reading manifest file 'uuv_waypoints.egg-info/SOURCES.txt'
+[2.805s] writing manifest file 'uuv_waypoints.egg-info/SOURCES.txt'
+[2.948s] Built target ament_cmake_python_build_uuv_waypoints_egg
+[3.292s] running egg_info
+[3.292s] writing utils.egg-info/PKG-INFO
+[3.293s] writing dependency_links to utils.egg-info/dependency_links.txt
+[3.294s] writing top-level names to utils.egg-info/top_level.txt
+[3.297s] reading manifest file 'utils.egg-info/SOURCES.txt'
+[3.297s] writing manifest file 'utils.egg-info/SOURCES.txt'
+[3.411s] Built target ament_cmake_python_build_utils_egg
+[3.492s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control' returned '0': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control -- -j4 -l4
+[3.493s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control
+[3.508s] -- Install configuration: ""
+[3.508s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/environment/pythonpath.sh
+[3.512s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/environment/pythonpath.dsv
+[3.516s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces-0.6.1-py3.10.egg-info
+[3.516s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces-0.6.1-py3.10.egg-info/SOURCES.txt
+[3.522s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces-0.6.1-py3.10.egg-info/dependency_links.txt
+[3.522s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces-0.6.1-py3.10.egg-info/top_level.txt
+[3.523s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces-0.6.1-py3.10.egg-info/PKG-INFO
+[3.523s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces
+[3.523s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces/sym_vehicle.py
+[3.523s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces/dp_pid_controller_base.py
+[3.523s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces/dp_controller_local_planner.py
+[3.523s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces/_log.py
+[3.523s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces/__init__.py
+[3.524s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces/dp_controller_base.py
+[3.524s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces/vehicle.py
+[3.608s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_control_interfaces'...
+[3.623s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator-0.6.1-py3.10.egg-info
+[3.624s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator-0.6.1-py3.10.egg-info/SOURCES.txt
+[3.624s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator-0.6.1-py3.10.egg-info/dependency_links.txt
+[3.630s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator-0.6.1-py3.10.egg-info/top_level.txt
+[3.630s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator-0.6.1-py3.10.egg-info/PKG-INFO
+[3.630s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator
+[3.630s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/wp_trajectory_generator.py
+[3.630s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/trajectory_generator.py
+[3.630s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/_log.py
+[3.630s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator
+[3.631s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/bezier_curve.py
+[3.631s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/lipb_interpolator.py
+[3.632s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/helical_segment.py
+[3.632s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/line_segment.py
+[3.633s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/__init__.py
+[3.633s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/linear_interpolator.py
+[3.634s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/dubins_interpolator.py
+[3.634s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/cs_interpolator.py
+[3.634s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator/path_generator.py
+[3.634s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/trajectory_point.py
+[3.635s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/__init__.py
+[3.752s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator'...
+[3.752s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator/path_generator'...
+[3.774s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints-0.6.1-py3.10.egg-info
+[3.774s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints-0.6.1-py3.10.egg-info/SOURCES.txt
+[3.776s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints-0.6.1-py3.10.egg-info/dependency_links.txt
+[3.776s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints-0.6.1-py3.10.egg-info/top_level.txt
+[3.776s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints-0.6.1-py3.10.egg-info/PKG-INFO
+[3.777s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints
+[3.777s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints/waypoint_set.py
+[3.777s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints/__init__.py
+[3.777s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints/waypoint.py
+[3.887s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_waypoints'...
+[3.907s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator-0.6.1-py3.10.egg-info
+[3.907s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator-0.6.1-py3.10.egg-info/SOURCES.txt
+[3.907s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator-0.6.1-py3.10.egg-info/dependency_links.txt
+[3.908s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator-0.6.1-py3.10.egg-info/top_level.txt
+[3.908s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator-0.6.1-py3.10.egg-info/PKG-INFO
+[3.914s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator
+[3.914s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/bezier_curve.py
+[3.914s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/lipb_interpolator.py
+[3.914s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/helical_segment.py
+[3.915s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/line_segment.py
+[3.915s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/__init__.py
+[3.915s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/linear_interpolator.py
+[3.915s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/dubins_interpolator.py
+[3.915s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/cs_interpolator.py
+[3.915s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator/path_generator.py
+[3.997s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/uuv_trajectory_generator.path_generator'...
+[3.999s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils-0.6.1-py3.10.egg-info
+[4.000s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils-0.6.1-py3.10.egg-info/SOURCES.txt
+[4.000s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils-0.6.1-py3.10.egg-info/dependency_links.txt
+[4.002s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils-0.6.1-py3.10.egg-info/top_level.txt
+[4.004s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils-0.6.1-py3.10.egg-info/PKG-INFO
+[4.004s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils
+[4.004s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils/__init__.py
+[4.004s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils/transform.py
+[4.109s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages/utils'...
+[4.120s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/rov_nl_pid_controller.py
+[4.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/rov_mb_sm_controller.py
+[4.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/rov_nmb_sm_controller.py
+[4.123s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/rov_pid_controller.py
+[4.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/rov_ua_pid_controller.py
+[4.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/rov_mb_fl_controller.py
+[4.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/auv_geometric_tracking_controller.py
+[4.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/demo_wp_trajectory_generator.py
+[4.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/rov_pd_grav_compensation_controller.py
+[4.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/lib/uuv_trajectory_control/rov_sf_controller.py
+[4.124s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch
+[4.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/auv_geometric_tracking_controller.launch
+[4.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/rov_pid_controller.launch
+[4.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/rov_mb_fl_controller.launch
+[4.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/rov_mb_sm_controller.launch
+[4.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/rov_nl_pid_controller.launch
+[4.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/rov_sf_controller.launch
+[4.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/rov_nmb_sm_controller.launch
+[4.125s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/rov_pd_grav_compensation_controller.launch
+[4.126s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/launch/rov_ua_pid_controller.launch
+[4.126s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config
+[4.131s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/models
+[4.131s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/models/rexrov
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/models/rexrov/params.yaml
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/pid
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/pid/rexrov
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/pid/rexrov/params.yaml
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/nl_pid
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/nl_pid/rexrov
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/nl_pid/rexrov/params.yaml
+[4.132s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/mb_sm
+[4.133s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/mb_sm/rexrov
+[4.133s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/mb_sm/rexrov/params.yaml
+[4.133s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/nmb_sm
+[4.133s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/nmb_sm/rexrov
+[4.133s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/config/controllers/nmb_sm/rexrov/params.yaml
+[4.133s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/ament_index/resource_index/package_run_dependencies/uuv_trajectory_control
+[4.133s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/ament_index/resource_index/parent_prefix_path/uuv_trajectory_control
+[4.133s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/environment/ament_prefix_path.sh
+[4.134s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/environment/ament_prefix_path.dsv
+[4.134s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/environment/path.sh
+[4.139s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/environment/path.dsv
+[4.140s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/local_setup.bash
+[4.140s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/local_setup.sh
+[4.140s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/local_setup.zsh
+[4.140s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/local_setup.dsv
+[4.140s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/package.dsv
+[4.140s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/ament_index/resource_index/packages/uuv_trajectory_control
+[4.140s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/cmake/uuv_trajectory_controlConfig.cmake
+[4.141s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/cmake/uuv_trajectory_controlConfig-version.cmake
+[4.141s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control/share/uuv_trajectory_control/package.xml
+[4.155s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control' returned '0': CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/uuv_assistants:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager/lib:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control

@@ -1,0 +1,1023 @@
+[0.000000] (-) TimerEvent: {}
+[0.000537] (dvl_msgs) JobQueued: {'identifier': 'dvl_msgs', 'dependencies': OrderedDict()}
+[0.000696] (ntrip) JobQueued: {'identifier': 'ntrip', 'dependencies': OrderedDict()}
+[0.000854] (xsens_mti_ros2_driver) JobQueued: {'identifier': 'xsens_mti_ros2_driver', 'dependencies': OrderedDict()}
+[0.000924] (dvl_a50) JobQueued: {'identifier': 'dvl_a50', 'dependencies': OrderedDict([('dvl_msgs', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs')])}
+[0.001034] (dvl_msgs) JobStarted: {'identifier': 'dvl_msgs'}
+[0.010238] (ntrip) JobStarted: {'identifier': 'ntrip'}
+[0.014503] (xsens_mti_ros2_driver) JobStarted: {'identifier': 'xsens_mti_ros2_driver'}
+[0.019582] (dvl_msgs) JobProgress: {'identifier': 'dvl_msgs', 'progress': 'cmake'}
+[0.020181] (dvl_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/auvnuc/Desktop/ros_ws/src/dvl_msgs', '-DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.024163] (ntrip) JobProgress: {'identifier': 'ntrip', 'progress': 'cmake'}
+[0.025502] (ntrip) JobProgress: {'identifier': 'ntrip', 'progress': 'build'}
+[0.027403] (ntrip) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/auvnuc/Desktop/ros_ws/build/ntrip', '--', '-j4', '-l4'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/ntrip', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/ntrip'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.030284] (xsens_mti_ros2_driver) JobProgress: {'identifier': 'xsens_mti_ros2_driver', 'progress': 'cmake'}
+[0.035872] (xsens_mti_ros2_driver) JobProgress: {'identifier': 'xsens_mti_ros2_driver', 'progress': 'build'}
+[0.036142] (xsens_mti_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver', '--', '-j4', '-l4'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099860] (-) TimerEvent: {}
+[0.186543] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 17%] Built target xspublic\n'}
+[0.192862] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 19%] Built target xsens_mti_ros2_driver__cpp\n'}
+[0.200095] (-) TimerEvent: {}
+[0.211115] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 26%] Built target xsens_mti_ros2_driver__rosidl_generator_c\n'}
+[0.211436] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 26%] Built target ament_cmake_python_copy_xsens_mti_ros2_driver\n'}
+[0.246194] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 32%] Built target xsens_mti_ros2_driver__rosidl_typesupport_cpp\n'}
+[0.246568] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 39%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp\n'}
+[0.266928] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 45%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp\n'}
+[0.289425] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 58%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c\n'}
+[0.289744] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 58%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_c\n'}
+[0.299971] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 65%] Built target xsens_mti_ros2_driver__rosidl_typesupport_c\n'}
+[0.300323] (-) TimerEvent: {}
+[0.327516] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 65%] Built target xsens_mti_ros2_driver\n'}
+[0.366364] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 67%] Built target xsens_mti_ros2_driver__py\n'}
+[0.370720] (dvl_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.400678] (-) TimerEvent: {}
+[0.401328] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 71%] Built target xsens_mti_ros2_driver__rosidl_generator_py\n'}
+[0.406628] (ntrip) StdoutLine: {'line': b'[ 60%] Built target ntrip_lib\n'}
+[0.431290] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 86%] Built target xsens_mti_node\n'}
+[0.440412] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 91%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.449940] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 95%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_c__pyext\n'}
+[0.469384] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[100%] Built target xsens_mti_ros2_driver__rosidl_typesupport_c__pyext\n'}
+[0.477185] (ntrip) StdoutLine: {'line': b'[100%] Built target ntrip\n'}
+[0.489625] (ntrip) CommandEnded: {'returncode': 0}
+[0.492350] (ntrip) JobProgress: {'identifier': 'ntrip', 'progress': 'install'}
+[0.500775] (-) TimerEvent: {}
+[0.503227] (ntrip) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/auvnuc/Desktop/ros_ws/build/ntrip'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/ntrip', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/ntrip'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.512202] (ntrip) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.512553] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/lib/libntrip_lib.a\n'}
+[0.514315] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/lib/ntrip/ntrip\n'}
+[0.514570] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/config\n'}
+[0.514867] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/config/ntrip-param.yaml\n'}
+[0.515132] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/launch\n'}
+[0.515391] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/launch/ntrip_launch.py\n'}
+[0.515600] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/include/\n'}
+[0.515850] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client\n'}
+[0.516029] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client/ntrip_client.h\n'}
+[0.516180] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client/rtcm_parser.h\n'}
+[0.516318] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/package_run_dependencies/ntrip\n'}
+[0.516451] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/parent_prefix_path/ntrip\n'}
+[0.516572] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/ament_prefix_path.sh\n'}
+[0.516690] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/ament_prefix_path.dsv\n'}
+[0.516801] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/path.sh\n'}
+[0.516926] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/path.dsv\n'}
+[0.517032] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.bash\n'}
+[0.517132] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.sh\n'}
+[0.517231] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.zsh\n'}
+[0.517330] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.dsv\n'}
+[0.517430] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.dsv\n'}
+[0.517766] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/packages/ntrip\n'}
+[0.518140] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/cmake/ntripConfig.cmake\n'}
+[0.518845] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/cmake/ntripConfig-version.cmake\n'}
+[0.519245] (ntrip) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.xml\n'}
+[0.519361] (ntrip) CommandEnded: {'returncode': 0}
+[0.565266] (ntrip) JobEnded: {'identifier': 'ntrip', 'rc': 0}
+[0.588737] (dvl_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.600895] (-) TimerEvent: {}
+[0.608555] (dvl_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.664796] (xsens_mti_ros2_driver) StdoutLine: {'line': b'running egg_info\n'}
+[0.665967] (xsens_mti_ros2_driver) StdoutLine: {'line': b'writing xsens_mti_ros2_driver.egg-info/PKG-INFO\n'}
+[0.666367] (xsens_mti_ros2_driver) StdoutLine: {'line': b'writing dependency_links to xsens_mti_ros2_driver.egg-info/dependency_links.txt\n'}
+[0.666699] (xsens_mti_ros2_driver) StdoutLine: {'line': b'writing top-level names to xsens_mti_ros2_driver.egg-info/top_level.txt\n'}
+[0.671983] (xsens_mti_ros2_driver) StdoutLine: {'line': b"reading manifest file 'xsens_mti_ros2_driver.egg-info/SOURCES.txt'\n"}
+[0.678163] (xsens_mti_ros2_driver) StdoutLine: {'line': b"writing manifest file 'xsens_mti_ros2_driver.egg-info/SOURCES.txt'\n"}
+[0.701045] (-) TimerEvent: {}
+[0.713982] (dvl_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.725423] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_xsens_mti_ros2_driver_egg\n'}
+[0.726663] (dvl_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.727603] (dvl_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.728677] (dvl_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.733535] (dvl_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.738959] (xsens_mti_ros2_driver) CommandEnded: {'returncode': 0}
+[0.740653] (xsens_mti_ros2_driver) JobProgress: {'identifier': 'xsens_mti_ros2_driver', 'progress': 'install'}
+[0.741214] (xsens_mti_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.754522] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.754746] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/rosidl_interfaces/xsens_mti_ros2_driver\n'}
+[0.754878] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[0.755002] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[0.755118] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[0.755232] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.h\n'}
+[0.755343] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__functions.c\n'}
+[0.755450] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__struct.h\n'}
+[0.755557] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__functions.h\n'}
+[0.755666] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/xs_status_word.h\n'}
+[0.755775] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.755900] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/library_path.sh\n'}
+[0.756038] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/library_path.dsv\n'}
+[0.757119] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_generator_c.so\n'}
+[0.757426] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[0.757573] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[0.757711] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[0.757869] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_fastrtps_c.h\n'}
+[0.757967] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.758136] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c.so\n'}
+[0.758487] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[0.758739] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[0.758941] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[0.759133] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.hpp\n'}
+[0.759296] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__builder.hpp\n'}
+[0.759408] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__struct.hpp\n'}
+[0.759516] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__traits.hpp\n'}
+[0.759622] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/xs_status_word.hpp\n'}
+[0.759732] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.759852] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[0.759979] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[0.760095] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[0.760257] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/dds_fastrtps\n'}
+[0.760388] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.760578] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.760787] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.760958] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[0.761089] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[0.761206] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[0.761335] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.c\n'}
+[0.761490] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_introspection_c.h\n'}
+[0.761615] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.761736] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_introspection_c.so\n'}
+[0.762109] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_c.so\n'}
+[0.762317] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[0.762522] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[0.762659] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[0.762795] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.762899] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.cpp\n'}
+[0.763133] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp.so\n'}
+[0.764762] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_cpp.so\n'}
+[0.765027] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/pythonpath.sh\n'}
+[0.765282] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/pythonpath.dsv\n'}
+[0.765437] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info\n'}
+[0.765579] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/SOURCES.txt\n'}
+[0.765790] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/dependency_links.txt\n'}
+[0.766036] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/top_level.txt\n'}
+[0.766185] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/PKG-INFO\n'}
+[0.766388] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver\n'}
+[0.766523] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/libxsens_mti_ros2_driver__rosidl_generator_py.so\n'}
+[0.766741] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.766887] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg\n'}
+[0.767011] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/_xs_status_word_s.c\n'}
+[0.767118] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/_xs_status_word.py\n'}
+[0.767234] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/__init__.py\n'}
+[0.767343] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.767483] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.767567] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/__init__.py\n'}
+[0.767646] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.767725] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_c.c\n'}
+[0.767805] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.803887] (-) TimerEvent: {}
+[0.818309] (xsens_mti_ros2_driver) StdoutLine: {'line': b"Listing '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver'...\n"}
+[0.818708] (xsens_mti_ros2_driver) StdoutLine: {'line': b"Listing '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg'...\n"}
+[0.828842] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.829511] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.830458] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.832103] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_generator_py.so\n'}
+[0.832401] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/msg/XsStatusWord.idl\n'}
+[0.832623] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/msg/XsStatusWord.msg\n'}
+[0.837623] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/xsens_mti_ros2_driver/xsens_mti_node\n'}
+[0.837973] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch\n'}
+[0.838149] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch/display.launch.py\n'}
+[0.838298] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch/xsens_mti_node.launch.py\n'}
+[0.838768] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/param\n'}
+[0.838999] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/param/xsens_mti_node.yaml\n'}
+[0.839155] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/rviz\n'}
+[0.839301] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/rviz/display.rviz\n'}
+[0.839439] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf\n'}
+[0.840490] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_10.urdf\n'}
+[0.840721] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_6xx.urdf\n'}
+[0.840918] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_10.stl\n'}
+[0.841085] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_1.urdf\n'}
+[0.841249] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_6xx.stl\n'}
+[0.841397] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_1.stl\n'}
+[0.841525] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/package_run_dependencies/xsens_mti_ros2_driver\n'}
+[0.841660] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/parent_prefix_path/xsens_mti_ros2_driver\n'}
+[0.841782] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/ament_prefix_path.sh\n'}
+[0.841935] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/ament_prefix_path.dsv\n'}
+[0.842070] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/path.sh\n'}
+[0.842192] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/path.dsv\n'}
+[0.842327] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.bash\n'}
+[0.842480] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.sh\n'}
+[0.842605] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.zsh\n'}
+[0.842877] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.dsv\n'}
+[0.843031] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.dsv\n'}
+[0.843184] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/packages/xsens_mti_ros2_driver\n'}
+[0.843309] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cExport.cmake\n'}
+[0.843462] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.843575] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.843699] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.843927] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cppExport.cmake\n'}
+[0.844460] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.844688] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.845872] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.846178] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.847868] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cExport.cmake\n'}
+[0.848277] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.849884] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.850191] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.851460] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cppExport.cmake\n'}
+[0.851814] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.852521] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_pyExport.cmake\n'}
+[0.853340] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.853571] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake-extras.cmake\n'}
+[0.853721] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.853896] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.857303] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.858395] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.859729] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.860325] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.860672] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driverConfig.cmake\n'}
+[0.860873] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driverConfig-version.cmake\n'}
+[0.861084] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.xml\n'}
+[0.861255] (xsens_mti_ros2_driver) CommandEnded: {'returncode': 0}
+[0.872209] (dvl_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.885116] (dvl_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.886333] (dvl_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.886517] (dvl_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.889439] (dvl_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.892136] (xsens_mti_ros2_driver) JobEnded: {'identifier': 'xsens_mti_ros2_driver', 'rc': 0}
+[0.904007] (-) TimerEvent: {}
+[1.004383] (-) TimerEvent: {}
+[1.064281] (dvl_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.104493] (-) TimerEvent: {}
+[1.204867] (-) TimerEvent: {}
+[1.205129] (dvl_msgs) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.275136] (dvl_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.284798] (dvl_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.304971] (-) TimerEvent: {}
+[1.309115] (dvl_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.333263] (dvl_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.356127] (dvl_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.405079] (-) TimerEvent: {}
+[1.421273] (dvl_msgs) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.425227] (dvl_msgs) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.505192] (-) TimerEvent: {}
+[1.527520] (dvl_msgs) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.554760] (dvl_msgs) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.592299] (dvl_msgs) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.603565] (dvl_msgs) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.605274] (-) TimerEvent: {}
+[1.695325] (dvl_msgs) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.695815] (dvl_msgs) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.705396] (-) TimerEvent: {}
+[1.775702] (dvl_msgs) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.777407] (dvl_msgs) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.805517] (-) TimerEvent: {}
+[1.860584] (dvl_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.886019] (dvl_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.905630] (-) TimerEvent: {}
+[2.005952] (-) TimerEvent: {}
+[2.106358] (-) TimerEvent: {}
+[2.206672] (-) TimerEvent: {}
+[2.273995] (dvl_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.307276] (-) TimerEvent: {}
+[2.407929] (-) TimerEvent: {}
+[2.508249] (-) TimerEvent: {}
+[2.608583] (-) TimerEvent: {}
+[2.708938] (-) TimerEvent: {}
+[2.798630] (dvl_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.809010] (-) TimerEvent: {}
+[2.909257] (-) TimerEvent: {}
+[2.999942] (dvl_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.009367] (-) TimerEvent: {}
+[3.025832] (dvl_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[3.027710] (dvl_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.056489] (dvl_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[3.056958] (dvl_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.057183] (dvl_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.057369] (dvl_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.084640] (dvl_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[3.109466] (-) TimerEvent: {}
+[3.199556] (dvl_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.209591] (-) TimerEvent: {}
+[3.261048] (dvl_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[3.274463] (dvl_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/auvnuc/Desktop/ros_ws/build/dvl_msgs\n'}
+[3.286292] (dvl_msgs) CommandEnded: {'returncode': 0}
+[3.286893] (dvl_msgs) JobProgress: {'identifier': 'dvl_msgs', 'progress': 'build'}
+[3.287321] (dvl_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs', '--', '-j4', '-l4'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.309713] (-) TimerEvent: {}
+[3.339799] (dvl_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.353773] (dvl_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.366249] (dvl_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_dvl_msgs\n'}
+[3.410896] (-) TimerEvent: {}
+[3.514887] (-) TimerEvent: {}
+[3.615356] (-) TimerEvent: {}
+[3.715804] (-) TimerEvent: {}
+[3.816270] (-) TimerEvent: {}
+[3.849455] (dvl_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[3.849742] (dvl_msgs) StdoutLine: {'line': b'creating dvl_msgs.egg-info\n'}
+[3.850123] (dvl_msgs) StdoutLine: {'line': b'writing dvl_msgs.egg-info/PKG-INFO\n'}
+[3.850458] (dvl_msgs) StdoutLine: {'line': b'writing dependency_links to dvl_msgs.egg-info/dependency_links.txt\n'}
+[3.850754] (dvl_msgs) StdoutLine: {'line': b'writing top-level names to dvl_msgs.egg-info/top_level.txt\n'}
+[3.851205] (dvl_msgs) StdoutLine: {'line': b"writing manifest file 'dvl_msgs.egg-info/SOURCES.txt'\n"}
+[3.855971] (dvl_msgs) StdoutLine: {'line': b"reading manifest file 'dvl_msgs.egg-info/SOURCES.txt'\n"}
+[3.856357] (dvl_msgs) StdoutLine: {'line': b"writing manifest file 'dvl_msgs.egg-info/SOURCES.txt'\n"}
+[3.890674] (dvl_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_dvl_msgs_egg\n'}
+[3.916366] (-) TimerEvent: {}
+[4.016675] (-) TimerEvent: {}
+[4.116976] (-) TimerEvent: {}
+[4.217329] (-) TimerEvent: {}
+[4.317782] (-) TimerEvent: {}
+[4.418143] (-) TimerEvent: {}
+[4.518473] (-) TimerEvent: {}
+[4.619055] (-) TimerEvent: {}
+[4.721280] (-) TimerEvent: {}
+[4.803180] (dvl_msgs) StdoutLine: {'line': b'[  2%] Built target dvl_msgs__cpp\n'}
+[4.818007] (dvl_msgs) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.818299] (dvl_msgs) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.818784] (dvl_msgs) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[4.821925] (-) TimerEvent: {}
+[4.830064] (dvl_msgs) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_c.dir/rosidl_generator_c/dvl_msgs/msg/detail/dvl__functions.c.o\x1b[0m\n'}
+[4.922031] (-) TimerEvent: {}
+[5.010926] (dvl_msgs) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_c.dir/rosidl_generator_c/dvl_msgs/msg/detail/dvl_beam__functions.c.o\x1b[0m\n'}
+[5.022135] (-) TimerEvent: {}
+[5.089449] (dvl_msgs) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_c.dir/rosidl_generator_c/dvl_msgs/msg/detail/dvldr__functions.c.o\x1b[0m\n'}
+[5.122239] (-) TimerEvent: {}
+[5.182009] (dvl_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_c.dir/rosidl_generator_c/dvl_msgs/msg/detail/command_response__functions.c.o\x1b[0m\n'}
+[5.222345] (-) TimerEvent: {}
+[5.261565] (dvl_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_c.dir/rosidl_generator_c/dvl_msgs/msg/detail/config_command__functions.c.o\x1b[0m\n'}
+[5.322450] (-) TimerEvent: {}
+[5.342186] (dvl_msgs) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_c.dir/rosidl_generator_c/dvl_msgs/msg/detail/config_status__functions.c.o\x1b[0m\n'}
+[5.422555] (-) TimerEvent: {}
+[5.428163] (dvl_msgs) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library libdvl_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[5.507350] (dvl_msgs) StdoutLine: {'line': b'[ 16%] Built target dvl_msgs__rosidl_generator_c\n'}
+[5.522686] (-) TimerEvent: {}
+[5.523089] (dvl_msgs) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[5.623161] (-) TimerEvent: {}
+[5.725443] (-) TimerEvent: {}
+[5.825884] (-) TimerEvent: {}
+[5.926937] (-) TimerEvent: {}
+[6.027848] (-) TimerEvent: {}
+[6.130991] (-) TimerEvent: {}
+[6.231361] (-) TimerEvent: {}
+[6.331694] (-) TimerEvent: {}
+[6.432072] (-) TimerEvent: {}
+[6.527636] (dvl_msgs) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dvl_msgs/msg/dvl__type_support.cpp.o\x1b[0m\n'}
+[6.532188] (-) TimerEvent: {}
+[6.537822] (dvl_msgs) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dvl_msgs/msg/detail/dvl__type_support.cpp.o\x1b[0m\n'}
+[6.632569] (-) TimerEvent: {}
+[6.711689] (dvl_msgs) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dvl_msgs/msg/detail/dds_fastrtps/dvl__type_support.cpp.o\x1b[0m\n'}
+[6.734464] (-) TimerEvent: {}
+[6.834875] (-) TimerEvent: {}
+[6.937893] (-) TimerEvent: {}
+[7.038421] (-) TimerEvent: {}
+[7.138946] (-) TimerEvent: {}
+[7.163404] (dvl_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dvl_msgs/msg/dvl_beam__type_support.cpp.o\x1b[0m\n'}
+[7.239136] (-) TimerEvent: {}
+[7.339918] (-) TimerEvent: {}
+[7.442973] (-) TimerEvent: {}
+[7.461467] (dvl_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dvl_msgs/msg/detail/dvl__type_support_c.cpp.o\x1b[0m\n'}
+[7.543097] (-) TimerEvent: {}
+[7.643664] (-) TimerEvent: {}
+[7.666633] (dvl_msgs) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dvl_msgs/msg/detail/dvl_beam__type_support.cpp.o\x1b[0m\n'}
+[7.737227] (dvl_msgs) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dvl_msgs/msg/dvldr__type_support.cpp.o\x1b[0m\n'}
+[7.743779] (-) TimerEvent: {}
+[7.844466] (-) TimerEvent: {}
+[7.889174] (dvl_msgs) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dvl_msgs/msg/detail/dds_fastrtps/dvl_beam__type_support.cpp.o\x1b[0m\n'}
+[7.944605] (-) TimerEvent: {}
+[8.047914] (-) TimerEvent: {}
+[8.148348] (-) TimerEvent: {}
+[8.207061] (dvl_msgs) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dvl_msgs/msg/detail/dvl_beam__type_support_c.cpp.o\x1b[0m\n'}
+[8.248536] (-) TimerEvent: {}
+[8.271311] (dvl_msgs) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dvl_msgs/msg/command_response__type_support.cpp.o\x1b[0m\n'}
+[8.348666] (-) TimerEvent: {}
+[8.449118] (-) TimerEvent: {}
+[8.465019] (dvl_msgs) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dvl_msgs/msg/detail/dvldr__type_support.cpp.o\x1b[0m\n'}
+[8.549263] (-) TimerEvent: {}
+[8.649677] (-) TimerEvent: {}
+[8.721062] (dvl_msgs) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dvl_msgs/msg/detail/dds_fastrtps/dvldr__type_support.cpp.o\x1b[0m\n'}
+[8.749789] (-) TimerEvent: {}
+[8.779537] (dvl_msgs) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dvl_msgs/msg/config_command__type_support.cpp.o\x1b[0m\n'}
+[8.852936] (-) TimerEvent: {}
+[8.933938] (dvl_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dvl_msgs/msg/detail/dvldr__type_support_c.cpp.o\x1b[0m\n'}
+[8.953087] (-) TimerEvent: {}
+[9.053524] (-) TimerEvent: {}
+[9.154036] (-) TimerEvent: {}
+[9.238982] (dvl_msgs) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dvl_msgs/msg/detail/command_response__type_support.cpp.o\x1b[0m\n'}
+[9.254158] (-) TimerEvent: {}
+[9.296490] (dvl_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dvl_msgs/msg/config_status__type_support.cpp.o\x1b[0m\n'}
+[9.355748] (-) TimerEvent: {}
+[9.457989] (-) TimerEvent: {}
+[9.513027] (dvl_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dvl_msgs/msg/detail/dds_fastrtps/command_response__type_support.cpp.o\x1b[0m\n'}
+[9.558119] (-) TimerEvent: {}
+[9.648987] (dvl_msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dvl_msgs/msg/detail/command_response__type_support_c.cpp.o\x1b[0m\n'}
+[9.658238] (-) TimerEvent: {}
+[9.759144] (-) TimerEvent: {}
+[9.840248] (dvl_msgs) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX shared library libdvl_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[9.859292] (-) TimerEvent: {}
+[9.930216] (dvl_msgs) StdoutLine: {'line': b'[ 45%] Built target dvl_msgs__rosidl_typesupport_cpp\n'}
+[9.956003] (dvl_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dvl_msgs/msg/detail/config_command__type_support.cpp.o\x1b[0m\n'}
+[9.961041] (-) TimerEvent: {}
+[10.034223] (dvl_msgs) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dvl_msgs/msg/detail/dds_fastrtps/config_command__type_support.cpp.o\x1b[0m\n'}
+[10.061144] (-) TimerEvent: {}
+[10.161592] (-) TimerEvent: {}
+[10.262077] (-) TimerEvent: {}
+[10.331153] (dvl_msgs) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dvl_msgs/msg/detail/config_command__type_support_c.cpp.o\x1b[0m\n'}
+[10.362203] (-) TimerEvent: {}
+[10.400943] (dvl_msgs) StdoutLine: {'line': b'[ 50%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[10.462312] (-) TimerEvent: {}
+[10.565768] (-) TimerEvent: {}
+[10.666163] (-) TimerEvent: {}
+[10.766581] (-) TimerEvent: {}
+[10.810486] (dvl_msgs) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dvl_msgs/msg/detail/config_status__type_support.cpp.o\x1b[0m\n'}
+[10.820968] (dvl_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dvl_msgs/msg/detail/dds_fastrtps/config_status__type_support.cpp.o\x1b[0m\n'}
+[10.866686] (-) TimerEvent: {}
+[10.967127] (-) TimerEvent: {}
+[11.005430] (dvl_msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dvl_msgs/msg/detail/config_status__type_support_c.cpp.o\x1b[0m\n'}
+[11.067932] (-) TimerEvent: {}
+[11.168368] (-) TimerEvent: {}
+[11.271222] (-) TimerEvent: {}
+[11.371647] (-) TimerEvent: {}
+[11.472103] (-) TimerEvent: {}
+[11.561910] (dvl_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX shared library libdvl_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[11.569676] (dvl_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX shared library libdvl_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[11.572215] (-) TimerEvent: {}
+[11.633760] (dvl_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking CXX shared library libdvl_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[11.672384] (-) TimerEvent: {}
+[11.759780] (dvl_msgs) StdoutLine: {'line': b'[ 59%] Built target dvl_msgs__rosidl_typesupport_introspection_cpp\n'}
+[11.767918] (dvl_msgs) StdoutLine: {'line': b'[ 59%] Built target dvl_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[11.772506] (-) TimerEvent: {}
+[11.779728] (dvl_msgs) StdoutLine: {'line': b'[ 60%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[11.832750] (dvl_msgs) StdoutLine: {'line': b'[ 60%] Built target dvl_msgs__rosidl_typesupport_fastrtps_c\n'}
+[11.872904] (-) TimerEvent: {}
+[11.973229] (-) TimerEvent: {}
+[12.043011] (dvl_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dvl_msgs/msg/detail/dvl_beam__type_support.c.o\x1b[0m\n'}
+[12.043348] (dvl_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dvl_msgs/msg/detail/dvldr__type_support.c.o\x1b[0m\n'}
+[12.043530] (dvl_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dvl_msgs/msg/detail/dvl__type_support.c.o\x1b[0m\n'}
+[12.073591] (-) TimerEvent: {}
+[12.109620] (dvl_msgs) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dvl_msgs/msg/detail/config_command__type_support.c.o\x1b[0m\n'}
+[12.114139] (dvl_msgs) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dvl_msgs/msg/detail/command_response__type_support.c.o\x1b[0m\n'}
+[12.127378] (dvl_msgs) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dvl_msgs/msg/detail/config_status__type_support.c.o\x1b[0m\n'}
+[12.173689] (-) TimerEvent: {}
+[12.184809] (dvl_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking C shared library libdvl_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[12.223420] (dvl_msgs) StdoutLine: {'line': b'[ 70%] Built target dvl_msgs__rosidl_typesupport_introspection_c\n'}
+[12.273800] (-) TimerEvent: {}
+[12.374104] (-) TimerEvent: {}
+[12.474402] (-) TimerEvent: {}
+[12.574708] (-) TimerEvent: {}
+[12.678188] (-) TimerEvent: {}
+[12.682052] (dvl_msgs) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dvl_msgs/msg/dvl_beam__type_support.cpp.o\x1b[0m\n'}
+[12.682576] (dvl_msgs) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dvl_msgs/msg/dvl__type_support.cpp.o\x1b[0m\n'}
+[12.682832] (dvl_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dvl_msgs/msg/command_response__type_support.cpp.o\x1b[0m\n'}
+[12.683860] (dvl_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dvl_msgs/msg/dvldr__type_support.cpp.o\x1b[0m\n'}
+[12.726714] (dvl_msgs) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dvl_msgs/msg/config_command__type_support.cpp.o\x1b[0m\n'}
+[12.730335] (dvl_msgs) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/dvl_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dvl_msgs/msg/config_status__type_support.cpp.o\x1b[0m\n'}
+[12.760500] (dvl_msgs) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX shared library libdvl_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[12.778290] (-) TimerEvent: {}
+[12.811939] (dvl_msgs) StdoutLine: {'line': b'[ 80%] Built target dvl_msgs__rosidl_typesupport_c\n'}
+[12.836353] (dvl_msgs) StdoutLine: {'line': b'[ 80%] Built target dvl_msgs\n'}
+[12.856122] (dvl_msgs) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[12.878387] (-) TimerEvent: {}
+[12.978676] (-) TimerEvent: {}
+[13.078991] (-) TimerEvent: {}
+[13.179270] (-) TimerEvent: {}
+[13.279546] (-) TimerEvent: {}
+[13.379839] (-) TimerEvent: {}
+[13.480158] (-) TimerEvent: {}
+[13.580461] (-) TimerEvent: {}
+[13.680748] (-) TimerEvent: {}
+[13.781079] (-) TimerEvent: {}
+[13.881430] (-) TimerEvent: {}
+[13.981735] (-) TimerEvent: {}
+[14.082067] (-) TimerEvent: {}
+[14.182383] (-) TimerEvent: {}
+[14.282698] (-) TimerEvent: {}
+[14.383150] (-) TimerEvent: {}
+[14.483924] (-) TimerEvent: {}
+[14.584677] (-) TimerEvent: {}
+[14.685554] (-) TimerEvent: {}
+[14.786413] (-) TimerEvent: {}
+[14.887234] (-) TimerEvent: {}
+[14.987838] (-) TimerEvent: {}
+[15.088166] (-) TimerEvent: {}
+[15.098868] (dvl_msgs) StdoutLine: {'line': b'[ 81%] Built target dvl_msgs__py\n'}
+[15.126523] (dvl_msgs) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_py.dir/rosidl_generator_py/dvl_msgs/msg/_dvl_s.c.o\x1b[0m\n'}
+[15.126811] (dvl_msgs) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_py.dir/rosidl_generator_py/dvl_msgs/msg/_dvldr_s.c.o\x1b[0m\n'}
+[15.127014] (dvl_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_py.dir/rosidl_generator_py/dvl_msgs/msg/_command_response_s.c.o\x1b[0m\n'}
+[15.131356] (dvl_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_py.dir/rosidl_generator_py/dvl_msgs/msg/_dvl_beam_s.c.o\x1b[0m\n'}
+[15.190897] (-) TimerEvent: {}
+[15.291285] (-) TimerEvent: {}
+[15.375043] (dvl_msgs) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_py.dir/rosidl_generator_py/dvl_msgs/msg/_config_command_s.c.o\x1b[0m\n'}
+[15.376536] (dvl_msgs) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_generator_py.dir/rosidl_generator_py/dvl_msgs/msg/_config_status_s.c.o\x1b[0m\n'}
+[15.391414] (-) TimerEvent: {}
+[15.491778] (-) TimerEvent: {}
+[15.506077] (dvl_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/dvl_msgs/libdvl_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[15.553981] (dvl_msgs) StdoutLine: {'line': b'[ 91%] Built target dvl_msgs__rosidl_generator_py\n'}
+[15.577082] (dvl_msgs) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[15.578125] (dvl_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[15.581454] (dvl_msgs) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/dvl_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[15.593012] (-) TimerEvent: {}
+[15.693389] (-) TimerEvent: {}
+[15.735253] (dvl_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/dvl_msgs/dvl_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[15.780704] (dvl_msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/dvl_msgs/dvl_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[15.782190] (dvl_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/dvl_msgs/dvl_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[15.787616] (dvl_msgs) StdoutLine: {'line': b'[100%] Built target dvl_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[15.793504] (-) TimerEvent: {}
+[15.833902] (dvl_msgs) StdoutLine: {'line': b'[100%] Built target dvl_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[15.837377] (dvl_msgs) StdoutLine: {'line': b'[100%] Built target dvl_msgs__rosidl_typesupport_c__pyext\n'}
+[15.849728] (dvl_msgs) CommandEnded: {'returncode': 0}
+[15.850414] (dvl_msgs) JobProgress: {'identifier': 'dvl_msgs', 'progress': 'install'}
+[15.850656] (dvl_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[15.859411] (dvl_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.859700] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/ament_index/resource_index/rosidl_interfaces/dvl_msgs\n'}
+[15.859880] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs\n'}
+[15.860034] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg\n'}
+[15.860180] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail\n'}
+[15.860316] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__functions.h\n'}
+[15.860444] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__type_support.h\n'}
+[15.860567] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__functions.c\n'}
+[15.860683] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__functions.h\n'}
+[15.860808] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__struct.h\n'}
+[15.860958] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__type_support.h\n'}
+[15.861087] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__functions.c\n'}
+[15.861209] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__struct.h\n'}
+[15.861327] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__functions.h\n'}
+[15.861446] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__functions.h\n'}
+[15.861555] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__functions.h\n'}
+[15.861667] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__functions.c\n'}
+[15.861780] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__struct.h\n'}
+[15.861925] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__type_support.h\n'}
+[15.862049] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__struct.h\n'}
+[15.862175] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__type_support.h\n'}
+[15.862295] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__functions.h\n'}
+[15.862422] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__type_support.h\n'}
+[15.862542] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__struct.h\n'}
+[15.862661] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__functions.c\n'}
+[15.862793] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__functions.c\n'}
+[15.862996] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__functions.c\n'}
+[15.863128] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__type_support.h\n'}
+[15.863251] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__struct.h\n'}
+[15.863374] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/command_response.h\n'}
+[15.863494] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/config_status.h\n'}
+[15.863613] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvl.h\n'}
+[15.863733] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvldr.h\n'}
+[15.863862] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[15.863992] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/config_command.h\n'}
+[15.864111] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvl_beam.h\n'}
+[15.864349] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/library_path.sh\n'}
+[15.864509] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/library_path.dsv\n'}
+[15.864721] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_generator_c.so\n'}
+[15.865218] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_generator_c.so" to ""\n'}
+[15.865432] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs\n'}
+[15.865552] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg\n'}
+[15.865643] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail\n'}
+[15.865759] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__rosidl_typesupport_fastrtps_c.h\n'}
+[15.865877] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__rosidl_typesupport_fastrtps_c.h\n'}
+[15.865986] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__rosidl_typesupport_fastrtps_c.h\n'}
+[15.866084] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__rosidl_typesupport_fastrtps_c.h\n'}
+[15.866168] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__rosidl_typesupport_fastrtps_c.h\n'}
+[15.866252] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__rosidl_typesupport_fastrtps_c.h\n'}
+[15.866377] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[15.866496] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[15.866776] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[15.866894] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs\n'}
+[15.867012] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg\n'}
+[15.867096] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvl_beam.hpp\n'}
+[15.867217] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail\n'}
+[15.867343] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__traits.hpp\n'}
+[15.867442] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__struct.hpp\n'}
+[15.867524] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__builder.hpp\n'}
+[15.867641] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__builder.hpp\n'}
+[15.867756] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__type_support.hpp\n'}
+[15.867882] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__builder.hpp\n'}
+[15.867992] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__builder.hpp\n'}
+[15.868111] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__struct.hpp\n'}
+[15.868226] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__type_support.hpp\n'}
+[15.868329] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__builder.hpp\n'}
+[15.868448] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__type_support.hpp\n'}
+[15.868553] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__type_support.hpp\n'}
+[15.868670] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__traits.hpp\n'}
+[15.868780] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__struct.hpp\n'}
+[15.868927] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__struct.hpp\n'}
+[15.869056] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__traits.hpp\n'}
+[15.869179] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__traits.hpp\n'}
+[15.869308] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__struct.hpp\n'}
+[15.869441] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__traits.hpp\n'}
+[15.869570] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__type_support.hpp\n'}
+[15.869690] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__type_support.hpp\n'}
+[15.869816] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__struct.hpp\n'}
+[15.869958] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__builder.hpp\n'}
+[15.870088] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__traits.hpp\n'}
+[15.870212] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvl.hpp\n'}
+[15.870332] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/command_response.hpp\n'}
+[15.870454] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/config_command.hpp\n'}
+[15.870573] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/dvldr.hpp\n'}
+[15.870695] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/config_status.hpp\n'}
+[15.870816] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[15.870986] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs\n'}
+[15.871115] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg\n'}
+[15.871234] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail\n'}
+[15.871314] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dds_fastrtps\n'}
+[15.871396] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.871518] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.871605] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.871735] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.871815] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.871927] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.872050] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[15.872168] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[15.872626] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[15.872781] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs\n'}
+[15.872897] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg\n'}
+[15.872984] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail\n'}
+[15.873066] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__rosidl_typesupport_introspection_c.h\n'}
+[15.873187] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__type_support.c\n'}
+[15.873291] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__rosidl_typesupport_introspection_c.h\n'}
+[15.873406] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__rosidl_typesupport_introspection_c.h\n'}
+[15.873488] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__type_support.c\n'}
+[15.873603] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__rosidl_typesupport_introspection_c.h\n'}
+[15.873720] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__type_support.c\n'}
+[15.873841] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__type_support.c\n'}
+[15.873949] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__type_support.c\n'}
+[15.874061] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__type_support.c\n'}
+[15.874188] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__rosidl_typesupport_introspection_c.h\n'}
+[15.874315] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__rosidl_typesupport_introspection_c.h\n'}
+[15.874434] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[15.874619] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_introspection_c.so\n'}
+[15.875061] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[15.875250] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_c.so\n'}
+[15.875585] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_c.so" to ""\n'}
+[15.875795] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs\n'}
+[15.875958] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg\n'}
+[15.876105] (dvl_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail\n'}
+[15.876248] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__type_support.cpp\n'}
+[15.876373] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.876538] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__type_support.cpp\n'}
+[15.876685] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__type_support.cpp\n'}
+[15.876841] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__type_support.cpp\n'}
+[15.877002] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvldr__type_support.cpp\n'}
+[15.877128] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.877268] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/command_response__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.877412] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.877555] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.877707] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/dvl_beam__type_support.cpp\n'}
+[15.877890] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/include/dvl_msgs/dvl_msgs/msg/detail/config_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.878127] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[15.878625] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[15.878798] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_cpp.so\n'}
+[15.879173] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[15.879353] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/pythonpath.sh\n'}
+[15.879501] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/pythonpath.dsv\n'}
+[15.879678] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info\n'}
+[15.879932] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[15.880302] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[15.880427] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[15.880534] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[15.880687] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs\n'}
+[15.880808] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[15.880960] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg\n'}
+[15.881086] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_command_response_s.c\n'}
+[15.881217] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvldr_s.c\n'}
+[15.881352] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl_s.c\n'}
+[15.881489] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/__init__.py\n'}
+[15.881616] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl_beam.py\n'}
+[15.881745] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl_beam_s.c\n'}
+[15.881889] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_command.py\n'}
+[15.882020] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl.py\n'}
+[15.882151] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvldr.py\n'}
+[15.882281] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_status.py\n'}
+[15.882415] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_command_response.py\n'}
+[15.882542] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_status_s.c\n'}
+[15.882674] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_command_s.c\n'}
+[15.882799] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/libdvl_msgs__rosidl_generator_py.so\n'}
+[15.882979] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[15.883124] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.883274] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.883418] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.883562] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/__init__.py\n'}
+[15.883674] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/_dvl_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[15.893597] (-) TimerEvent: {}
+[15.932496] (dvl_msgs) StdoutLine: {'line': b"Listing '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs'...\n"}
+[15.932899] (dvl_msgs) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/__init__.py'...\n"}
+[15.933160] (dvl_msgs) StdoutLine: {'line': b"Listing '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg'...\n"}
+[15.933362] (dvl_msgs) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/__init__.py'...\n"}
+[15.933546] (dvl_msgs) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_command_response.py'...\n"}
+[15.933713] (dvl_msgs) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_command.py'...\n"}
+[15.933900] (dvl_msgs) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_config_status.py'...\n"}
+[15.934069] (dvl_msgs) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl.py'...\n"}
+[15.934208] (dvl_msgs) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvl_beam.py'...\n"}
+[15.934353] (dvl_msgs) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/msg/_dvldr.py'...\n"}
+[15.942616] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.943174] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[15.943479] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.943850] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[15.944163] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.944634] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages/dvl_msgs/dvl_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[15.944822] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_generator_py.so\n'}
+[15.945175] (dvl_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/libdvl_msgs__rosidl_generator_py.so" to ""\n'}
+[15.945419] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVL.idl\n'}
+[15.945645] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVLBeam.idl\n'}
+[15.945904] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVLDR.idl\n'}
+[15.946143] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/CommandResponse.idl\n'}
+[15.946347] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/ConfigCommand.idl\n'}
+[15.946552] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/ConfigStatus.idl\n'}
+[15.946747] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVL.msg\n'}
+[15.947205] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVLBeam.msg\n'}
+[15.947385] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/DVLDR.msg\n'}
+[15.947607] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/CommandResponse.msg\n'}
+[15.947746] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/ConfigCommand.msg\n'}
+[15.947936] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/msg/ConfigStatus.msg\n'}
+[15.948104] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/ament_index/resource_index/package_run_dependencies/dvl_msgs\n'}
+[15.948307] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/ament_index/resource_index/parent_prefix_path/dvl_msgs\n'}
+[15.948483] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/ament_prefix_path.sh\n'}
+[15.948648] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/ament_prefix_path.dsv\n'}
+[15.948790] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/path.sh\n'}
+[15.948948] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/environment/path.dsv\n'}
+[15.949099] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/local_setup.bash\n'}
+[15.949241] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/local_setup.sh\n'}
+[15.949383] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/local_setup.zsh\n'}
+[15.949533] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/local_setup.dsv\n'}
+[15.949667] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.dsv\n'}
+[15.949987] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/ament_index/resource_index/packages/dvl_msgs\n'}
+[15.950195] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_cExport.cmake\n'}
+[15.950362] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[15.951229] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[15.951384] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[15.951555] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_cppExport.cmake\n'}
+[15.951686] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[15.951811] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[15.952009] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[15.952209] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[15.952344] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_cExport.cmake\n'}
+[15.952478] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[15.952563] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[15.952735] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[15.952879] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[15.953020] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[15.953262] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_pyExport.cmake\n'}
+[15.953923] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/export_dvl_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[15.954063] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[15.954178] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[15.954293] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[15.954399] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[15.954587] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[15.954711] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[15.954821] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[15.955020] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgsConfig.cmake\n'}
+[15.955139] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake/dvl_msgsConfig-version.cmake\n'}
+[15.955246] (dvl_msgs) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.xml\n'}
+[15.958031] (dvl_msgs) CommandEnded: {'returncode': 0}
+[15.980741] (dvl_msgs) JobEnded: {'identifier': 'dvl_msgs', 'rc': 0}
+[15.982286] (dvl_a50) JobStarted: {'identifier': 'dvl_a50'}
+[15.990148] (dvl_a50) JobProgress: {'identifier': 'dvl_a50', 'progress': 'cmake'}
+[15.990875] (dvl_a50) Command: {'cmd': ['/usr/bin/cmake', '/home/auvnuc/Desktop/ros_ws/src/dvl-a50', '-DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/dvl_a50'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/dvl_a50', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/dvl_a50'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble')]), 'shell': False}
+[15.993851] (-) TimerEvent: {}
+[16.071926] (dvl_a50) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[16.095900] (-) TimerEvent: {}
+[16.137975] (dvl_a50) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[16.148009] (dvl_a50) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[16.196039] (-) TimerEvent: {}
+[16.233520] (dvl_a50) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[16.244873] (dvl_a50) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[16.245812] (dvl_a50) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[16.246343] (dvl_a50) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[16.251806] (dvl_a50) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[16.296202] (-) TimerEvent: {}
+[16.345538] (dvl_a50) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[16.353676] (dvl_a50) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[16.354061] (dvl_a50) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[16.354674] (dvl_a50) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[16.357194] (dvl_a50) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[16.396287] (-) TimerEvent: {}
+[16.496603] (-) TimerEvent: {}
+[16.534081] (dvl_a50) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[16.596738] (-) TimerEvent: {}
+[16.636295] (dvl_a50) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[16.689951] (dvl_a50) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[16.694405] (dvl_a50) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[16.696819] (-) TimerEvent: {}
+[16.702242] (dvl_a50) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[16.713995] (dvl_a50) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[16.730105] (dvl_a50) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[16.773284] (dvl_a50) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[16.775663] (dvl_a50) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[16.796931] (-) TimerEvent: {}
+[16.856122] (dvl_a50) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[16.882219] (dvl_a50) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[16.897044] (-) TimerEvent: {}
+[16.920177] (dvl_a50) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[16.928386] (dvl_a50) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[16.997952] (-) TimerEvent: {}
+[17.011812] (dvl_a50) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[17.012372] (dvl_a50) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[17.088028] (dvl_a50) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[17.089789] (dvl_a50) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[17.098059] (-) TimerEvent: {}
+[17.147741] (dvl_a50) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[17.186991] (dvl_a50) StdoutLine: {'line': b'-- Found dvl_msgs: 1.0.0 (/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/cmake)\n'}
+[17.198156] (-) TimerEvent: {}
+[17.206549] (dvl_a50) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[17.247037] (dvl_a50) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 16.0.14 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)\n'}
+[17.298285] (-) TimerEvent: {}
+[17.398622] (-) TimerEvent: {}
+[17.450319] (dvl_a50) StdoutLine: {'line': b'-- Configuring done\n'}
+[17.466872] (dvl_a50) StdoutLine: {'line': b'-- Generating done\n'}
+[17.475307] (dvl_a50) StdoutLine: {'line': b'-- Build files have been written to: /home/auvnuc/Desktop/ros_ws/build/dvl_a50\n'}
+[17.486581] (dvl_a50) CommandEnded: {'returncode': 0}
+[17.487273] (dvl_a50) JobProgress: {'identifier': 'dvl_a50', 'progress': 'build'}
+[17.487764] (dvl_a50) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/auvnuc/Desktop/ros_ws/build/dvl_a50', '--', '-j4', '-l4'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/dvl_a50', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/dvl_a50'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble')]), 'shell': False}
+[17.498737] (-) TimerEvent: {}
+[17.552501] (dvl_a50) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/dvl_a50_sensor.dir/src/dvl-sensor.cpp.o\x1b[0m\n'}
+[17.556754] (dvl_a50) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/dvl_a50_component.dir/src/lifecycle_dvl_component.cpp.o\x1b[0m\n'}
+[17.566886] (dvl_a50) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_copy_scripts\n'}
+[17.598876] (-) TimerEvent: {}
+[17.707884] (-) TimerEvent: {}
+[17.808236] (-) TimerEvent: {}
+[17.908549] (-) TimerEvent: {}
+[17.949385] (dvl_a50) StdoutLine: {'line': b'running egg_info\n'}
+[17.950314] (dvl_a50) StdoutLine: {'line': b'creating scripts.egg-info\n'}
+[17.950644] (dvl_a50) StdoutLine: {'line': b'writing scripts.egg-info/PKG-INFO\n'}
+[17.950961] (dvl_a50) StdoutLine: {'line': b'writing dependency_links to scripts.egg-info/dependency_links.txt\n'}
+[17.951239] (dvl_a50) StdoutLine: {'line': b'writing top-level names to scripts.egg-info/top_level.txt\n'}
+[17.952034] (dvl_a50) StdoutLine: {'line': b"writing manifest file 'scripts.egg-info/SOURCES.txt'\n"}
+[17.954028] (dvl_a50) StdoutLine: {'line': b"reading manifest file 'scripts.egg-info/SOURCES.txt'\n"}
+[17.954690] (dvl_a50) StdoutLine: {'line': b"writing manifest file 'scripts.egg-info/SOURCES.txt'\n"}
+[17.991816] (dvl_a50) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_build_scripts_egg\n'}
+[18.008663] (-) TimerEvent: {}
+[18.109108] (-) TimerEvent: {}
+[18.209481] (-) TimerEvent: {}
+[18.309912] (-) TimerEvent: {}
+[18.410341] (-) TimerEvent: {}
+[18.510801] (-) TimerEvent: {}
+[18.611217] (-) TimerEvent: {}
+[18.711676] (-) TimerEvent: {}
+[18.812096] (-) TimerEvent: {}
+[18.912567] (-) TimerEvent: {}
+[19.013177] (-) TimerEvent: {}
+[19.113626] (-) TimerEvent: {}
+[19.214040] (-) TimerEvent: {}
+[19.314446] (-) TimerEvent: {}
+[19.414900] (-) TimerEvent: {}
+[19.515325] (-) TimerEvent: {}
+[19.615814] (-) TimerEvent: {}
+[19.716245] (-) TimerEvent: {}
+[19.816659] (-) TimerEvent: {}
+[19.917087] (-) TimerEvent: {}
+[20.017510] (-) TimerEvent: {}
+[20.117915] (-) TimerEvent: {}
+[20.218344] (-) TimerEvent: {}
+[20.318889] (-) TimerEvent: {}
+[20.419259] (-) TimerEvent: {}
+[20.519658] (-) TimerEvent: {}
+[20.620047] (-) TimerEvent: {}
+[20.720401] (-) TimerEvent: {}
+[20.820797] (-) TimerEvent: {}
+[20.921252] (-) TimerEvent: {}
+[21.021621] (-) TimerEvent: {}
+[21.122003] (-) TimerEvent: {}
+[21.222358] (-) TimerEvent: {}
+[21.322728] (-) TimerEvent: {}
+[21.423140] (-) TimerEvent: {}
+[21.523557] (-) TimerEvent: {}
+[21.623933] (-) TimerEvent: {}
+[21.724348] (-) TimerEvent: {}
+[21.824716] (-) TimerEvent: {}
+[21.925107] (-) TimerEvent: {}
+[22.025471] (-) TimerEvent: {}
+[22.125866] (-) TimerEvent: {}
+[22.226285] (-) TimerEvent: {}
+[22.326707] (-) TimerEvent: {}
+[22.427084] (-) TimerEvent: {}
+[22.527456] (-) TimerEvent: {}
+[22.627850] (-) TimerEvent: {}
+[22.728224] (-) TimerEvent: {}
+[22.828574] (-) TimerEvent: {}
+[22.928927] (-) TimerEvent: {}
+[23.029320] (-) TimerEvent: {}
+[23.129776] (-) TimerEvent: {}
+[23.230173] (-) TimerEvent: {}
+[23.330599] (-) TimerEvent: {}
+[23.431056] (-) TimerEvent: {}
+[23.531937] (-) TimerEvent: {}
+[23.632341] (-) TimerEvent: {}
+[23.732712] (-) TimerEvent: {}
+[23.833169] (-) TimerEvent: {}
+[23.933513] (-) TimerEvent: {}
+[24.033888] (-) TimerEvent: {}
+[24.134281] (-) TimerEvent: {}
+[24.234650] (-) TimerEvent: {}
+[24.335016] (-) TimerEvent: {}
+[24.435389] (-) TimerEvent: {}
+[24.535810] (-) TimerEvent: {}
+[24.636197] (-) TimerEvent: {}
+[24.736549] (-) TimerEvent: {}
+[24.836908] (-) TimerEvent: {}
+[24.937271] (-) TimerEvent: {}
+[25.037647] (-) TimerEvent: {}
+[25.138044] (-) TimerEvent: {}
+[25.238471] (-) TimerEvent: {}
+[25.338924] (-) TimerEvent: {}
+[25.439440] (-) TimerEvent: {}
+[25.539864] (-) TimerEvent: {}
+[25.640301] (-) TimerEvent: {}
+[25.711687] (dvl_a50) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libdvl_a50_component.so\x1b[0m\n'}
+[25.740440] (-) TimerEvent: {}
+[25.840925] (-) TimerEvent: {}
+[25.941441] (-) TimerEvent: {}
+[26.041922] (-) TimerEvent: {}
+[26.142372] (-) TimerEvent: {}
+[26.189401] (dvl_a50) StdoutLine: {'line': b'[ 75%] Built target dvl_a50_component\n'}
+[26.242464] (-) TimerEvent: {}
+[26.342788] (-) TimerEvent: {}
+[26.443145] (-) TimerEvent: {}
+[26.543459] (-) TimerEvent: {}
+[26.643784] (-) TimerEvent: {}
+[26.744114] (-) TimerEvent: {}
+[26.844465] (-) TimerEvent: {}
+[26.944772] (-) TimerEvent: {}
+[27.045126] (-) TimerEvent: {}
+[27.145436] (-) TimerEvent: {}
+[27.245754] (-) TimerEvent: {}
+[27.346092] (-) TimerEvent: {}
+[27.446412] (-) TimerEvent: {}
+[27.546719] (-) TimerEvent: {}
+[27.647003] (-) TimerEvent: {}
+[27.747284] (-) TimerEvent: {}
+[27.847576] (-) TimerEvent: {}
+[27.947878] (-) TimerEvent: {}
+[28.048169] (-) TimerEvent: {}
+[28.148448] (-) TimerEvent: {}
+[28.248731] (-) TimerEvent: {}
+[28.349002] (-) TimerEvent: {}
+[28.449289] (-) TimerEvent: {}
+[28.549600] (-) TimerEvent: {}
+[28.649884] (-) TimerEvent: {}
+[28.750212] (-) TimerEvent: {}
+[28.850534] (-) TimerEvent: {}
+[28.950852] (-) TimerEvent: {}
+[29.051174] (-) TimerEvent: {}
+[29.151496] (-) TimerEvent: {}
+[29.251817] (-) TimerEvent: {}
+[29.352162] (-) TimerEvent: {}
+[29.452479] (-) TimerEvent: {}
+[29.552811] (-) TimerEvent: {}
+[29.653162] (-) TimerEvent: {}
+[29.753493] (-) TimerEvent: {}
+[29.853844] (-) TimerEvent: {}
+[29.954198] (-) TimerEvent: {}
+[30.054528] (-) TimerEvent: {}
+[30.154873] (-) TimerEvent: {}
+[30.255202] (-) TimerEvent: {}
+[30.355545] (-) TimerEvent: {}
+[30.455886] (-) TimerEvent: {}
+[30.556217] (-) TimerEvent: {}
+[30.656533] (-) TimerEvent: {}
+[30.756879] (-) TimerEvent: {}
+[30.857215] (-) TimerEvent: {}
+[30.957543] (-) TimerEvent: {}
+[31.057900] (-) TimerEvent: {}
+[31.158303] (-) TimerEvent: {}
+[31.258682] (-) TimerEvent: {}
+[31.359038] (-) TimerEvent: {}
+[31.459363] (-) TimerEvent: {}
+[31.559717] (-) TimerEvent: {}
+[31.660114] (-) TimerEvent: {}
+[31.760583] (-) TimerEvent: {}
+[31.814883] (dvl_a50) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable dvl_a50_sensor\x1b[0m\n'}
+[31.860708] (-) TimerEvent: {}
+[31.961152] (-) TimerEvent: {}
+[32.061668] (-) TimerEvent: {}
+[32.162231] (-) TimerEvent: {}
+[32.262706] (-) TimerEvent: {}
+[32.363079] (-) TimerEvent: {}
+[32.463425] (-) TimerEvent: {}
+[32.529735] (dvl_a50) StdoutLine: {'line': b'[100%] Built target dvl_a50_sensor\n'}
+[32.540349] (dvl_a50) CommandEnded: {'returncode': 0}
+[32.541225] (dvl_a50) JobProgress: {'identifier': 'dvl_a50', 'progress': 'install'}
+[32.541701] (dvl_a50) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/auvnuc/Desktop/ros_ws/build/dvl_a50'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/dvl_a50', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1500'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/auvnuc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1476,unix/auvnuc-desktop:/tmp/.ICE-unix/1476'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/58f2924b_6655_4541_84fa_918a8bb164c7'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.3GUGB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.116'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/dvl_a50'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble')]), 'shell': False}
+[32.551468] (dvl_a50) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[32.552242] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/pythonpath.sh\n'}
+[32.552439] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/pythonpath.dsv\n'}
+[32.552692] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info\n'}
+[32.552797] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[32.553120] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[32.553346] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[32.553520] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[32.553672] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts\n'}
+[32.553836] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/__init__.py\n'}
+[32.553992] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/dvl_a50.py\n'}
+[32.563533] (-) TimerEvent: {}
+[32.597551] (dvl_a50) StdoutLine: {'line': b"Listing '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts'...\n"}
+[32.597952] (dvl_a50) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/__init__.py'...\n"}
+[32.598172] (dvl_a50) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/local/lib/python3.10/dist-packages/scripts/dvl_a50.py'...\n"}
+[32.605834] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/libdvl_a50_component.so\n'}
+[32.610200] (dvl_a50) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/libdvl_a50_component.so" to ""\n'}
+[32.610587] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50_sensor\n'}
+[32.615485] (dvl_a50) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50_sensor" to ""\n'}
+[32.615806] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/dvl_a50/dvl_a50.py\n'}
+[32.616028] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch\n'}
+[32.616148] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch/dvl_composition.launch.py\n'}
+[32.616265] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/launch/dvl_a50.launch.py\n'}
+[32.616362] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/package_run_dependencies/dvl_a50\n'}
+[32.616520] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/parent_prefix_path/dvl_a50\n'}
+[32.616622] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/ament_prefix_path.sh\n'}
+[32.616723] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/ament_prefix_path.dsv\n'}
+[32.618378] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/path.sh\n'}
+[32.618619] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/environment/path.dsv\n'}
+[32.618868] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.bash\n'}
+[32.619043] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.sh\n'}
+[32.619197] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.zsh\n'}
+[32.619363] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/local_setup.dsv\n'}
+[32.619465] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.dsv\n'}
+[32.619538] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/packages/dvl_a50\n'}
+[32.619610] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/ament_index/resource_index/rclcpp_components/dvl_a50\n'}
+[32.619679] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/cmake/dvl_a50Config.cmake\n'}
+[32.619748] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/cmake/dvl_a50Config-version.cmake\n'}
+[32.619816] (dvl_a50) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.xml\n'}
+[32.621935] (dvl_a50) CommandEnded: {'returncode': 0}
+[32.646484] (dvl_a50) JobEnded: {'identifier': 'dvl_a50', 'rc': 0}
+[32.647458] (-) EventReactorShutdown: {}

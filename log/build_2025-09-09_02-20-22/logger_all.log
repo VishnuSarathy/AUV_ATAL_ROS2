@@ -1,0 +1,755 @@
+[0.191s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.191s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7c1cb8761c60>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c1cb88df160>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c1cb88df160>>, mixin_verb=('build',))
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.405s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/auvnuc/Desktop/ros_ws'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extensions ['ignore', 'ignore_ament_install']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extension 'ignore'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extension 'ignore_ament_install'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extensions ['colcon_pkg']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extension 'colcon_pkg'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extensions ['colcon_meta']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extension 'colcon_meta'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extension 'ros'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extensions ['cmake', 'python']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extension 'cmake'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extension 'python'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extensions ['python_setup_py']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble) by extension 'python_setup_py'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extension 'ignore'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extension 'ignore_ament_install'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extensions ['colcon_pkg']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extension 'colcon_pkg'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extensions ['colcon_meta']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extension 'colcon_meta'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extensions ['ros']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/plankton_utils) by extension 'ros'
+[0.429s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Plankton-ROS2-Humble/plankton_utils' with type 'ros.ament_cmake' and name 'plankton_utils'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extensions ['ignore', 'ignore_ament_install']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extension 'ignore'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extension 'ignore_ament_install'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extensions ['colcon_pkg']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extension 'colcon_pkg'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extensions ['colcon_meta']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extension 'colcon_meta'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extensions ['ros']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_assistants) by extension 'ros'
+[0.431s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Plankton-ROS2-Humble/uuv_assistants' with type 'ros.ament_cmake' and name 'uuv_assistants'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extensions ['ignore', 'ignore_ament_install']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extension 'ignore'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extension 'ignore_ament_install'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extensions ['colcon_pkg']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extension 'colcon_pkg'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extensions ['colcon_meta']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extension 'colcon_meta'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extensions ['ros']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extension 'ros'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extensions ['cmake', 'python']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extension 'cmake'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extension 'python'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extensions ['python_setup_py']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control) by extension 'python_setup_py'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extensions ['ignore', 'ignore_ament_install']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extension 'ignore'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extension 'ignore_ament_install'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extensions ['colcon_pkg']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extension 'colcon_pkg'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extensions ['colcon_meta']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extension 'colcon_meta'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extensions ['ros']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator) by extension 'ros'
+[0.434s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator' with type 'ros.ament_cmake' and name 'uuv_auv_control_allocator'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extensions ['ignore', 'ignore_ament_install']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extension 'ignore'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extension 'ignore_ament_install'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extensions ['colcon_pkg']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extension 'colcon_pkg'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extensions ['colcon_meta']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extension 'colcon_meta'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extensions ['ros']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids) by extension 'ros'
+[0.436s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids' with type 'ros.ament_cmake' and name 'uuv_control_cascaded_pid'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extension 'ignore'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extension 'ignore_ament_install'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extensions ['colcon_pkg']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extension 'colcon_pkg'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extensions ['colcon_meta']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extension 'colcon_meta'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extensions ['ros']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs) by extension 'ros'
+[0.438s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs' with type 'ros.ament_cmake' and name 'uuv_control_msgs'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extension 'ignore_ament_install'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extensions ['colcon_pkg']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extension 'colcon_pkg'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extensions ['colcon_meta']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extension 'colcon_meta'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extensions ['ros']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils) by extension 'ros'
+[0.440s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils' with type 'ros.ament_cmake' and name 'uuv_control_utils'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extensions ['ignore', 'ignore_ament_install']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extension 'ignore'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extension 'ignore_ament_install'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extensions ['colcon_pkg']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extension 'colcon_pkg'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extensions ['colcon_meta']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extension 'colcon_meta'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extensions ['ros']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager) by extension 'ros'
+[0.442s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager' with type 'ros.ament_cmake' and name 'uuv_thruster_manager'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extensions ['ignore', 'ignore_ament_install']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extension 'ignore'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extension 'ignore_ament_install'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extensions ['colcon_pkg']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extension 'colcon_pkg'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extensions ['colcon_meta']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extension 'colcon_meta'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extensions ['ros']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control) by extension 'ros'
+[0.444s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control' with type 'ros.ament_cmake' and name 'uuv_trajectory_control'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extensions ['ignore', 'ignore_ament_install']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extension 'ignore'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extension 'ignore_ament_install'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extensions ['colcon_pkg']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extension 'colcon_pkg'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extensions ['colcon_meta']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extension 'colcon_meta'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extensions ['ros']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl-a50) by extension 'ros'
+[0.445s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dvl-a50' with type 'ros.ament_cmake' and name 'dvl_a50'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extension 'ignore'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extension 'ignore_ament_install'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extensions ['colcon_pkg']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extension 'colcon_pkg'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extensions ['colcon_meta']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extension 'colcon_meta'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extensions ['ros']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/dvl_msgs) by extension 'ros'
+[0.447s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dvl_msgs' with type 'ros.ament_cmake' and name 'dvl_msgs'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extensions ['ignore', 'ignore_ament_install']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extension 'ignore'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extension 'ignore_ament_install'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extensions ['colcon_pkg']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extension 'colcon_pkg'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extensions ['colcon_meta']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extension 'colcon_meta'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extensions ['ros']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/ntrip) by extension 'ros'
+[0.449s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ntrip' with type 'ros.ament_cmake' and name 'ntrip'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extension 'ignore'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extension 'ignore_ament_install'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extensions ['colcon_pkg']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extension 'colcon_pkg'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extensions ['ros']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mti_ros2_driver) by extension 'ros'
+[0.452s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xsens_mti_ros2_driver' with type 'ros.ament_cmake' and name 'xsens_mti_ros2_driver'
+[0.453s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.453s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.453s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.453s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.453s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.497s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.497s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.501s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 274 installed packages in /opt/ros/humble
+[0.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'cmake_args' from command line to 'None'
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'cmake_target' from command line to 'None'
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.549s] Level 5:colcon.colcon_core.verb:set package 'dvl_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.549s] DEBUG:colcon.colcon_core.verb:Building package 'dvl_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/dvl_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'cmake_args' from command line to 'None'
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'cmake_target' from command line to 'None'
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'cmake_clean_cache' from command line to 'False'
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'cmake_clean_first' from command line to 'False'
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'cmake_force_configure' from command line to 'False'
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'ament_cmake_args' from command line to 'None'
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'catkin_cmake_args' from command line to 'None'
+[0.550s] Level 5:colcon.colcon_core.verb:set package 'ntrip' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.550s] DEBUG:colcon.colcon_core.verb:Building package 'ntrip' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/ntrip', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/ntrip', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/ntrip', 'symlink_install': False, 'test_result_base': None}
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'cmake_args' from command line to 'None'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'cmake_target' from command line to 'None'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'cmake_clean_cache' from command line to 'False'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'cmake_clean_first' from command line to 'False'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'cmake_force_configure' from command line to 'False'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'ament_cmake_args' from command line to 'None'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'catkin_cmake_args' from command line to 'None'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'plankton_utils' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.551s] DEBUG:colcon.colcon_core.verb:Building package 'plankton_utils' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/plankton_utils', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/plankton_utils', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/plankton_utils', 'symlink_install': False, 'test_result_base': None}
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'cmake_args' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'cmake_target' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.552s] DEBUG:colcon.colcon_core.verb:Building package 'uuv_control_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'cmake_args' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'cmake_target' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'xsens_mti_ros2_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.553s] DEBUG:colcon.colcon_core.verb:Building package 'xsens_mti_ros2_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver', 'symlink_install': False, 'test_result_base': None}
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'cmake_args' from command line to 'None'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'cmake_target' from command line to 'None'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'cmake_clean_cache' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'cmake_clean_first' from command line to 'False'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'cmake_force_configure' from command line to 'False'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'ament_cmake_args' from command line to 'None'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'catkin_cmake_args' from command line to 'None'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'dvl_a50' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.554s] DEBUG:colcon.colcon_core.verb:Building package 'dvl_a50' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/dvl_a50', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/dvl_a50', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/dvl-a50', 'symlink_install': False, 'test_result_base': None}
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'cmake_args' from command line to 'None'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'cmake_target' from command line to 'None'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'cmake_clean_cache' from command line to 'False'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'cmake_clean_first' from command line to 'False'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'cmake_force_configure' from command line to 'False'
+[0.554s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'ament_cmake_args' from command line to 'None'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'catkin_cmake_args' from command line to 'None'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_assistants' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.555s] DEBUG:colcon.colcon_core.verb:Building package 'uuv_assistants' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants', 'symlink_install': False, 'test_result_base': None}
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'cmake_args' from command line to 'None'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'cmake_target' from command line to 'None'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'cmake_clean_first' from command line to 'False'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'cmake_force_configure' from command line to 'False'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'ament_cmake_args' from command line to 'None'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.555s] Level 5:colcon.colcon_core.verb:set package 'uuv_auv_control_allocator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.556s] DEBUG:colcon.colcon_core.verb:Building package 'uuv_auv_control_allocator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator', 'symlink_install': False, 'test_result_base': None}
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'cmake_args' from command line to 'None'
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'cmake_target' from command line to 'None'
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'cmake_clean_cache' from command line to 'False'
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'cmake_clean_first' from command line to 'False'
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'cmake_force_configure' from command line to 'False'
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'ament_cmake_args' from command line to 'None'
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'catkin_cmake_args' from command line to 'None'
+[0.556s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_cascaded_pid' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.556s] DEBUG:colcon.colcon_core.verb:Building package 'uuv_control_cascaded_pid' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids', 'symlink_install': False, 'test_result_base': None}
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'cmake_args' from command line to 'None'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'cmake_target' from command line to 'None'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'cmake_clean_cache' from command line to 'False'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'cmake_clean_first' from command line to 'False'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'cmake_force_configure' from command line to 'False'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'ament_cmake_args' from command line to 'None'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'catkin_cmake_args' from command line to 'None'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'uuv_thruster_manager' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.557s] DEBUG:colcon.colcon_core.verb:Building package 'uuv_thruster_manager' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/uuv_thruster_manager', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager', 'symlink_install': False, 'test_result_base': None}
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'cmake_target' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'uuv_trajectory_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.558s] DEBUG:colcon.colcon_core.verb:Building package 'uuv_trajectory_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/uuv_trajectory_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_trajectory_control', 'symlink_install': False, 'test_result_base': None}
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'cmake_args' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'cmake_target' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'cmake_clean_cache' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'cmake_clean_first' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'cmake_force_configure' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'ament_cmake_args' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'catkin_cmake_args' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'uuv_control_utils' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.559s] DEBUG:colcon.colcon_core.verb:Building package 'uuv_control_utils' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/auvnuc/Desktop/ros_ws/build/uuv_control_utils', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils', 'merge_install': False, 'path': '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_utils', 'symlink_install': False, 'test_result_base': None}
+[0.559s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.560s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.561s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/plankton_utils' with build type 'ament_cmake'
+[0.561s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/plankton_utils'
+[0.566s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.566s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.566s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.569s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs' with build type 'ament_cmake'
+[0.570s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_msgs'
+[0.570s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.570s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.573s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/dvl_msgs' with build type 'ament_cmake'
+[0.574s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/dvl_msgs'
+[0.574s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.574s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.579s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/ntrip' with build type 'ament_cmake'
+[0.579s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/ntrip'
+[0.579s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.580s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.587s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/plankton_utils -- -j4 -l4
+[0.599s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs -- -j4 -l4
+[0.605s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_msgs -- -j4 -l4
+[0.613s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/ntrip': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/ntrip -- -j4 -l4
+[1.090s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/ntrip' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/ntrip -- -j4 -l4
+[1.133s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/ntrip': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/ntrip
+[1.203s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ntrip)
+[1.212s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/ntrip' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/ntrip
+[1.227s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip' for CMake module files
+[1.228s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip' for CMake config files
+[1.229s] Level 1:colcon.colcon_core.shell:create_environment_hook('ntrip', 'cmake_prefix_path')
+[1.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/hook/cmake_prefix_path.ps1'
+[1.235s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/hook/cmake_prefix_path.dsv'
+[1.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/hook/cmake_prefix_path.sh'
+[1.248s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/lib'
+[1.249s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/bin'
+[1.249s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/lib/pkgconfig/ntrip.pc'
+[1.250s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/lib/python3.10/site-packages'
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/bin'
+[1.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.ps1'
+[1.262s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.dsv'
+[1.265s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.sh'
+[1.281s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.bash'
+[1.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.zsh'
+[1.298s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/ntrip/share/colcon-core/packages/ntrip)
+[1.300s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ntrip)
+[1.304s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip' for CMake module files
+[1.307s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip' for CMake config files
+[1.308s] Level 1:colcon.colcon_core.shell:create_environment_hook('ntrip', 'cmake_prefix_path')
+[1.308s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/hook/cmake_prefix_path.ps1'
+[1.310s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/hook/cmake_prefix_path.dsv'
+[1.317s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/hook/cmake_prefix_path.sh'
+[1.320s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/lib'
+[1.324s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/bin'
+[1.326s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/lib/pkgconfig/ntrip.pc'
+[1.331s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/lib/python3.10/site-packages'
+[1.333s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/ntrip/bin'
+[1.337s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.ps1'
+[1.345s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.dsv'
+[1.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.sh'
+[1.355s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.bash'
+[1.360s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.zsh'
+[1.365s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/ntrip/share/colcon-core/packages/ntrip)
+[1.366s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver' with build type 'ament_cmake'
+[1.369s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver'
+[1.369s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.373s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.417s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver -- -j4 -l4
+[2.185s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/plankton_utils -- -j4 -l4
+[2.196s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/plankton_utils
+[2.539s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(plankton_utils)
+[2.540s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils' for CMake module files
+[2.542s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils' for CMake config files
+[2.543s] Level 1:colcon.colcon_core.shell:create_environment_hook('plankton_utils', 'cmake_prefix_path')
+[2.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/hook/cmake_prefix_path.ps1'
+[2.544s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/hook/cmake_prefix_path.dsv'
+[2.552s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/plankton_utils' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/plankton_utils
+[2.560s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/hook/cmake_prefix_path.sh'
+[2.561s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/lib'
+[2.562s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/bin'
+[2.562s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/lib/pkgconfig/plankton_utils.pc'
+[2.570s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/lib/python3.10/site-packages'
+[2.570s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/bin'
+[2.571s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.ps1'
+[2.582s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.dsv'
+[2.583s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.sh'
+[2.584s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.bash'
+[2.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.zsh'
+[2.590s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/colcon-core/packages/plankton_utils)
+[2.591s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(plankton_utils)
+[2.592s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils' for CMake module files
+[2.593s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils' for CMake config files
+[2.593s] Level 1:colcon.colcon_core.shell:create_environment_hook('plankton_utils', 'cmake_prefix_path')
+[2.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/hook/cmake_prefix_path.ps1'
+[2.595s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/hook/cmake_prefix_path.dsv'
+[2.596s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/hook/cmake_prefix_path.sh'
+[2.597s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/lib'
+[2.597s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/bin'
+[2.597s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/lib/pkgconfig/plankton_utils.pc'
+[2.598s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/lib/python3.10/site-packages'
+[2.598s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/bin'
+[2.599s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.ps1'
+[2.600s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.dsv'
+[2.601s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.sh'
+[2.602s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.bash'
+[2.603s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/plankton_utils/package.zsh'
+[2.604s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/plankton_utils/share/colcon-core/packages/plankton_utils)
+[2.605s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants' with build type 'ament_cmake'
+[2.606s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_assistants'
+[2.606s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.607s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.658s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[2.762s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs -- -j4 -l4
+[2.792s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs
+[2.900s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_msgs -- -j4 -l4
+[2.900s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_msgs
+[3.350s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dvl_msgs)
+[3.351s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs' for CMake module files
+[3.352s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs' for CMake config files
+[3.359s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_msgs
+[3.360s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvl_msgs', 'cmake_prefix_path')
+[3.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/cmake_prefix_path.ps1'
+[3.367s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/cmake_prefix_path.dsv'
+[3.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/cmake_prefix_path.sh'
+[3.384s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib'
+[3.384s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvl_msgs', 'ld_library_path_lib')
+[3.385s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/ld_library_path_lib.ps1'
+[3.399s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/ld_library_path_lib.dsv'
+[3.430s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/ld_library_path_lib.sh'
+[3.436s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/bin'
+[3.442s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/pkgconfig/dvl_msgs.pc'
+[3.447s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/python3.10/site-packages'
+[3.448s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/bin'
+[3.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.ps1'
+[3.465s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.dsv'
+[3.469s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.sh'
+[3.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.bash'
+[3.471s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.zsh'
+[3.473s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/colcon-core/packages/dvl_msgs)
+[3.476s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dvl_msgs)
+[3.477s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs' for CMake module files
+[3.484s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs' for CMake config files
+[3.493s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvl_msgs', 'cmake_prefix_path')
+[3.494s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/cmake_prefix_path.ps1'
+[3.498s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/cmake_prefix_path.dsv'
+[3.503s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/cmake_prefix_path.sh'
+[3.515s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib'
+[3.516s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvl_msgs', 'ld_library_path_lib')
+[3.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/ld_library_path_lib.ps1'
+[3.517s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/ld_library_path_lib.dsv'
+[3.526s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/hook/ld_library_path_lib.sh'
+[3.527s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/bin'
+[3.528s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/pkgconfig/dvl_msgs.pc'
+[3.529s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib/python3.10/site-packages'
+[3.533s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/bin'
+[3.535s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.ps1'
+[3.536s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.dsv'
+[3.543s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.sh'
+[3.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.bash'
+[3.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/dvl_msgs/package.zsh'
+[3.546s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/share/colcon-core/packages/dvl_msgs)
+[3.551s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/dvl-a50' with build type 'ament_cmake'
+[3.551s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/dvl-a50'
+[3.551s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.553s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.566s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(uuv_control_msgs)
+[3.568s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs' for CMake module files
+[3.572s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs' for CMake config files
+[3.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_control_msgs
+[3.580s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_control_msgs', 'cmake_prefix_path')
+[3.580s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/cmake_prefix_path.ps1'
+[3.581s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/cmake_prefix_path.dsv'
+[3.584s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/cmake_prefix_path.sh'
+[3.586s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib'
+[3.586s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_control_msgs', 'ld_library_path_lib')
+[3.586s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/ld_library_path_lib.ps1'
+[3.591s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/ld_library_path_lib.dsv'
+[3.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/ld_library_path_lib.sh'
+[3.593s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/bin'
+[3.593s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/pkgconfig/uuv_control_msgs.pc'
+[3.593s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/python3.10/site-packages'
+[3.594s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/bin'
+[3.595s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.ps1'
+[3.599s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.dsv'
+[3.603s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.sh'
+[3.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.bash'
+[3.614s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.zsh'
+[3.615s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/colcon-core/packages/uuv_control_msgs)
+[3.620s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(uuv_control_msgs)
+[3.620s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs' for CMake module files
+[3.624s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs' for CMake config files
+[3.627s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_control_msgs', 'cmake_prefix_path')
+[3.630s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/cmake_prefix_path.ps1'
+[3.631s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/cmake_prefix_path.dsv'
+[3.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/cmake_prefix_path.sh'
+[3.637s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib'
+[3.637s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_control_msgs', 'ld_library_path_lib')
+[3.638s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/ld_library_path_lib.ps1'
+[3.639s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/ld_library_path_lib.dsv'
+[3.643s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/hook/ld_library_path_lib.sh'
+[3.644s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/bin'
+[3.644s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/pkgconfig/uuv_control_msgs.pc'
+[3.644s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/lib/python3.10/site-packages'
+[3.645s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/bin'
+[3.648s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.ps1'
+[3.650s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.dsv'
+[3.651s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.sh'
+[3.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.bash'
+[3.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/uuv_control_msgs/package.zsh'
+[3.657s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs/share/colcon-core/packages/uuv_control_msgs)
+[3.661s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator' with build type 'ament_cmake'
+[3.662s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_auv_control_allocator'
+[3.665s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.665s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.694s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_a50 -- -j4 -l4
+[3.723s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator -- -j4 -l4
+[3.776s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver -- -j4 -l4
+[3.784s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver
+[4.263s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xsens_mti_ros2_driver)
+[4.267s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver' for CMake module files
+[4.276s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver
+[4.276s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver' for CMake config files
+[4.281s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_mti_ros2_driver', 'cmake_prefix_path')
+[4.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/cmake_prefix_path.ps1'
+[4.286s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/cmake_prefix_path.dsv'
+[4.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/cmake_prefix_path.sh'
+[4.294s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib'
+[4.295s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_mti_ros2_driver', 'ld_library_path_lib')
+[4.297s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/ld_library_path_lib.ps1'
+[4.298s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/ld_library_path_lib.dsv'
+[4.298s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/ld_library_path_lib.sh'
+[4.307s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/bin'
+[4.308s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/pkgconfig/xsens_mti_ros2_driver.pc'
+[4.308s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/python3.10/site-packages'
+[4.313s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/bin'
+[4.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.ps1'
+[4.320s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.dsv'
+[4.321s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.sh'
+[4.321s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.bash'
+[4.333s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.zsh'
+[4.338s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/colcon-core/packages/xsens_mti_ros2_driver)
+[4.343s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xsens_mti_ros2_driver)
+[4.344s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver' for CMake module files
+[4.350s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver' for CMake config files
+[4.359s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_mti_ros2_driver', 'cmake_prefix_path')
+[4.360s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/cmake_prefix_path.ps1'
+[4.361s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/cmake_prefix_path.dsv'
+[4.369s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/cmake_prefix_path.sh'
+[4.370s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib'
+[4.370s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_mti_ros2_driver', 'ld_library_path_lib')
+[4.371s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/ld_library_path_lib.ps1'
+[4.383s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/ld_library_path_lib.dsv'
+[4.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/hook/ld_library_path_lib.sh'
+[4.384s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/bin'
+[4.385s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/pkgconfig/xsens_mti_ros2_driver.pc'
+[4.385s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/python3.10/site-packages'
+[4.399s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/bin'
+[4.399s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.ps1'
+[4.410s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.dsv'
+[4.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.sh'
+[4.420s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.bash'
+[4.426s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.zsh'
+[4.436s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/colcon-core/packages/xsens_mti_ros2_driver)
+[4.438s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids' with build type 'ament_cmake'
+[4.439s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_control_cascaded_pids'
+[4.445s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.446s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.494s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid -- -j4 -l4
+[6.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/dvl_a50 -- -j4 -l4
+[6.200s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_a50
+[6.249s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator -- -j4 -l4
+[6.272s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator
+[6.318s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid -- -j4 -l4
+[6.342s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid
+[6.429s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dvl_a50)
+[6.429s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50' for CMake module files
+[6.431s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/dvl_a50' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/dvl_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/dvl_a50
+[6.437s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50' for CMake config files
+[6.438s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvl_a50', 'cmake_prefix_path')
+[6.439s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/cmake_prefix_path.ps1'
+[6.447s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/cmake_prefix_path.dsv'
+[6.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/cmake_prefix_path.sh'
+[6.448s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib'
+[6.449s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvl_a50', 'ld_library_path_lib')
+[6.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/ld_library_path_lib.ps1'
+[6.453s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/ld_library_path_lib.dsv'
+[6.454s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/ld_library_path_lib.sh'
+[6.458s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/bin'
+[6.458s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/pkgconfig/dvl_a50.pc'
+[6.459s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/python3.10/site-packages'
+[6.459s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/bin'
+[6.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.ps1'
+[6.465s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.dsv'
+[6.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.sh'
+[6.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.bash'
+[6.471s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.zsh'
+[6.471s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/colcon-core/packages/dvl_a50)
+[6.476s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dvl_a50)
+[6.476s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50' for CMake module files
+[6.477s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50' for CMake config files
+[6.478s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvl_a50', 'cmake_prefix_path')
+[6.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/cmake_prefix_path.ps1'
+[6.482s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/cmake_prefix_path.dsv'
+[6.483s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/cmake_prefix_path.sh'
+[6.484s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib'
+[6.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('dvl_a50', 'ld_library_path_lib')
+[6.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/ld_library_path_lib.ps1'
+[6.488s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/ld_library_path_lib.dsv'
+[6.489s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/hook/ld_library_path_lib.sh'
+[6.489s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/bin'
+[6.489s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/pkgconfig/dvl_a50.pc'
+[6.490s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/lib/python3.10/site-packages'
+[6.493s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/bin'
+[6.494s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.ps1'
+[6.498s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.dsv'
+[6.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.sh'
+[6.502s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.bash'
+[6.503s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/dvl_a50/package.zsh'
+[6.504s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/dvl_a50/share/colcon-core/packages/dvl_a50)
+[6.612s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(uuv_auv_control_allocator)
+[6.612s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator' for CMake module files
+[6.614s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator' for CMake config files
+[6.617s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_auv_control_allocator', 'cmake_prefix_path')
+[6.618s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/cmake_prefix_path.ps1'
+[6.619s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/cmake_prefix_path.dsv'
+[6.619s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/cmake_prefix_path.sh'
+[6.625s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib'
+[6.625s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_auv_control_allocator', 'ld_library_path_lib')
+[6.626s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/ld_library_path_lib.ps1'
+[6.627s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/ld_library_path_lib.dsv'
+[6.629s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_auv_control_allocator
+[6.631s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/ld_library_path_lib.sh'
+[6.632s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/bin'
+[6.632s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/pkgconfig/uuv_auv_control_allocator.pc'
+[6.632s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/python3.10/site-packages'
+[6.633s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/bin'
+[6.633s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.ps1'
+[6.635s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.dsv'
+[6.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.sh'
+[6.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.bash'
+[6.638s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.zsh'
+[6.639s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/colcon-core/packages/uuv_auv_control_allocator)
+[6.641s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(uuv_auv_control_allocator)
+[6.642s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator' for CMake module files
+[6.643s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator' for CMake config files
+[6.644s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_auv_control_allocator', 'cmake_prefix_path')
+[6.645s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/cmake_prefix_path.ps1'
+[6.645s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/cmake_prefix_path.dsv'
+[6.646s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/cmake_prefix_path.sh'
+[6.647s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib'
+[6.647s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_auv_control_allocator', 'ld_library_path_lib')
+[6.648s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/ld_library_path_lib.ps1'
+[6.649s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/ld_library_path_lib.dsv'
+[6.649s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/hook/ld_library_path_lib.sh'
+[6.650s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/bin'
+[6.650s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/pkgconfig/uuv_auv_control_allocator.pc'
+[6.651s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/lib/python3.10/site-packages'
+[6.651s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/bin'
+[6.652s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.ps1'
+[6.653s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.dsv'
+[6.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.sh'
+[6.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.bash'
+[6.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/uuv_auv_control_allocator/package.zsh'
+[6.656s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator/share/colcon-core/packages/uuv_auv_control_allocator)
+[6.657s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(uuv_control_cascaded_pid)
+[6.659s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid' for CMake module files
+[6.660s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid' for CMake config files
+[6.661s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_control_cascaded_pid', 'cmake_prefix_path')
+[6.661s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/hook/cmake_prefix_path.ps1'
+[6.662s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/hook/cmake_prefix_path.dsv'
+[6.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/hook/cmake_prefix_path.sh'
+[6.664s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib'
+[6.664s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/bin'
+[6.664s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib/pkgconfig/uuv_control_cascaded_pid.pc'
+[6.665s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib/python3.10/site-packages'
+[6.667s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/bin'
+[6.668s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.ps1'
+[6.669s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.dsv'
+[6.670s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.sh'
+[6.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.bash'
+[6.672s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.zsh'
+[6.659s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid
+[6.673s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/colcon-core/packages/uuv_control_cascaded_pid)
+[6.674s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(uuv_control_cascaded_pid)
+[6.675s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid' for CMake module files
+[6.675s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid' for CMake config files
+[6.676s] Level 1:colcon.colcon_core.shell:create_environment_hook('uuv_control_cascaded_pid', 'cmake_prefix_path')
+[6.677s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/hook/cmake_prefix_path.ps1'
+[6.677s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/hook/cmake_prefix_path.dsv'
+[6.678s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/hook/cmake_prefix_path.sh'
+[6.679s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib'
+[6.679s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/bin'
+[6.679s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib/pkgconfig/uuv_control_cascaded_pid.pc'
+[6.680s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib/python3.10/site-packages'
+[6.680s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/bin'
+[6.681s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.ps1'
+[6.682s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.dsv'
+[6.683s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.sh'
+[6.684s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.bash'
+[6.684s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.zsh'
+[6.685s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/colcon-core/packages/uuv_control_cascaded_pid)
+[15.782s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_assistants' returned '2': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_assistants -- -j4 -l4
+[15.782s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(uuv_assistants)
+[15.783s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants' for CMake module files
+[15.783s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants' for CMake config files
+[15.783s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/bin'
+[15.784s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/pkgconfig/uuv_assistants.pc'
+[15.784s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/lib/python3.10/site-packages'
+[15.784s] Level 1:colcon.colcon_core.environment:checking '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/bin'
+[15.785s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/package.ps1'
+[15.785s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/package.dsv'
+[15.786s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/package.sh'
+[15.786s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/package.bash'
+[15.787s] INFO:colcon.colcon_core.shell:Creating package script '/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/uuv_assistants/package.zsh'
+[15.787s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/auvnuc/Desktop/ros_ws/install/uuv_assistants/share/colcon-core/packages/uuv_assistants)
+[15.798s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.798s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.798s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[15.799s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.816s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.817s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.817s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.843s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.844s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/auvnuc/Desktop/ros_ws/install/local_setup.ps1'
+[15.849s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/auvnuc/Desktop/ros_ws/install/_local_setup_util_ps1.py'
+[15.857s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/auvnuc/Desktop/ros_ws/install/setup.ps1'
+[15.859s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/auvnuc/Desktop/ros_ws/install/local_setup.sh'
+[15.861s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/auvnuc/Desktop/ros_ws/install/_local_setup_util_sh.py'
+[15.862s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/auvnuc/Desktop/ros_ws/install/setup.sh'
+[15.865s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/auvnuc/Desktop/ros_ws/install/local_setup.bash'
+[15.867s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/auvnuc/Desktop/ros_ws/install/setup.bash'
+[15.871s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/auvnuc/Desktop/ros_ws/install/local_setup.zsh'
+[15.873s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/auvnuc/Desktop/ros_ws/install/setup.zsh'

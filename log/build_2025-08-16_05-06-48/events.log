@@ -1,0 +1,727 @@
+[0.000000] (-) TimerEvent: {}
+[0.000220] (ntrip) JobQueued: {'identifier': 'ntrip', 'dependencies': OrderedDict()}
+[0.000280] (xsens_mti_ros2_driver) JobQueued: {'identifier': 'xsens_mti_ros2_driver', 'dependencies': OrderedDict()}
+[0.000311] (ntrip) JobStarted: {'identifier': 'ntrip'}
+[0.005135] (xsens_mti_ros2_driver) JobStarted: {'identifier': 'xsens_mti_ros2_driver'}
+[0.009090] (ntrip) JobProgress: {'identifier': 'ntrip', 'progress': 'cmake'}
+[0.009813] (ntrip) Command: {'cmd': ['/usr/bin/cmake', '/home/auvnuc/Desktop/ros_ws/src/ntrip', '-DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/ntrip'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/ntrip', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver/lib/xspublic'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1853'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1830,unix/auvnuc-desktop:/tmp/.ICE-unix/1830'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2bcd061d_a529_46aa_a96c_c0656abaddd9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V9QNE2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/ntrip'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.014363] (xsens_mti_ros2_driver) JobProgress: {'identifier': 'xsens_mti_ros2_driver', 'progress': 'cmake'}
+[0.014871] (xsens_mti_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver', '-DCMAKE_INSTALL_PREFIX=/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver/lib/xspublic'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1853'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1830,unix/auvnuc-desktop:/tmp/.ICE-unix/1830'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2bcd061d_a529_46aa_a96c_c0656abaddd9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V9QNE2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.076792] (ntrip) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.079424] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099180] (-) TimerEvent: {}
+[0.158789] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.159227] (ntrip) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.168510] (ntrip) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.169728] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199304] (-) TimerEvent: {}
+[0.248328] (ntrip) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.256055] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.262495] (ntrip) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.262847] (ntrip) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.263557] (ntrip) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.265568] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.266422] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.266647] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.268707] (ntrip) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.269798] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299492] (-) TimerEvent: {}
+[0.361693] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.364461] (ntrip) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.370809] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.371194] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.373574] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.373892] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.381179] (ntrip) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.381613] (ntrip) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.381876] (ntrip) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.384337] (ntrip) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.399754] (-) TimerEvent: {}
+[0.500121] (-) TimerEvent: {}
+[0.577901] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.597273] (ntrip) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.600232] (-) TimerEvent: {}
+[0.688922] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.700393] (-) TimerEvent: {}
+[0.723385] (ntrip) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.747725] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.755067] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.762808] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.773344] (ntrip) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.774541] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.777896] (ntrip) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.785635] (ntrip) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.790974] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.798449] (ntrip) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.800509] (-) TimerEvent: {}
+[0.820393] (ntrip) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.845808] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.847991] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.868018] (ntrip) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.870229] (ntrip) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.900620] (-) TimerEvent: {}
+[0.937056] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.960626] (ntrip) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.964237] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.986068] (ntrip) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.000747] (-) TimerEvent: {}
+[1.001302] (xsens_mti_ros2_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.008461] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.025059] (ntrip) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.034230] (ntrip) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.087321] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.087822] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.100868] (-) TimerEvent: {}
+[1.116506] (ntrip) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.117152] (ntrip) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.192721] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.193691] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.201332] (-) TimerEvent: {}
+[1.220706] (ntrip) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.222032] (ntrip) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.279097] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[1.289697] (ntrip) StdoutLine: {'line': b'-- Found nmea_msgs: 2.0.0 (/opt/ros/humble/share/nmea_msgs/cmake)\n'}
+[1.301467] (-) TimerEvent: {}
+[1.308049] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[1.311367] (ntrip) StdoutLine: {'line': b'-- Found mavros_msgs: 2.10.1 (/opt/ros/humble/share/mavros_msgs/cmake)\n'}
+[1.401573] (-) TimerEvent: {}
+[1.425718] (ntrip) StdoutLine: {'line': b'-- Found diagnostic_msgs: 4.9.0 (/opt/ros/humble/share/diagnostic_msgs/cmake)\n'}
+[1.432591] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.452915] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.463671] (ntrip) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system thread \n'}
+[1.471666] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found nmea_msgs: 2.0.0 (/opt/ros/humble/share/nmea_msgs/cmake)\n'}
+[1.485918] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found mavros_msgs: 2.10.1 (/opt/ros/humble/share/mavros_msgs/cmake)\n'}
+[1.501684] (-) TimerEvent: {}
+[1.554175] (ntrip) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.555505] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.568174] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Detected ROS_DISTRO: humble\n'}
+[1.583580] (ntrip) StdoutLine: {'line': b'-- Generating done\n'}
+[1.592133] (ntrip) StdoutLine: {'line': b'-- Build files have been written to: /home/auvnuc/Desktop/ros_ws/build/ntrip\n'}
+[1.601804] (-) TimerEvent: {}
+[1.609182] (ntrip) CommandEnded: {'returncode': 0}
+[1.609889] (ntrip) JobProgress: {'identifier': 'ntrip', 'progress': 'build'}
+[1.611000] (ntrip) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/auvnuc/Desktop/ros_ws/build/ntrip', '--', '-j4', '-l4'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/ntrip', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver/lib/xspublic'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1853'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1830,unix/auvnuc-desktop:/tmp/.ICE-unix/1830'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2bcd061d_a529_46aa_a96c_c0656abaddd9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V9QNE2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/ntrip'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.689897] (ntrip) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/ntrip_lib.dir/src/rtcm_parser.cpp.o\x1b[0m\n'}
+[1.690190] (ntrip) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/ntrip_lib.dir/src/ntrip_client.cpp.o\x1b[0m\n'}
+[1.704498] (-) TimerEvent: {}
+[1.804887] (-) TimerEvent: {}
+[1.905575] (-) TimerEvent: {}
+[2.007517] (-) TimerEvent: {}
+[2.031717] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.107634] (-) TimerEvent: {}
+[2.208010] (-) TimerEvent: {}
+[2.308529] (-) TimerEvent: {}
+[2.408887] (-) TimerEvent: {}
+[2.509264] (-) TimerEvent: {}
+[2.603629] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.609382] (-) TimerEvent: {}
+[2.709760] (-) TimerEvent: {}
+[2.795053] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.809873] (-) TimerEvent: {}
+[2.826496] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.827754] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.866260] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.866636] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.866765] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.866871] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.894386] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.909992] (-) TimerEvent: {}
+[3.018529] (-) TimerEvent: {}
+[3.019682] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.118637] (-) TimerEvent: {}
+[3.121828] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[3.158865] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver\n'}
+[3.183539] (xsens_mti_ros2_driver) CommandEnded: {'returncode': 0}
+[3.184208] (xsens_mti_ros2_driver) JobProgress: {'identifier': 'xsens_mti_ros2_driver', 'progress': 'build'}
+[3.184259] (xsens_mti_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver', '--', '-j4', '-l4'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver/lib/xspublic'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1853'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1830,unix/auvnuc-desktop:/tmp/.ICE-unix/1830'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2bcd061d_a529_46aa_a96c_c0656abaddd9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V9QNE2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.218757] (-) TimerEvent: {}
+[3.279052] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.305538] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.307511] (xsens_mti_ros2_driver) StdoutLine: {'line': b"[  6%] \x1b[34m\x1b[1mCreating directories for 'xspublic'\x1b[0m\n"}
+[3.318866] (-) TimerEvent: {}
+[3.323100] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_xsens_mti_ros2_driver\n'}
+[3.418977] (-) TimerEvent: {}
+[3.519389] (-) TimerEvent: {}
+[3.602613] (xsens_mti_ros2_driver) StdoutLine: {'line': b"[  8%] \x1b[34m\x1b[1mNo download step for 'xspublic'\x1b[0m\n"}
+[3.619505] (-) TimerEvent: {}
+[3.710404] (xsens_mti_ros2_driver) StdoutLine: {'line': b"[ 10%] \x1b[34m\x1b[1mNo update step for 'xspublic'\x1b[0m\n"}
+[3.719617] (-) TimerEvent: {}
+[3.821503] (-) TimerEvent: {}
+[3.839517] (xsens_mti_ros2_driver) StdoutLine: {'line': b"[ 13%] \x1b[34m\x1b[1mNo patch step for 'xspublic'\x1b[0m\n"}
+[3.921607] (-) TimerEvent: {}
+[3.933914] (xsens_mti_ros2_driver) StdoutLine: {'line': b"[ 15%] \x1b[34m\x1b[1mNo configure step for 'xspublic'\x1b[0m\n"}
+[4.016142] (xsens_mti_ros2_driver) StdoutLine: {'line': b"[ 17%] \x1b[34m\x1b[1mPerforming build step for 'xspublic'\x1b[0m\n"}
+[4.022006] (-) TimerEvent: {}
+[4.024575] (xsens_mti_ros2_driver) StderrLine: {'line': b"make[3]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.\n"}
+[4.120586] (xsens_mti_ros2_driver) StdoutLine: {'line': b"[ 19%] \x1b[34m\x1b[1mNo install step for 'xspublic'\x1b[0m\n"}
+[4.122111] (-) TimerEvent: {}
+[4.180539] (xsens_mti_ros2_driver) StdoutLine: {'line': b'running egg_info\n'}
+[4.182997] (xsens_mti_ros2_driver) StdoutLine: {'line': b'creating xsens_mti_ros2_driver.egg-info\n'}
+[4.183317] (xsens_mti_ros2_driver) StdoutLine: {'line': b'writing xsens_mti_ros2_driver.egg-info/PKG-INFO\n'}
+[4.184822] (xsens_mti_ros2_driver) StdoutLine: {'line': b'writing dependency_links to xsens_mti_ros2_driver.egg-info/dependency_links.txt\n'}
+[4.185963] (xsens_mti_ros2_driver) StdoutLine: {'line': b'writing top-level names to xsens_mti_ros2_driver.egg-info/top_level.txt\n'}
+[4.187398] (xsens_mti_ros2_driver) StdoutLine: {'line': b"writing manifest file 'xsens_mti_ros2_driver.egg-info/SOURCES.txt'\n"}
+[4.199557] (xsens_mti_ros2_driver) StdoutLine: {'line': b"reading manifest file 'xsens_mti_ros2_driver.egg-info/SOURCES.txt'\n"}
+[4.200423] (xsens_mti_ros2_driver) StdoutLine: {'line': b"writing manifest file 'xsens_mti_ros2_driver.egg-info/SOURCES.txt'\n"}
+[4.223498] (xsens_mti_ros2_driver) StdoutLine: {'line': b"[ 21%] \x1b[34m\x1b[1mCompleted 'xspublic'\x1b[0m\n"}
+[4.223781] (-) TimerEvent: {}
+[4.273645] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 21%] Built target ament_cmake_python_build_xsens_mti_ros2_driver_egg\n'}
+[4.324005] (-) TimerEvent: {}
+[4.377499] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 21%] Built target xspublic\n'}
+[4.424217] (-) TimerEvent: {}
+[4.524586] (-) TimerEvent: {}
+[4.630051] (-) TimerEvent: {}
+[4.684297] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 21%] Built target xsens_mti_ros2_driver__cpp\n'}
+[4.706149] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[4.710189] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 26%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.713257] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.713521] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding C object CMakeFiles/xsens_mti_ros2_driver__rosidl_generator_c.dir/rosidl_generator_c/xsens_mti_ros2_driver/msg/detail/xs_status_word__functions.c.o\x1b[0m\n'}
+[4.734508] (-) TimerEvent: {}
+[4.834874] (-) TimerEvent: {}
+[4.855952] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 32%] \x1b[32m\x1b[1mLinking C shared library libxsens_mti_ros2_driver__rosidl_generator_c.so\x1b[0m\n'}
+[4.934989] (-) TimerEvent: {}
+[5.027353] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 32%] Built target xsens_mti_ros2_driver__rosidl_generator_c\n'}
+[5.037509] (-) TimerEvent: {}
+[5.063892] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[5.137611] (-) TimerEvent: {}
+[5.238137] (-) TimerEvent: {}
+[5.338664] (-) TimerEvent: {}
+[5.439261] (-) TimerEvent: {}
+[5.539794] (-) TimerEvent: {}
+[5.641528] (-) TimerEvent: {}
+[5.743772] (-) TimerEvent: {}
+[5.795861] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/xsens_mti_ros2_driver/msg/xs_status_word__type_support.cpp.o\x1b[0m\n'}
+[5.843877] (-) TimerEvent: {}
+[5.934758] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.cpp.o\x1b[0m\n'}
+[5.943993] (-) TimerEvent: {}
+[6.014102] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/xsens_mti_ros2_driver/msg/detail/dds_fastrtps/xs_status_word__type_support.cpp.o\x1b[0m\n'}
+[6.048518] (-) TimerEvent: {}
+[6.149577] (-) TimerEvent: {}
+[6.250332] (-) TimerEvent: {}
+[6.341577] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support_c.cpp.o\x1b[0m\n'}
+[6.350478] (-) TimerEvent: {}
+[6.454728] (-) TimerEvent: {}
+[6.555104] (-) TimerEvent: {}
+[6.655524] (-) TimerEvent: {}
+[6.756061] (-) TimerEvent: {}
+[6.768134] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX shared library libxsens_mti_ros2_driver__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[6.858528] (-) TimerEvent: {}
+[6.932291] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 45%] Built target xsens_mti_ros2_driver__rosidl_typesupport_cpp\n'}
+[6.958715] (-) TimerEvent: {}
+[6.972591] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 47%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[7.059317] (-) TimerEvent: {}
+[7.085043] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX shared library libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[7.157172] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 52%] \x1b[32m\x1b[1mLinking CXX shared library libxsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[7.159475] (-) TimerEvent: {}
+[7.215614] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.260465] (-) TimerEvent: {}
+[7.275691] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 54%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp\n'}
+[7.320599] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 56%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.360554] (-) TimerEvent: {}
+[7.381915] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 56%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp\n'}
+[7.461275] (-) TimerEvent: {}
+[7.547661] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 56%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c\n'}
+[7.561598] (-) TimerEvent: {}
+[7.662004] (-) TimerEvent: {}
+[7.762351] (-) TimerEvent: {}
+[7.862764] (-) TimerEvent: {}
+[7.957843] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding C object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.c.o\x1b[0m\n'}
+[7.962871] (-) TimerEvent: {}
+[8.020416] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking C shared library libxsens_mti_ros2_driver__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.063207] (-) TimerEvent: {}
+[8.082254] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 60%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_c\n'}
+[8.163338] (-) TimerEvent: {}
+[8.170407] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_c.dir/rosidl_typesupport_c/xsens_mti_ros2_driver/msg/xs_status_word__type_support.cpp.o\x1b[0m\n'}
+[8.236340] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libxsens_mti_ros2_driver__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.263485] (-) TimerEvent: {}
+[8.320810] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 65%] Built target xsens_mti_ros2_driver__rosidl_typesupport_c\n'}
+[8.354267] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 65%] Built target xsens_mti_ros2_driver\n'}
+[8.365909] (-) TimerEvent: {}
+[8.411545] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 67%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[8.412240] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_node.dir/src/main.cpp.o\x1b[0m\n'}
+[8.412585] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_node.dir/src/xdainterface.cpp.o\x1b[0m\n'}
+[8.424283] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_node.dir/src/xdacallback.cpp.o\x1b[0m\n'}
+[8.467847] (-) TimerEvent: {}
+[8.568355] (-) TimerEvent: {}
+[8.668718] (-) TimerEvent: {}
+[8.771524] (-) TimerEvent: {}
+[8.871949] (-) TimerEvent: {}
+[8.975491] (-) TimerEvent: {}
+[9.076689] (-) TimerEvent: {}
+[9.177038] (-) TimerEvent: {}
+[9.279534] (-) TimerEvent: {}
+[9.379997] (-) TimerEvent: {}
+[9.480465] (-) TimerEvent: {}
+[9.581969] (-) TimerEvent: {}
+[9.682463] (-) TimerEvent: {}
+[9.783178] (-) TimerEvent: {}
+[9.886472] (-) TimerEvent: {}
+[9.987630] (-) TimerEvent: {}
+[10.088080] (-) TimerEvent: {}
+[10.188505] (-) TimerEvent: {}
+[10.291574] (-) TimerEvent: {}
+[10.391978] (-) TimerEvent: {}
+[10.492404] (-) TimerEvent: {}
+[10.592825] (-) TimerEvent: {}
+[10.678850] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 73%] Built target xsens_mti_ros2_driver__py\n'}
+[10.692947] (-) TimerEvent: {}
+[10.770376] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object CMakeFiles/xsens_mti_ros2_driver__rosidl_generator_py.dir/rosidl_generator_py/xsens_mti_ros2_driver/msg/_xs_status_word_s.c.o\x1b[0m\n'}
+[10.793267] (-) TimerEvent: {}
+[10.893696] (-) TimerEvent: {}
+[10.994301] (-) TimerEvent: {}
+[11.094923] (-) TimerEvent: {}
+[11.196700] (-) TimerEvent: {}
+[11.297154] (-) TimerEvent: {}
+[11.323917] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/xsens_mti_ros2_driver/libxsens_mti_ros2_driver__rosidl_generator_py.so\x1b[0m\n'}
+[11.397368] (-) TimerEvent: {}
+[11.491992] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 78%] Built target xsens_mti_ros2_driver__rosidl_generator_py\n'}
+[11.497505] (-) TimerEvent: {}
+[11.512347] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_node.dir/src/xsens_log_handler.cpp.o\x1b[0m\n'}
+[11.599539] (-) TimerEvent: {}
+[11.700002] (-) TimerEvent: {}
+[11.801553] (-) TimerEvent: {}
+[11.902174] (-) TimerEvent: {}
+[12.003553] (-) TimerEvent: {}
+[12.104193] (-) TimerEvent: {}
+[12.205515] (-) TimerEvent: {}
+[12.306187] (-) TimerEvent: {}
+[12.406661] (-) TimerEvent: {}
+[12.507720] (-) TimerEvent: {}
+[12.515527] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_node.dir/src/ntrip_util.cpp.o\x1b[0m\n'}
+[12.610515] (-) TimerEvent: {}
+[12.711164] (-) TimerEvent: {}
+[12.811737] (-) TimerEvent: {}
+[12.912312] (-) TimerEvent: {}
+[13.012751] (-) TimerEvent: {}
+[13.113184] (-) TimerEvent: {}
+[13.213883] (-) TimerEvent: {}
+[13.314568] (-) TimerEvent: {}
+[13.417797] (-) TimerEvent: {}
+[13.518582] (-) TimerEvent: {}
+[13.619245] (-) TimerEvent: {}
+[13.719914] (-) TimerEvent: {}
+[13.820345] (-) TimerEvent: {}
+[13.920796] (-) TimerEvent: {}
+[14.023896] (-) TimerEvent: {}
+[14.124562] (-) TimerEvent: {}
+[14.225060] (-) TimerEvent: {}
+[14.325517] (-) TimerEvent: {}
+[14.425944] (-) TimerEvent: {}
+[14.526533] (-) TimerEvent: {}
+[14.630208] (-) TimerEvent: {}
+[14.642531] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding CXX object CMakeFiles/xsens_mti_node.dir/src/xsens_time_handler.cpp.o\x1b[0m\n'}
+[14.730324] (-) TimerEvent: {}
+[14.830806] (-) TimerEvent: {}
+[14.931316] (-) TimerEvent: {}
+[15.031757] (-) TimerEvent: {}
+[15.134860] (-) TimerEvent: {}
+[15.235479] (-) TimerEvent: {}
+[15.336144] (-) TimerEvent: {}
+[15.436532] (-) TimerEvent: {}
+[15.537180] (-) TimerEvent: {}
+[15.637877] (-) TimerEvent: {}
+[15.739823] (-) TimerEvent: {}
+[15.840235] (-) TimerEvent: {}
+[15.940894] (-) TimerEvent: {}
+[16.048522] (-) TimerEvent: {}
+[16.151891] (-) TimerEvent: {}
+[16.255125] (-) TimerEvent: {}
+[16.355853] (-) TimerEvent: {}
+[16.456300] (-) TimerEvent: {}
+[16.556954] (-) TimerEvent: {}
+[16.657344] (-) TimerEvent: {}
+[16.734647] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[16.760531] (-) TimerEvent: {}
+[16.861320] (-) TimerEvent: {}
+[16.898660] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[16.961472] (-) TimerEvent: {}
+[17.062214] (-) TimerEvent: {}
+[17.105676] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[17.172530] (-) TimerEvent: {}
+[17.202898] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 91%] Built target xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c__pyext\n'}
+[17.203400] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[17.271634] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/xsens_mti_ros2_driver__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[17.274640] (-) TimerEvent: {}
+[17.334864] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 95%] Built target xsens_mti_ros2_driver__rosidl_typesupport_introspection_c__pyext\n'}
+[17.374759] (-) TimerEvent: {}
+[17.475198] (-) TimerEvent: {}
+[17.547565] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[17.575319] (-) TimerEvent: {}
+[17.626742] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[ 97%] Built target xsens_mti_ros2_driver__rosidl_typesupport_c__pyext\n'}
+[17.675459] (-) TimerEvent: {}
+[17.775949] (-) TimerEvent: {}
+[17.877508] (-) TimerEvent: {}
+[17.977912] (-) TimerEvent: {}
+[18.078273] (-) TimerEvent: {}
+[18.178688] (-) TimerEvent: {}
+[18.279532] (-) TimerEvent: {}
+[18.380533] (-) TimerEvent: {}
+[18.480956] (-) TimerEvent: {}
+[18.581439] (-) TimerEvent: {}
+[18.681856] (-) TimerEvent: {}
+[18.782231] (-) TimerEvent: {}
+[18.882691] (-) TimerEvent: {}
+[18.983129] (-) TimerEvent: {}
+[19.083580] (-) TimerEvent: {}
+[19.183997] (-) TimerEvent: {}
+[19.284424] (-) TimerEvent: {}
+[19.385316] (-) TimerEvent: {}
+[19.487515] (-) TimerEvent: {}
+[19.588531] (-) TimerEvent: {}
+[19.688919] (-) TimerEvent: {}
+[19.789314] (-) TimerEvent: {}
+[19.889698] (-) TimerEvent: {}
+[19.990139] (-) TimerEvent: {}
+[20.090529] (-) TimerEvent: {}
+[20.190989] (-) TimerEvent: {}
+[20.291455] (-) TimerEvent: {}
+[20.391897] (-) TimerEvent: {}
+[20.492338] (-) TimerEvent: {}
+[20.592851] (-) TimerEvent: {}
+[20.693248] (-) TimerEvent: {}
+[20.793720] (-) TimerEvent: {}
+[20.894128] (-) TimerEvent: {}
+[20.994546] (-) TimerEvent: {}
+[21.095026] (-) TimerEvent: {}
+[21.195525] (-) TimerEvent: {}
+[21.295919] (-) TimerEvent: {}
+[21.396363] (-) TimerEvent: {}
+[21.496758] (-) TimerEvent: {}
+[21.597188] (-) TimerEvent: {}
+[21.697580] (-) TimerEvent: {}
+[21.797992] (-) TimerEvent: {}
+[21.898388] (-) TimerEvent: {}
+[21.998778] (-) TimerEvent: {}
+[22.099206] (-) TimerEvent: {}
+[22.199608] (-) TimerEvent: {}
+[22.299981] (-) TimerEvent: {}
+[22.400355] (-) TimerEvent: {}
+[22.500751] (-) TimerEvent: {}
+[22.601135] (-) TimerEvent: {}
+[22.701525] (-) TimerEvent: {}
+[22.801903] (-) TimerEvent: {}
+[22.902283] (-) TimerEvent: {}
+[23.002682] (-) TimerEvent: {}
+[23.103058] (-) TimerEvent: {}
+[23.203404] (-) TimerEvent: {}
+[23.303777] (-) TimerEvent: {}
+[23.404152] (-) TimerEvent: {}
+[23.504533] (-) TimerEvent: {}
+[23.604902] (-) TimerEvent: {}
+[23.705281] (-) TimerEvent: {}
+[23.805664] (-) TimerEvent: {}
+[23.906037] (-) TimerEvent: {}
+[24.006411] (-) TimerEvent: {}
+[24.106800] (-) TimerEvent: {}
+[24.207180] (-) TimerEvent: {}
+[24.307578] (-) TimerEvent: {}
+[24.407953] (-) TimerEvent: {}
+[24.508322] (-) TimerEvent: {}
+[24.608728] (-) TimerEvent: {}
+[24.709140] (-) TimerEvent: {}
+[24.809538] (-) TimerEvent: {}
+[24.909979] (-) TimerEvent: {}
+[25.010363] (-) TimerEvent: {}
+[25.110755] (-) TimerEvent: {}
+[25.211254] (-) TimerEvent: {}
+[25.311761] (-) TimerEvent: {}
+[25.412233] (-) TimerEvent: {}
+[25.512634] (-) TimerEvent: {}
+[25.612993] (-) TimerEvent: {}
+[25.713381] (-) TimerEvent: {}
+[25.813760] (-) TimerEvent: {}
+[25.914144] (-) TimerEvent: {}
+[26.014666] (-) TimerEvent: {}
+[26.115266] (-) TimerEvent: {}
+[26.215703] (-) TimerEvent: {}
+[26.316071] (-) TimerEvent: {}
+[26.416448] (-) TimerEvent: {}
+[26.516813] (-) TimerEvent: {}
+[26.617195] (-) TimerEvent: {}
+[26.717678] (-) TimerEvent: {}
+[26.818189] (-) TimerEvent: {}
+[26.918694] (-) TimerEvent: {}
+[27.019058] (-) TimerEvent: {}
+[27.119441] (-) TimerEvent: {}
+[27.203971] (ntrip) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX static library libntrip_lib.a\x1b[0m\n'}
+[27.219520] (-) TimerEvent: {}
+[27.319903] (-) TimerEvent: {}
+[27.420257] (-) TimerEvent: {}
+[27.441091] (ntrip) StdoutLine: {'line': b'[ 60%] Built target ntrip_lib\n'}
+[27.469802] (ntrip) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/ntrip.dir/src/ntrip_client_node.cpp.o\x1b[0m\n'}
+[27.520480] (-) TimerEvent: {}
+[27.620873] (-) TimerEvent: {}
+[27.721289] (-) TimerEvent: {}
+[27.821731] (-) TimerEvent: {}
+[27.922154] (-) TimerEvent: {}
+[28.022596] (-) TimerEvent: {}
+[28.123039] (-) TimerEvent: {}
+[28.223459] (-) TimerEvent: {}
+[28.323886] (-) TimerEvent: {}
+[28.424313] (-) TimerEvent: {}
+[28.524774] (-) TimerEvent: {}
+[28.625130] (-) TimerEvent: {}
+[28.725500] (-) TimerEvent: {}
+[28.825863] (-) TimerEvent: {}
+[28.926282] (-) TimerEvent: {}
+[29.026676] (-) TimerEvent: {}
+[29.127099] (-) TimerEvent: {}
+[29.227531] (-) TimerEvent: {}
+[29.327934] (-) TimerEvent: {}
+[29.428399] (-) TimerEvent: {}
+[29.528883] (-) TimerEvent: {}
+[29.629315] (-) TimerEvent: {}
+[29.729693] (-) TimerEvent: {}
+[29.830077] (-) TimerEvent: {}
+[29.930515] (-) TimerEvent: {}
+[30.030927] (-) TimerEvent: {}
+[30.131336] (-) TimerEvent: {}
+[30.231784] (-) TimerEvent: {}
+[30.332208] (-) TimerEvent: {}
+[30.432576] (-) TimerEvent: {}
+[30.532982] (-) TimerEvent: {}
+[30.633414] (-) TimerEvent: {}
+[30.733799] (-) TimerEvent: {}
+[30.834187] (-) TimerEvent: {}
+[30.934517] (-) TimerEvent: {}
+[31.034887] (-) TimerEvent: {}
+[31.135281] (-) TimerEvent: {}
+[31.235766] (-) TimerEvent: {}
+[31.336144] (-) TimerEvent: {}
+[31.436521] (-) TimerEvent: {}
+[31.536975] (-) TimerEvent: {}
+[31.637423] (-) TimerEvent: {}
+[31.737870] (-) TimerEvent: {}
+[31.838305] (-) TimerEvent: {}
+[31.938686] (-) TimerEvent: {}
+[32.039062] (-) TimerEvent: {}
+[32.139480] (-) TimerEvent: {}
+[32.239889] (-) TimerEvent: {}
+[32.340280] (-) TimerEvent: {}
+[32.440716] (-) TimerEvent: {}
+[32.541081] (-) TimerEvent: {}
+[32.641642] (-) TimerEvent: {}
+[32.742039] (-) TimerEvent: {}
+[32.842379] (-) TimerEvent: {}
+[32.945557] (-) TimerEvent: {}
+[33.046007] (-) TimerEvent: {}
+[33.146414] (-) TimerEvent: {}
+[33.246856] (-) TimerEvent: {}
+[33.347356] (-) TimerEvent: {}
+[33.447891] (-) TimerEvent: {}
+[33.548326] (-) TimerEvent: {}
+[33.648849] (-) TimerEvent: {}
+[33.749301] (-) TimerEvent: {}
+[33.773803] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable xsens_mti_node\x1b[0m\n'}
+[33.849489] (-) TimerEvent: {}
+[33.950074] (-) TimerEvent: {}
+[34.050640] (-) TimerEvent: {}
+[34.151188] (-) TimerEvent: {}
+[34.251819] (-) TimerEvent: {}
+[34.352397] (-) TimerEvent: {}
+[34.453064] (-) TimerEvent: {}
+[34.553690] (-) TimerEvent: {}
+[34.654246] (-) TimerEvent: {}
+[34.716823] (ntrip) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ntrip\x1b[0m\n'}
+[34.754549] (-) TimerEvent: {}
+[34.855196] (-) TimerEvent: {}
+[34.955684] (-) TimerEvent: {}
+[35.056395] (-) TimerEvent: {}
+[35.157186] (-) TimerEvent: {}
+[35.257912] (-) TimerEvent: {}
+[35.358748] (-) TimerEvent: {}
+[35.459211] (-) TimerEvent: {}
+[35.559634] (-) TimerEvent: {}
+[35.660168] (-) TimerEvent: {}
+[35.760791] (-) TimerEvent: {}
+[35.861455] (-) TimerEvent: {}
+[35.891509] (ntrip) StdoutLine: {'line': b'[100%] Built target ntrip\n'}
+[35.908862] (ntrip) CommandEnded: {'returncode': 0}
+[35.909610] (ntrip) JobProgress: {'identifier': 'ntrip', 'progress': 'install'}
+[35.920229] (ntrip) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/auvnuc/Desktop/ros_ws/build/ntrip'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/ntrip', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver/lib/xspublic'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1853'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1830,unix/auvnuc-desktop:/tmp/.ICE-unix/1830'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2bcd061d_a529_46aa_a96c_c0656abaddd9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V9QNE2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/ntrip'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[35.929748] (ntrip) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[35.930047] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/lib/libntrip_lib.a\n'}
+[35.941765] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/lib/ntrip/ntrip\n'}
+[35.946151] (ntrip) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/ntrip/lib/ntrip/ntrip" to ""\n'}
+[35.946406] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/config\n'}
+[35.946604] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/config/ntrip-param.yaml\n'}
+[35.946752] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/launch\n'}
+[35.946920] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/launch/ntrip_launch.py\n'}
+[35.947053] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/include/\n'}
+[35.947161] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client\n'}
+[35.947287] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client/ntrip_client.h\n'}
+[35.947391] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/include//ntrip_client/rtcm_parser.h\n'}
+[35.947548] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/package_run_dependencies/ntrip\n'}
+[35.947686] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/parent_prefix_path/ntrip\n'}
+[35.947794] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/ament_prefix_path.sh\n'}
+[35.947927] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/ament_prefix_path.dsv\n'}
+[35.948064] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/path.sh\n'}
+[35.948211] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/environment/path.dsv\n'}
+[35.948341] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.bash\n'}
+[35.948513] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.sh\n'}
+[35.948663] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.zsh\n'}
+[35.948814] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/local_setup.dsv\n'}
+[35.948945] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.dsv\n'}
+[35.949129] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ament_index/resource_index/packages/ntrip\n'}
+[35.949318] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/cmake/ntripConfig.cmake\n'}
+[35.949468] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/cmake/ntripConfig-version.cmake\n'}
+[35.949612] (ntrip) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/ntrip/share/ntrip/package.xml\n'}
+[35.951792] (ntrip) CommandEnded: {'returncode': 0}
+[35.961789] (-) TimerEvent: {}
+[35.967277] (xsens_mti_ros2_driver) StdoutLine: {'line': b'[100%] Built target xsens_mti_node\n'}
+[35.972720] (ntrip) JobEnded: {'identifier': 'ntrip', 'rc': 0}
+[35.981105] (xsens_mti_ros2_driver) CommandEnded: {'returncode': 0}
+[35.982037] (xsens_mti_ros2_driver) JobProgress: {'identifier': 'xsens_mti_ros2_driver', 'progress': 'install'}
+[35.982400] (xsens_mti_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver'], 'cwd': '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'auvnuc'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/auvnuc'), ('OLDPWD', '/home/auvnuc/Desktop/ros_ws/src/xsens_mti_ros2_driver/lib/xspublic'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1853'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'auvnuc'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'auvnuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/auvnuc-desktop:@/tmp/.ICE-unix/1830,unix/auvnuc-desktop:/tmp/.ICE-unix/1830'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2bcd061d_a529_46aa_a96c_c0656abaddd9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.V9QNE2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/auvnuc/Desktop/ros_ws/build/xsens_mti_ros2_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[35.996318] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[35.996719] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/rosidl_interfaces/xsens_mti_ros2_driver\n'}
+[35.996961] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[35.997172] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[35.997322] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[35.997552] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.h\n'}
+[35.997814] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__functions.c\n'}
+[35.997978] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__struct.h\n'}
+[35.998117] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__functions.h\n'}
+[35.998322] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/xs_status_word.h\n'}
+[35.998484] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_generator_c__visibility_control.h\n'}
+[35.998729] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/library_path.sh\n'}
+[35.998886] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/library_path.dsv\n'}
+[35.999088] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_generator_c.so\n'}
+[35.999999] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_generator_c.so" to ""\n'}
+[36.000399] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[36.000628] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[36.000827] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[36.000975] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_fastrtps_c.h\n'}
+[36.001119] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[36.001490] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c.so\n'}
+[36.002399] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[36.002637] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[36.002774] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[36.002905] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[36.003033] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.hpp\n'}
+[36.003167] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__builder.hpp\n'}
+[36.003306] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__struct.hpp\n'}
+[36.003445] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__traits.hpp\n'}
+[36.003592] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/xs_status_word.hpp\n'}
+[36.003747] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[36.003873] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[36.004005] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[36.004247] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[36.004398] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/dds_fastrtps\n'}
+[36.004551] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[36.004688] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[36.004811] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp.so\n'}
+[36.004935] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[36.005063] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[36.005194] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[36.005424] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[36.005602] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.c\n'}
+[36.005731] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_introspection_c.h\n'}
+[36.005871] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[36.006013] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_introspection_c.so\n'}
+[36.006243] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_introspection_c.so" to ""\n'}
+[36.006402] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_c.so\n'}
+[36.006555] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_c.so" to ""\n'}
+[36.006702] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver\n'}
+[36.006835] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg\n'}
+[36.006962] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail\n'}
+[36.007086] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__rosidl_typesupport_introspection_cpp.hpp\n'}
+[36.007226] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/include/xsens_mti_ros2_driver/xsens_mti_ros2_driver/msg/detail/xs_status_word__type_support.cpp\n'}
+[36.007358] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp.so\n'}
+[36.007634] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[36.007789] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_cpp.so\n'}
+[36.007911] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_typesupport_cpp.so" to ""\n'}
+[36.008039] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/pythonpath.sh\n'}
+[36.008167] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/pythonpath.dsv\n'}
+[36.008288] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info\n'}
+[36.008409] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/SOURCES.txt\n'}
+[36.008641] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/dependency_links.txt\n'}
+[36.008817] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/top_level.txt\n'}
+[36.008934] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver-1.0.2-py3.10.egg-info/PKG-INFO\n'}
+[36.009049] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver\n'}
+[36.009155] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/libxsens_mti_ros2_driver__rosidl_generator_py.so\n'}
+[36.009261] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.009383] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg\n'}
+[36.009579] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/_xs_status_word_s.c\n'}
+[36.009694] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/_xs_status_word.py\n'}
+[36.009823] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/__init__.py\n'}
+[36.009942] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.010067] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[36.010193] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/__init__.py\n'}
+[36.010317] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[36.010453] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/_xsens_mti_ros2_driver_s.ep.rosidl_typesupport_c.c\n'}
+[36.010591] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.051547] (xsens_mti_ros2_driver) StdoutLine: {'line': b"Listing '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver'...\n"}
+[36.051805] (xsens_mti_ros2_driver) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/__init__.py'...\n"}
+[36.051936] (xsens_mti_ros2_driver) StdoutLine: {'line': b"Listing '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg'...\n"}
+[36.052061] (xsens_mti_ros2_driver) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/__init__.py'...\n"}
+[36.052184] (xsens_mti_ros2_driver) StdoutLine: {'line': b"Compiling '/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/msg/_xs_status_word.py'...\n"}
+[36.057419] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.057726] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.058441] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.059576] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.059712] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.060015] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/local/lib/python3.10/dist-packages/xsens_mti_ros2_driver/xsens_mti_ros2_driver_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.060134] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_generator_py.so\n'}
+[36.060533] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/libxsens_mti_ros2_driver__rosidl_generator_py.so" to ""\n'}
+[36.060661] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/msg/XsStatusWord.idl\n'}
+[36.060823] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/msg/XsStatusWord.msg\n'}
+[36.061030] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/xsens_mti_ros2_driver/xsens_mti_node\n'}
+[36.061855] (-) TimerEvent: {}
+[36.068640] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/lib/xsens_mti_ros2_driver/xsens_mti_node" to ""\n'}
+[36.068900] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch\n'}
+[36.069067] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch/display.launch.py\n'}
+[36.069163] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/launch/xsens_mti_node.launch.py\n'}
+[36.069276] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/param\n'}
+[36.069499] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/param/xsens_mti_node.yaml\n'}
+[36.069723] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/rviz\n'}
+[36.069925] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/rviz/display.rviz\n'}
+[36.070046] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf\n'}
+[36.070175] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_10.urdf\n'}
+[36.070298] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_6xx.urdf\n'}
+[36.070451] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_10.stl\n'}
+[36.076875] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_1.urdf\n'}
+[36.077193] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_6xx.stl\n'}
+[36.081864] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/urdf/MTi_1.stl\n'}
+[36.085338] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/package_run_dependencies/xsens_mti_ros2_driver\n'}
+[36.085878] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/parent_prefix_path/xsens_mti_ros2_driver\n'}
+[36.086146] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/ament_prefix_path.sh\n'}
+[36.086368] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/ament_prefix_path.dsv\n'}
+[36.086523] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/path.sh\n'}
+[36.086653] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/environment/path.dsv\n'}
+[36.086788] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.bash\n'}
+[36.087246] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.sh\n'}
+[36.087444] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.zsh\n'}
+[36.087600] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/local_setup.dsv\n'}
+[36.087725] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.dsv\n'}
+[36.087954] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/ament_index/resource_index/packages/xsens_mti_ros2_driver\n'}
+[36.088109] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cExport.cmake\n'}
+[36.088255] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cExport-noconfig.cmake\n'}
+[36.088720] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[36.088966] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[36.089135] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_cppExport.cmake\n'}
+[36.089496] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[36.089730] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[36.090035] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cExport.cmake\n'}
+[36.090320] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[36.090870] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cExport.cmake\n'}
+[36.092349] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[36.093088] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[36.093547] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[36.093905] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cppExport.cmake\n'}
+[36.094183] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driver__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[36.096532] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_pyExport.cmake\n'}
+[36.096927] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/export_xsens_mti_ros2_driver__rosidl_generator_pyExport-noconfig.cmake\n'}
+[36.097100] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake-extras.cmake\n'}
+[36.097596] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[36.097780] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[36.097945] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[36.098097] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[36.098242] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[36.098403] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[36.098588] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driverConfig.cmake\n'}
+[36.098763] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/cmake/xsens_mti_ros2_driverConfig-version.cmake\n'}
+[36.098934] (xsens_mti_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver/share/xsens_mti_ros2_driver/package.xml\n'}
+[36.102635] (xsens_mti_ros2_driver) CommandEnded: {'returncode': 0}
+[36.133756] (xsens_mti_ros2_driver) JobEnded: {'identifier': 'xsens_mti_ros2_driver', 'rc': 0}
+[36.134618] (-) EventReactorShutdown: {}

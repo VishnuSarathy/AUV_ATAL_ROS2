@@ -1,0 +1,9 @@
+{
+  "package_name": "uuv_thruster_manager",
+  "non_idl_tuples": [
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager:srv/GetThrusterCurve.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager:srv/ThrusterManagerInfo.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager:srv/SetThrusterManagerConfig.srv",
+    "/home/auvnuc/Desktop/ros_ws/src/Plankton-ROS2-Humble/uuv_control/uuv_thruster_manager:srv/GetThrusterManagerConfig.srv"
+  ]
+}

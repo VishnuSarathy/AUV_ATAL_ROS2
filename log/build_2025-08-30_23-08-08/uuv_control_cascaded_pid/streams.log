@@ -1,0 +1,55 @@
+[0.034s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid -- -j4 -l4
+[0.229s] Built target ament_cmake_python_copy_uuv_PID
+[2.255s] running egg_info
+[2.261s] writing uuv_PID.egg-info/PKG-INFO
+[2.262s] writing dependency_links to uuv_PID.egg-info/dependency_links.txt
+[2.262s] writing top-level names to uuv_PID.egg-info/top_level.txt
+[2.281s] reading manifest file 'uuv_PID.egg-info/SOURCES.txt'
+[2.284s] writing manifest file 'uuv_PID.egg-info/SOURCES.txt'
+[2.370s] Built target ament_cmake_python_build_uuv_PID_egg
+[2.452s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid -- -j4 -l4
+[2.453s] Invoking command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid
+[2.482s] -- Install configuration: ""
+[2.482s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/environment/pythonpath.sh
+[2.482s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/environment/pythonpath.dsv
+[2.482s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID-0.6.1-py3.10.egg-info
+[2.482s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID-0.6.1-py3.10.egg-info/SOURCES.txt
+[2.482s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID-0.6.1-py3.10.egg-info/dependency_links.txt
+[2.484s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID-0.6.1-py3.10.egg-info/top_level.txt
+[2.485s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID-0.6.1-py3.10.egg-info/PKG-INFO
+[2.485s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID
+[2.485s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID/__init__.py
+[2.485s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID/PIDRegulator.py
+[2.722s] Listing '/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages/uuv_PID'...
+[2.722s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib/uuv_control_cascaded_pid/acceleration_control.py
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib/uuv_control_cascaded_pid/position_control.py
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/lib/uuv_control_cascaded_pid/velocity_control.py
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/launch
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/launch/vel.launch
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/launch/joy_velocity.launch
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/launch/position_hold.launch
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/launch/joy_accel.launch
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/launch/key_board_velocity.launch
+[2.723s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/config
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/config/joy_vel.yaml
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/config/joy_accel.yaml
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/config/rexrov
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/config/rexrov/inertial.yaml
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/config/rexrov/vel_pid_control.yaml
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/config/rexrov/pos_pid_control.yaml
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/ament_index/resource_index/package_run_dependencies/uuv_control_cascaded_pid
+[2.724s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/ament_index/resource_index/parent_prefix_path/uuv_control_cascaded_pid
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/environment/ament_prefix_path.sh
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/environment/ament_prefix_path.dsv
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/environment/path.sh
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/environment/path.dsv
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/local_setup.bash
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/local_setup.sh
+[2.726s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/local_setup.zsh
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/local_setup.dsv
+[2.727s] -- Installing: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.dsv
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/ament_index/resource_index/packages/uuv_control_cascaded_pid
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/cmake/uuv_control_cascaded_pidConfig.cmake
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/cmake/uuv_control_cascaded_pidConfig-version.cmake
+[2.727s] -- Up-to-date: /home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid/share/uuv_control_cascaded_pid/package.xml
+[2.727s] Invoked command in '/home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid' returned '0': AMENT_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils:/home/auvnuc/Desktop/ros_ws/install/xsens_mti_ros2_driver:/home/auvnuc/Desktop/ros_ws/install/uuv_control_utils:/home/auvnuc/Desktop/ros_ws/install/uuv_trajectory_control:/home/auvnuc/Desktop/ros_ws/install/uuv_thruster_manager:/home/auvnuc/Desktop/ros_ws/install/uuv_control_msgs:/home/auvnuc/Desktop/ros_ws/install/uuv_control_cascaded_pid:/home/auvnuc/Desktop/ros_ws/install/uuv_auv_control_allocator:/home/auvnuc/Desktop/ros_ws/install/ntrip:/home/auvnuc/Desktop/ros_ws/install/dvl_a50:/home/auvnuc/Desktop/ros_ws/install/dvl_msgs:/opt/ros/humble PYTHONPATH=/home/auvnuc/Desktop/ros_ws/install/plankton_utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/auvnuc/Desktop/ros_ws/build/uuv_control_cascaded_pid
